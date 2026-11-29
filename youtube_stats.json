@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T21:35:13.754Z",
+  "generated_at": "2026-11-29T03:35:14.404Z",
   "source": "YouTube",
   "channel": {
     "channel_id": "UCgL4mzUUcYtqxx-0IdjoqIw",
@@ -15,28 +15,28 @@
   },
   "windows": {
     "last_48h": {
-      "start": "2026-11-24",
-      "end": "2026-11-26"
+      "start": "2026-11-25",
+      "end": "2026-11-27"
     },
     "last_7": {
-      "start": "2026-11-21",
-      "end": "2026-11-28"
+      "start": "2026-11-22",
+      "end": "2026-11-29"
     },
     "last_30": {
-      "start": "2026-10-29",
-      "end": "2026-11-28"
+      "start": "2026-10-30",
+      "end": "2026-11-29"
     }
   },
   "watch_time": {
     "last_7": {
-      "views": 911,
-      "watchMinutes": 227,
-      "avgViewDurationSec": 33
+      "views": 815,
+      "watchMinutes": 192,
+      "avgViewDurationSec": 29
     },
     "last_30": {
-      "views": 2997,
-      "watchMinutes": 1471,
-      "avgViewDurationSec": 65
+      "views": 2938,
+      "watchMinutes": 1416,
+      "avgViewDurationSec": 64
     }
   },
   "last_48h_countries": [
@@ -108,7 +108,7 @@
       "videoId": "8khugdipSJM",
       "title": "God Rest Ye Merry Gentlemen (Metal Version) | Shieldbearer - Tidings of Comfort and Joy",
       "thumbnail": "https://i.ytimg.com/vi/8khugdipSJM/mqdefault.jpg",
-      "views": 8393,
+      "views": 8394,
       "likes": 27,
       "publishedAt": "2025-10-24T00:24:36Z",
       "url": "https://www.youtube.com/watch?v=8khugdipSJM"
@@ -140,28 +140,23 @@
       "views": 239
     },
     {
-      "videoId": "LjQZ_m5LqhE",
-      "title": "Demon Hunter - I'm Done (SHIELDBEARER Cover) | Official Music Video",
-      "thumbnail": "https://i.ytimg.com/vi/LjQZ_m5LqhE/mqdefault.jpg",
-      "publishedAt": "2026-10-26T18:18:56Z",
-      "url": "https://www.youtube.com/watch?v=LjQZ_m5LqhE",
-      "views": 160
-    },
-    {
       "videoId": "6tygBKCVVTs",
       "title": "Terminator Theme x Carol of the Bells (Metal Christmas) | Shieldbearer - Redemption",
       "thumbnail": "https://i.ytimg.com/vi/6tygBKCVVTs/mqdefault.jpg",
       "publishedAt": "2026-11-14T14:33:30Z",
       "url": "https://www.youtube.com/watch?v=6tygBKCVVTs",
       "views": 145
+    },
+    {
+      "videoId": "ZYxVhizyZIQ",
+      "title": "Demon Hunter I'm Done, Metal Cover: The Final Chorus Hits | Shieldbearer #Shorts",
+      "thumbnail": "https://i.ytimg.com/vi/ZYxVhizyZIQ/mqdefault.jpg",
+      "publishedAt": "2026-11-20T17:00:25Z",
+      "url": "https://www.youtube.com/watch?v=ZYxVhizyZIQ",
+      "views": 131
     }
   ],
   "daily_views": [
-    {
-      "date": "2026-08-30",
-      "views": 7,
-      "minutes": 12
-    },
     {
       "date": "2026-08-31",
       "views": 4,
@@ -612,27 +607,22 @@
     {
       "source": "YT_SEARCH",
       "label": "YouTube search",
-      "views": 415
-    },
-    {
-      "source": "SUBSCRIBER",
-      "label": "From subscriptions",
-      "views": 160
+      "views": 410
     },
     {
       "source": "YT_OTHER_PAGE",
       "label": "Other YouTube page",
-      "views": 144
+      "views": 141
+    },
+    {
+      "source": "SUBSCRIBER",
+      "label": "From subscriptions",
+      "views": 118
     },
     {
       "source": "RELATED_VIDEO",
       "label": "Related video",
-      "views": 103
-    },
-    {
-      "source": "YT_CHANNEL",
-      "label": "Channel page",
-      "views": 83
+      "views": 100
     },
     {
       "source": "EXT_URL",
@@ -640,14 +630,19 @@
       "views": 82
     },
     {
+      "source": "YT_CHANNEL",
+      "label": "Channel page",
+      "views": 79
+    },
+    {
       "source": "PLAYLIST",
       "label": "From a playlist",
-      "views": 47
+      "views": 46
     },
     {
       "source": "NO_LINK_OTHER",
       "label": "No referrer",
-      "views": 37
+      "views": 36
     },
     {
       "source": "NOTIFICATION",
