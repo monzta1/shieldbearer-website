@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T03:35:14.404Z",
+  "generated_at": "2026-11-29T21:35:13.984Z",
   "source": "YouTube",
   "channel": {
     "channel_id": "UCgL4mzUUcYtqxx-0IdjoqIw",
@@ -29,13 +29,13 @@
   },
   "watch_time": {
     "last_7": {
-      "views": 815,
-      "watchMinutes": 192,
-      "avgViewDurationSec": 29
+      "views": 906,
+      "watchMinutes": 211,
+      "avgViewDurationSec": 30
     },
     "last_30": {
-      "views": 2938,
-      "watchMinutes": 1416,
+      "views": 3029,
+      "watchMinutes": 1435,
       "avgViewDurationSec": 64
     }
   },
@@ -99,7 +99,7 @@
       "videoId": "9FHgbbVBT1A",
       "title": "Ruler of the Storm – Shieldbearer (Official Lyric Video | Christian Metal Anthem)",
       "thumbnail": "https://i.ytimg.com/vi/9FHgbbVBT1A/mqdefault.jpg",
-      "views": 9855,
+      "views": 9856,
       "likes": 717,
       "publishedAt": "2025-05-16T10:00:06Z",
       "url": "https://www.youtube.com/watch?v=9FHgbbVBT1A"
@@ -108,7 +108,7 @@
       "videoId": "8khugdipSJM",
       "title": "God Rest Ye Merry Gentlemen (Metal Version) | Shieldbearer - Tidings of Comfort and Joy",
       "thumbnail": "https://i.ytimg.com/vi/8khugdipSJM/mqdefault.jpg",
-      "views": 8394,
+      "views": 8396,
       "likes": 27,
       "publishedAt": "2025-10-24T00:24:36Z",
       "url": "https://www.youtube.com/watch?v=8khugdipSJM"
@@ -129,7 +129,7 @@
       "thumbnail": "https://i.ytimg.com/vi/ItogxDwG8ac/mqdefault.jpg",
       "publishedAt": "2026-11-25T19:05:00Z",
       "url": "https://www.youtube.com/watch?v=ItogxDwG8ac",
-      "views": 502
+      "views": 560
     },
     {
       "videoId": "U5PFUAFlUT4",
@@ -137,7 +137,7 @@
       "thumbnail": "https://i.ytimg.com/vi/U5PFUAFlUT4/mqdefault.jpg",
       "publishedAt": "2026-11-09T22:48:48Z",
       "url": "https://www.youtube.com/watch?v=U5PFUAFlUT4",
-      "views": 239
+      "views": 241
     },
     {
       "videoId": "6tygBKCVVTs",
@@ -145,15 +145,15 @@
       "thumbnail": "https://i.ytimg.com/vi/6tygBKCVVTs/mqdefault.jpg",
       "publishedAt": "2026-11-14T14:33:30Z",
       "url": "https://www.youtube.com/watch?v=6tygBKCVVTs",
-      "views": 145
+      "views": 146
     },
     {
-      "videoId": "ZYxVhizyZIQ",
-      "title": "Demon Hunter I'm Done, Metal Cover: The Final Chorus Hits | Shieldbearer #Shorts",
-      "thumbnail": "https://i.ytimg.com/vi/ZYxVhizyZIQ/mqdefault.jpg",
-      "publishedAt": "2026-11-20T17:00:25Z",
-      "url": "https://www.youtube.com/watch?v=ZYxVhizyZIQ",
-      "views": 131
+      "videoId": "H7ln7Mg1ZvU",
+      "title": "Carol of the Bells, But It's Metal (Terminator Theme) | Shieldbearer #Shorts",
+      "thumbnail": "https://i.ytimg.com/vi/H7ln7Mg1ZvU/mqdefault.jpg",
+      "publishedAt": "2026-11-23T17:00:23Z",
+      "url": "https://www.youtube.com/watch?v=H7ln7Mg1ZvU",
+      "views": 135
     }
   ],
   "daily_views": [
@@ -589,55 +589,60 @@
     },
     {
       "date": "2026-11-25",
-      "views": 460,
+      "views": 457,
       "minutes": 41
     },
     {
       "date": "2026-11-26",
       "views": 132,
       "minutes": 37
+    },
+    {
+      "date": "2026-11-27",
+      "views": 94,
+      "minutes": 20
     }
   ],
   "traffic_sources_30d": [
     {
       "source": "SHORTS",
       "label": "Shorts feed",
-      "views": 1917
+      "views": 1941
     },
     {
       "source": "YT_SEARCH",
       "label": "YouTube search",
-      "views": 410
+      "views": 467
     },
     {
       "source": "YT_OTHER_PAGE",
       "label": "Other YouTube page",
-      "views": 141
+      "views": 143
     },
     {
       "source": "SUBSCRIBER",
       "label": "From subscriptions",
-      "views": 118
+      "views": 121
     },
     {
       "source": "RELATED_VIDEO",
       "label": "Related video",
-      "views": 100
+      "views": 101
     },
     {
       "source": "EXT_URL",
       "label": "External URL",
-      "views": 82
+      "views": 84
     },
     {
       "source": "YT_CHANNEL",
       "label": "Channel page",
-      "views": 79
+      "views": 80
     },
     {
       "source": "PLAYLIST",
       "label": "From a playlist",
-      "views": 46
+      "views": 47
     },
     {
       "source": "NO_LINK_OTHER",
