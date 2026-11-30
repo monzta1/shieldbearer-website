@@ -1,94 +1,94 @@
 {
-  "generatedAt": "2026-11-29T08:00:15.759Z",
+  "generatedAt": "2026-11-30T08:00:14.870Z",
   "period": {
     "label": "November 2026 so far",
     "start": "2026-11-01",
     "end": "2026-11-30"
   },
   "headline": {
-    "sessions": 67,
-    "deltaPct": 71.8,
+    "sessions": 73,
+    "deltaPct": 87.2,
     "comparison": "vs October 2026"
   },
   "channels": [
     {
       "name": "Direct",
-      "sessions": 43,
-      "share": 64.2
+      "sessions": 48,
+      "share": 65.8
     },
     {
       "name": "Organic Search",
-      "sessions": 17,
-      "share": 25.4
+      "sessions": 18,
+      "share": 24.7
     },
     {
       "name": "Organic Social",
       "sessions": 6,
-      "share": 9
+      "share": 8.2
     }
   ],
   "geography": [
     {
       "name": "United States",
-      "sessions": 44,
-      "share": 65.7
+      "sessions": 48,
+      "share": 65.8
     },
     {
       "name": "(not set)",
       "sessions": 5,
-      "share": 7.5
+      "share": 6.8
+    },
+    {
+      "name": "Singapore",
+      "sessions": 3,
+      "share": 4.1
     },
     {
       "name": "China",
       "sessions": 2,
-      "share": 3
+      "share": 2.7
     },
     {
       "name": "Finland",
       "sessions": 2,
-      "share": 3
+      "share": 2.7
     },
     {
       "name": "France",
       "sessions": 2,
-      "share": 3
-    },
-    {
-      "name": "Singapore",
-      "sessions": 2,
-      "share": 3
+      "share": 2.7
     }
   ],
   "cities": [
     {
       "name": "(not set), Virginia",
-      "sessions": 24,
-      "share": 36.9
+      "sessions": 26,
+      "share": 38.8
     },
     {
       "name": "(not set)",
       "sessions": 12,
-      "share": 18.5
+      "share": 17.9
     },
     {
       "name": "Ashburn, Virginia",
       "sessions": 3,
-      "share": 4.6
+      "share": 4.5
     },
     {
       "name": "Unknown, Virginia",
       "sessions": 2,
-      "share": 3.1
+      "share": 3
     },
     {
       "name": "Burlington, Vermont",
       "sessions": 2,
-      "share": 3.1
+      "share": 3
     },
     {
       "name": "Lille, Hauts-de-France",
       "sessions": 2,
-      "share": 3.1
+      "share": 3
     }
   ],
   "events": [
