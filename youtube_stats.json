@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T03:35:14.115Z",
+  "generated_at": "2026-12-01T21:35:14.334Z",
   "source": "YouTube",
   "channel": {
     "channel_id": "UCgL4mzUUcYtqxx-0IdjoqIw",
@@ -8,7 +8,7 @@
     "url": "https://www.youtube.com/channel/UCgL4mzUUcYtqxx-0IdjoqIw",
     "published_at": "2025-04-14T03:40:06.969878Z",
     "thumbnail": "https://yt3.ggpht.com/IpsLcp29bRpbou_LxaA2FazbHG9QfOHy_bcBiI8vkg_EBDaje4f78m2f1t4vsaB_gk5wqLLz=s800-c-k-c0x00ffffff-no-rj",
-    "views_lifetime": 246979,
+    "views_lifetime": 247014,
     "subscribers": 12200,
     "subscribers_hidden": false,
     "video_count": 113
@@ -29,13 +29,13 @@
   },
   "watch_time": {
     "last_7": {
-      "views": 758,
-      "watchMinutes": 139,
-      "avgViewDurationSec": 23
+      "views": 778,
+      "watchMinutes": 152,
+      "avgViewDurationSec": 25
     },
     "last_30": {
-      "views": 1845,
-      "watchMinutes": 1192,
+      "views": 1865,
+      "watchMinutes": 1205,
       "avgViewDurationSec": 84
     }
   },
@@ -80,7 +80,7 @@
       "videoId": "9FHgbbVBT1A",
       "title": "Ruler of the Storm – Shieldbearer (Official Lyric Video | Christian Metal Anthem)",
       "thumbnail": "https://i.ytimg.com/vi/9FHgbbVBT1A/mqdefault.jpg",
-      "views": 9856,
+      "views": 9857,
       "likes": 717,
       "publishedAt": "2025-05-16T10:00:06Z",
       "url": "https://www.youtube.com/watch?v=9FHgbbVBT1A"
@@ -89,7 +89,7 @@
       "videoId": "8khugdipSJM",
       "title": "God Rest Ye Merry Gentlemen (Metal Version) | Shieldbearer - Tidings of Comfort and Joy",
       "thumbnail": "https://i.ytimg.com/vi/8khugdipSJM/mqdefault.jpg",
-      "views": 8402,
+      "views": 8407,
       "likes": 27,
       "publishedAt": "2025-10-24T00:24:36Z",
       "url": "https://www.youtube.com/watch?v=8khugdipSJM"
@@ -102,7 +102,7 @@
       "thumbnail": "https://i.ytimg.com/vi/ItogxDwG8ac/mqdefault.jpg",
       "publishedAt": "2026-11-25T19:05:00Z",
       "url": "https://www.youtube.com/watch?v=ItogxDwG8ac",
-      "views": 566
+      "views": 569
     },
     {
       "videoId": "U5PFUAFlUT4",
@@ -113,20 +113,20 @@
       "views": 241
     },
     {
+      "videoId": "H7ln7Mg1ZvU",
+      "title": "Carol of the Bells, But It's Metal (Terminator Theme) | Shieldbearer #Shorts",
+      "thumbnail": "https://i.ytimg.com/vi/H7ln7Mg1ZvU/mqdefault.jpg",
+      "publishedAt": "2026-11-23T17:00:23Z",
+      "url": "https://www.youtube.com/watch?v=H7ln7Mg1ZvU",
+      "views": 149
+    },
+    {
       "videoId": "6tygBKCVVTs",
       "title": "Terminator Theme x Carol of the Bells (Metal Christmas) | Shieldbearer - Redemption",
       "thumbnail": "https://i.ytimg.com/vi/6tygBKCVVTs/mqdefault.jpg",
       "publishedAt": "2026-11-14T14:33:30Z",
       "url": "https://www.youtube.com/watch?v=6tygBKCVVTs",
       "views": 145
-    },
-    {
-      "videoId": "H7ln7Mg1ZvU",
-      "title": "Carol of the Bells, But It's Metal (Terminator Theme) | Shieldbearer #Shorts",
-      "thumbnail": "https://i.ytimg.com/vi/H7ln7Mg1ZvU/mqdefault.jpg",
-      "publishedAt": "2026-11-23T17:00:23Z",
-      "url": "https://www.youtube.com/watch?v=H7ln7Mg1ZvU",
-      "views": 143
     },
     {
       "videoId": "ZYxVhizyZIQ",
@@ -577,6 +577,11 @@
       "date": "2026-11-28",
       "views": 23,
       "minutes": 8
+    },
+    {
+      "date": "2026-11-29",
+      "views": 20,
+      "minutes": 13
     }
   ],
   "traffic_sources_30d": [
@@ -588,12 +593,12 @@
     {
       "source": "YT_SEARCH",
       "label": "YouTube search",
-      "views": 446
+      "views": 459
     },
     {
       "source": "SUBSCRIBER",
       "label": "From subscriptions",
-      "views": 97
+      "views": 99
     },
     {
       "source": "RELATED_VIDEO",
@@ -603,7 +608,7 @@
     {
       "source": "EXT_URL",
       "label": "External URL",
-      "views": 81
+      "views": 82
     },
     {
       "source": "YT_OTHER_PAGE",
@@ -623,7 +628,7 @@
     {
       "source": "NO_LINK_OTHER",
       "label": "No referrer",
-      "views": 32
+      "views": 36
     },
     {
       "source": "NOTIFICATION",
