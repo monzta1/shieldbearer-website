@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T21:35:14.351Z",
+  "generated_at": "2026-12-01T03:35:14.115Z",
   "source": "YouTube",
   "channel": {
     "channel_id": "UCgL4mzUUcYtqxx-0IdjoqIw",
@@ -15,50 +15,37 @@
   },
   "windows": {
     "last_48h": {
-      "start": "2026-11-26",
-      "end": "2026-11-28"
+      "start": "2026-11-27",
+      "end": "2026-11-29"
     },
     "last_7": {
-      "start": "2026-11-23",
-      "end": "2026-11-30"
+      "start": "2026-11-24",
+      "end": "2026-12-01"
     },
     "last_30": {
-      "start": "2026-10-31",
-      "end": "2026-11-30"
+      "start": "2026-11-01",
+      "end": "2026-12-01"
     }
   },
   "watch_time": {
     "last_7": {
-      "views": 866,
-      "watchMinutes": 165,
-      "avgViewDurationSec": 24
+      "views": 758,
+      "watchMinutes": 139,
+      "avgViewDurationSec": 23
     },
     "last_30": {
-      "views": 2279,
-      "watchMinutes": 1304,
-      "avgViewDurationSec": 76
+      "views": 1845,
+      "watchMinutes": 1192,
+      "avgViewDurationSec": 84
     }
   },
-  "last_48h_countries": [
-    {
-      "code": "US",
-      "name": "United States",
-      "flag": "🇺🇸",
-      "views": 28
-    }
-  ],
+  "last_48h_countries": [],
   "last_30d_countries": [
     {
       "code": "US",
       "name": "United States",
       "flag": "🇺🇸",
-      "views": 807
-    },
-    {
-      "code": "BR",
-      "name": "Brazil",
-      "flag": "🇧🇷",
-      "views": 25
+      "views": 556
     }
   ],
   "top_videos": [
@@ -102,7 +89,7 @@
       "videoId": "8khugdipSJM",
       "title": "God Rest Ye Merry Gentlemen (Metal Version) | Shieldbearer - Tidings of Comfort and Joy",
       "thumbnail": "https://i.ytimg.com/vi/8khugdipSJM/mqdefault.jpg",
-      "views": 8400,
+      "views": 8402,
       "likes": 27,
       "publishedAt": "2025-10-24T00:24:36Z",
       "url": "https://www.youtube.com/watch?v=8khugdipSJM"
@@ -116,14 +103,6 @@
       "publishedAt": "2026-11-25T19:05:00Z",
       "url": "https://www.youtube.com/watch?v=ItogxDwG8ac",
       "views": 566
-    },
-    {
-      "videoId": "VEU2PLkmgEQ",
-      "title": "Demon Hunter - I'm Done (SHIELDBEARER Cover) #Shorts",
-      "thumbnail": "https://i.ytimg.com/vi/VEU2PLkmgEQ/mqdefault.jpg",
-      "publishedAt": "2026-10-30T16:35:13Z",
-      "url": "https://www.youtube.com/watch?v=VEU2PLkmgEQ",
-      "views": 475
     },
     {
       "videoId": "U5PFUAFlUT4",
@@ -148,14 +127,17 @@
       "publishedAt": "2026-11-23T17:00:23Z",
       "url": "https://www.youtube.com/watch?v=H7ln7Mg1ZvU",
       "views": 143
+    },
+    {
+      "videoId": "ZYxVhizyZIQ",
+      "title": "Demon Hunter I'm Done, Metal Cover: The Final Chorus Hits | Shieldbearer #Shorts",
+      "thumbnail": "https://i.ytimg.com/vi/ZYxVhizyZIQ/mqdefault.jpg",
+      "publishedAt": "2026-11-20T17:00:25Z",
+      "url": "https://www.youtube.com/watch?v=ZYxVhizyZIQ",
+      "views": 133
     }
   ],
   "daily_views": [
-    {
-      "date": "2026-09-01",
-      "views": 4,
-      "minutes": 5
-    },
     {
       "date": "2026-09-02",
       "views": 89,
@@ -601,47 +583,47 @@
     {
       "source": "SHORTS",
       "label": "Shorts feed",
-      "views": 1293
+      "views": 936
     },
     {
       "source": "YT_SEARCH",
       "label": "YouTube search",
-      "views": 460
+      "views": 446
     },
     {
       "source": "SUBSCRIBER",
       "label": "From subscriptions",
-      "views": 105
+      "views": 97
     },
     {
       "source": "RELATED_VIDEO",
       "label": "Related video",
-      "views": 98
-    },
-    {
-      "source": "YT_OTHER_PAGE",
-      "label": "Other YouTube page",
-      "views": 95
+      "views": 96
     },
     {
       "source": "EXT_URL",
       "label": "External URL",
-      "views": 83
+      "views": 81
     },
     {
-      "source": "YT_CHANNEL",
-      "label": "Channel page",
-      "views": 56
+      "source": "YT_OTHER_PAGE",
+      "label": "Other YouTube page",
+      "views": 64
     },
     {
       "source": "PLAYLIST",
       "label": "From a playlist",
-      "views": 47
+      "views": 44
+    },
+    {
+      "source": "YT_CHANNEL",
+      "label": "Channel page",
+      "views": 40
     },
     {
       "source": "NO_LINK_OTHER",
       "label": "No referrer",
-      "views": 33
+      "views": 32
     },
     {
       "source": "NOTIFICATION",
