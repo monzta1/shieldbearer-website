@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T03:35:14.047Z",
+  "generated_at": "2026-12-02T21:35:14.222Z",
   "source": "YouTube",
   "channel": {
     "channel_id": "UCgL4mzUUcYtqxx-0IdjoqIw",
@@ -11,7 +11,7 @@
     "views_lifetime": 247014,
     "subscribers": 12200,
     "subscribers_hidden": false,
-    "video_count": 113
+    "video_count": 112
   },
   "windows": {
     "last_48h": {
@@ -29,23 +29,30 @@
   },
   "watch_time": {
     "last_7": {
-      "views": 726,
-      "watchMinutes": 120,
-      "avgViewDurationSec": 23
+      "views": 779,
+      "watchMinutes": 191,
+      "avgViewDurationSec": 33
     },
     "last_30": {
-      "views": 1791,
-      "watchMinutes": 1167,
-      "avgViewDurationSec": 85
+      "views": 1844,
+      "watchMinutes": 1237,
+      "avgViewDurationSec": 86
     }
   },
-  "last_48h_countries": [],
+  "last_48h_countries": [
+    {
+      "code": "US",
+      "name": "United States",
+      "flag": "🇺🇸",
+      "views": 11
+    }
+  ],
   "last_30d_countries": [
     {
       "code": "US",
       "name": "United States",
       "flag": "🇺🇸",
-      "views": 526
+      "views": 537
     }
   ],
   "top_videos": [
@@ -71,7 +78,7 @@
       "videoId": "vBGEIMXs6h0",
       "title": "Celestial Shield (Lyric Video) – Shieldbearer | Christian Metal | Israel, Prophecy & Warfare",
       "thumbnail": "https://i.ytimg.com/vi/vBGEIMXs6h0/mqdefault.jpg",
-      "views": 12071,
+      "views": 12072,
       "likes": 529,
       "publishedAt": "2025-07-15T02:04:57Z",
       "url": "https://www.youtube.com/watch?v=vBGEIMXs6h0"
@@ -89,7 +96,7 @@
       "videoId": "8khugdipSJM",
       "title": "God Rest Ye Merry Gentlemen (Metal Version) | Shieldbearer - Tidings of Comfort and Joy",
       "thumbnail": "https://i.ytimg.com/vi/8khugdipSJM/mqdefault.jpg",
-      "views": 8407,
+      "views": 8413,
       "likes": 27,
       "publishedAt": "2025-10-24T00:24:36Z",
       "url": "https://www.youtube.com/watch?v=8khugdipSJM"
@@ -102,7 +109,7 @@
       "thumbnail": "https://i.ytimg.com/vi/ItogxDwG8ac/mqdefault.jpg",
       "publishedAt": "2026-11-25T19:05:00Z",
       "url": "https://www.youtube.com/watch?v=ItogxDwG8ac",
-      "views": 569
+      "views": 580
     },
     {
       "videoId": "U5PFUAFlUT4",
@@ -110,7 +117,15 @@
       "thumbnail": "https://i.ytimg.com/vi/U5PFUAFlUT4/mqdefault.jpg",
       "publishedAt": "2026-11-09T22:48:48Z",
       "url": "https://www.youtube.com/watch?v=U5PFUAFlUT4",
-      "views": 241
+      "views": 242
+    },
+    {
+      "videoId": "6tygBKCVVTs",
+      "title": "Terminator Theme x Carol of the Bells (Metal Christmas) | Shieldbearer - Redemption",
+      "thumbnail": "https://i.ytimg.com/vi/6tygBKCVVTs/mqdefault.jpg",
+      "publishedAt": "2026-11-14T14:33:30Z",
+      "url": "https://www.youtube.com/watch?v=6tygBKCVVTs",
+      "views": 162
     },
     {
       "videoId": "H7ln7Mg1ZvU",
@@ -119,14 +134,6 @@
       "publishedAt": "2026-11-23T17:00:23Z",
       "url": "https://www.youtube.com/watch?v=H7ln7Mg1ZvU",
       "views": 149
-    },
-    {
-      "videoId": "6tygBKCVVTs",
-      "title": "Terminator Theme x Carol of the Bells (Metal Christmas) | Shieldbearer - Redemption",
-      "thumbnail": "https://i.ytimg.com/vi/6tygBKCVVTs/mqdefault.jpg",
-      "publishedAt": "2026-11-14T14:33:30Z",
-      "url": "https://www.youtube.com/watch?v=6tygBKCVVTs",
-      "views": 145
     },
     {
       "videoId": "ZYxVhizyZIQ",
@@ -577,6 +584,11 @@
       "date": "2026-11-29",
       "views": 20,
       "minutes": 13
+    },
+    {
+      "date": "2026-11-30",
+      "views": 53,
+      "minutes": 70
     }
   ],
   "traffic_sources_30d": [
@@ -588,42 +600,42 @@
     {
       "source": "YT_SEARCH",
       "label": "YouTube search",
-      "views": 450
+      "views": 469
     },
     {
       "source": "SUBSCRIBER",
       "label": "From subscriptions",
-      "views": 96
+      "views": 99
     },
     {
       "source": "RELATED_VIDEO",
       "label": "Related video",
-      "views": 94
+      "views": 96
     },
     {
       "source": "EXT_URL",
       "label": "External URL",
-      "views": 80
+      "views": 93
     },
     {
       "source": "YT_OTHER_PAGE",
       "label": "Other YouTube page",
-      "views": 56
-    },
-    {
-      "source": "PLAYLIST",
-      "label": "From a playlist",
-      "views": 44
-    },
-    {
-      "source": "YT_CHANNEL",
-      "label": "Channel page",
-      "views": 39
+      "views": 58
     },
     {
       "source": "NO_LINK_OTHER",
       "label": "No referrer",
-      "views": 35
+      "views": 45
+    },
+    {
+      "source": "PLAYLIST",
+      "label": "From a playlist",
+      "views": 45
+    },
+    {
+      "source": "YT_CHANNEL",
+      "label": "Channel page",
+      "views": 42
     },
     {
       "source": "NOTIFICATION",
