@@ -1,18 +1,46 @@
 {
-  "generatedAt": "2026-12-01T08:00:15.131Z",
+  "generatedAt": "2026-12-02T08:00:15.069Z",
   "period": {
     "label": "December 2026 so far",
     "start": "2026-12-01",
     "end": "2026-12-31"
   },
   "headline": {
-    "sessions": 0,
-    "deltaPct": -100,
+    "sessions": 2,
+    "deltaPct": -97.5,
     "comparison": "vs November 2026"
   },
-  "channels": [],
-  "geography": [],
-  "cities": [],
+  "channels": [
+    {
+      "name": "Direct",
+      "sessions": 2,
+      "share": 100
+    }
+  ],
+  "geography": [
+    {
+      "name": "China",
+      "sessions": 1,
+      "share": 50
+    },
+    {
+      "name": "United States",
+      "sessions": 1,
+      "share": 50
+    }
+  ],
+  "cities": [
+    {
+      "name": "Unknown, Virginia",
+      "sessions": 1,
+      "share": 50
+    },
+    {
+      "name": "Chongqing, Chongqing",
+      "sessions": 1,
+      "share": 50
+    }
+  ],
   "events": [],
   "shipped": [
     {
