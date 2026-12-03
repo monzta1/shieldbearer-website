@@ -8,9 +8,10 @@ Versioning note:
 - Always add the newest entry at the top of the file
 
 ## v2.34.3 - December 2026
-- /gigs: new "Next Dates" list at the top with the first public date:
-  Sat, Dec 5, 2026, One Loudoun Christmas Tree Lighting, Ashburn, VA.
-  Matching MusicEvent JSON-LD (performer: Moncy Abraham) added for search results.
+- Homepage Watch Posts: added Sat Dec 5, 2026, One Loudoun, Ashburn, VA
+  (Christmas Tree Lighting) to data/gigs.json; it shows under Upcoming.
+- /gigs: the "Next Dates" section and event JSON-LD added earlier today
+  were removed; live dates live only in Watch Posts.
 
 ## v2.34.2 - November 2026
 - /music: Monolith (Joshua 24:15, 18 Oct 2026) card added between I'm Done
