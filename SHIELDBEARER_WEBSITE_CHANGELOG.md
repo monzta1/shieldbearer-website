@@ -7,6 +7,11 @@ Versioning note:
 - Major bumps track architecture-level changes
 - Always add the newest entry at the top of the file
 
+## v2.34.3 - December 2026
+- /gigs: new "Next Dates" list at the top with the first public date:
+  Sat, Dec 5, 2026, One Loudoun Christmas Tree Lighting, Ashburn, VA.
+  Matching MusicEvent JSON-LD added for search results.
+
 ## v2.34.2 - November 2026
 - /music: Monolith (Joshua 24:15, 18 Oct 2026) card added between I'm Done
   and Let My People Go. Monolith was never auto-detected (no release keyword
