@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T03:35:13.960Z",
+  "generated_at": "2026-12-03T21:35:14.340Z",
   "source": "YouTube",
   "channel": {
     "channel_id": "UCgL4mzUUcYtqxx-0IdjoqIw",
@@ -29,14 +29,14 @@
   },
   "watch_time": {
     "last_7": {
-      "views": 322,
-      "watchMinutes": 150,
-      "avgViewDurationSec": 61
+      "views": 350,
+      "watchMinutes": 175,
+      "avgViewDurationSec": 65
     },
     "last_30": {
-      "views": 1812,
-      "watchMinutes": 1212,
-      "avgViewDurationSec": 86
+      "views": 1840,
+      "watchMinutes": 1237,
+      "avgViewDurationSec": 87
     }
   },
   "last_48h_countries": [
@@ -79,7 +79,7 @@
       "title": "Celestial Shield (Lyric Video) – Shieldbearer | Christian Metal | Israel, Prophecy & Warfare",
       "thumbnail": "https://i.ytimg.com/vi/vBGEIMXs6h0/mqdefault.jpg",
       "views": 12073,
-      "likes": 529,
+      "likes": 530,
       "publishedAt": "2025-07-15T02:04:57Z",
       "url": "https://www.youtube.com/watch?v=vBGEIMXs6h0"
     },
@@ -96,7 +96,7 @@
       "videoId": "8khugdipSJM",
       "title": "God Rest Ye Merry Gentlemen (Metal Version) | Shieldbearer - Tidings of Comfort and Joy",
       "thumbnail": "https://i.ytimg.com/vi/8khugdipSJM/mqdefault.jpg",
-      "views": 8420,
+      "views": 8426,
       "likes": 27,
       "publishedAt": "2025-10-24T00:24:36Z",
       "url": "https://www.youtube.com/watch?v=8khugdipSJM"
@@ -109,7 +109,7 @@
       "thumbnail": "https://i.ytimg.com/vi/ItogxDwG8ac/mqdefault.jpg",
       "publishedAt": "2026-11-25T19:05:00Z",
       "url": "https://www.youtube.com/watch?v=ItogxDwG8ac",
-      "views": 580
+      "views": 585
     },
     {
       "videoId": "U5PFUAFlUT4",
@@ -125,7 +125,7 @@
       "thumbnail": "https://i.ytimg.com/vi/6tygBKCVVTs/mqdefault.jpg",
       "publishedAt": "2026-11-14T14:33:30Z",
       "url": "https://www.youtube.com/watch?v=6tygBKCVVTs",
-      "views": 162
+      "views": 165
     },
     {
       "videoId": "H7ln7Mg1ZvU",
@@ -133,7 +133,7 @@
       "thumbnail": "https://i.ytimg.com/vi/H7ln7Mg1ZvU/mqdefault.jpg",
       "publishedAt": "2026-11-23T17:00:23Z",
       "url": "https://www.youtube.com/watch?v=H7ln7Mg1ZvU",
-      "views": 149
+      "views": 153
     },
     {
       "videoId": "ZYxVhizyZIQ",
@@ -584,6 +584,11 @@
       "date": "2026-11-30",
       "views": 53,
       "minutes": 70
+    },
+    {
+      "date": "2026-12-01",
+      "views": 28,
+      "minutes": 24
     }
   ],
   "traffic_sources_30d": [
@@ -595,7 +600,12 @@
     {
       "source": "YT_SEARCH",
       "label": "YouTube search",
-      "views": 462
+      "views": 482
+    },
+    {
+      "source": "SUBSCRIBER",
+      "label": "From subscriptions",
+      "views": 95
     },
     {
       "source": "RELATED_VIDEO",
@@ -603,19 +613,14 @@
       "views": 95
     },
     {
-      "source": "SUBSCRIBER",
-      "label": "From subscriptions",
-      "views": 93
-    },
-    {
       "source": "EXT_URL",
       "label": "External URL",
-      "views": 85
+      "views": 88
     },
     {
       "source": "YT_OTHER_PAGE",
       "label": "Other YouTube page",
-      "views": 58
+      "views": 60
     },
     {
       "source": "PLAYLIST",
@@ -625,7 +630,7 @@
     {
       "source": "NO_LINK_OTHER",
       "label": "No referrer",
-      "views": 43
+      "views": 44
     },
     {
       "source": "YT_CHANNEL",
