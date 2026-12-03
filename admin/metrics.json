@@ -1,47 +1,88 @@
 {
-  "generatedAt": "2026-12-02T08:00:15.069Z",
+  "generatedAt": "2026-12-03T08:00:15.119Z",
   "period": {
     "label": "December 2026 so far",
     "start": "2026-12-01",
     "end": "2026-12-31"
   },
   "headline": {
-    "sessions": 2,
-    "deltaPct": -97.5,
+    "sessions": 7,
+    "deltaPct": -91.1,
     "comparison": "vs November 2026"
   },
   "channels": [
     {
       "name": "Direct",
+      "sessions": 4,
+      "share": 57.1
+    },
+    {
+      "name": "Referral",
       "sessions": 2,
-      "share": 100
+      "share": 28.6
+    },
+    {
+      "name": "Organic Social",
+      "sessions": 1,
+      "share": 14.3
     }
   ],
   "geography": [
     {
-      "name": "China",
-      "sessions": 1,
-      "share": 50
+      "name": "United States",
+      "sessions": 4,
+      "share": 57.1
     },
     {
-      "name": "United States",
+      "name": "China",
+      "sessions": 2,
+      "share": 28.6
+    },
+    {
+      "name": "Sweden",
       "sessions": 1,
-      "share": 50
+      "share": 14.3
     }
   ],
   "cities": [
     {
       "name": "Unknown, Virginia",
+      "sessions": 2,
+      "share": 28.6
+    },
+    {
+      "name": "Unknown",
       "sessions": 1,
-      "share": 50
+      "share": 14.3
+    },
+    {
+      "name": "(not set), Virginia",
+      "sessions": 1,
+      "share": 14.3
     },
     {
       "name": "Chongqing, Chongqing",
       "sessions": 1,
-      "share": 50
+      "share": 14.3
+    },
+    {
+      "name": "San Jose, California",
+      "sessions": 1,
+      "share": 14.3
+    },
+    {
+      "name": "Stockholm, Stockholm County",
+      "sessions": 1,
+      "share": 14.3
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "name": "scroll_depth",
+      "count": 13,
+      "engagedShare": null
+    }
+  ],
   "shipped": [
     {
       "date": "2026-05-29",
