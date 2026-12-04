@@ -7,6 +7,11 @@ Versioning note:
 - Major bumps track architecture-level changes
 - Always add the newest entry at the top of the file
 
+## v2.34.4 - December 2026
+- Homepage MusicGroup JSON-LD: Facebook Page added to sameAs (Spotify,
+  YouTube, Instagram were already listed) so Google can tie every official
+  profile to one entity for "shieldbearer" brand searches.
+
 ## v2.34.3 - December 2026
 - Homepage Watch Posts: added Sat Dec 5, 2026, One Loudoun, Ashburn, VA
   (Christmas Tree Lighting) to data/gigs.json; it shows under Upcoming.
