@@ -1,90 +1,95 @@
 {
-  "generatedAt": "2026-12-04T08:00:14.948Z",
+  "generatedAt": "2026-12-05T08:00:15.194Z",
   "period": {
     "label": "December 2026 so far",
     "start": "2026-12-01",
     "end": "2026-12-31"
   },
   "headline": {
-    "sessions": 16,
-    "deltaPct": -79.7,
+    "sessions": 26,
+    "deltaPct": -67.1,
     "comparison": "vs November 2026"
   },
   "channels": [
     {
       "name": "Direct",
-      "sessions": 10,
-      "share": 62.5
+      "sessions": 11,
+      "share": 42.3
+    },
+    {
+      "name": "Organic Social",
+      "sessions": 7,
+      "share": 26.9
     },
     {
       "name": "Referral",
-      "sessions": 3,
-      "share": 18.8
-    },
-    {
-      "name": "Organic Search",
-      "sessions": 2,
-      "share": 12.5
+      "sessions": 5,
+      "share": 19.2
     }
   ],
   "geography": [
     {
       "name": "United States",
-      "sessions": 12,
-      "share": 75
+      "sessions": 20,
+      "share": 76.9
     },
     {
       "name": "China",
       "sessions": 2,
-      "share": 12.5
+      "share": 7.7
+    },
+    {
+      "name": "Sweden",
+      "sessions": 2,
+      "share": 7.7
     },
     {
       "name": "Chile",
       "sessions": 1,
-      "share": 6.3
+      "share": 3.8
     },
     {
-      "name": "Sweden",
+      "name": "Finland",
       "sessions": 1,
-      "share": 6.3
+      "share": 3.8
     }
   ],
   "cities": [
     {
-      "name": "Unknown",
-      "sessions": 3,
-      "share": 18.8
+      "name": "(not set)",
+      "sessions": 4,
+      "share": 15.4
     },
     {
       "name": "(not set), Virginia",
-      "sessions": 3,
-      "share": 18.8
+      "sessions": 4,
+      "share": 15.4
     },
     {
       "name": "Unknown, Virginia",
-      "sessions": 1,
-      "share": 6.3
+      "sessions": 3,
+      "share": 11.5
     },
     {
-      "name": "(not set)",
-      "sessions": 1,
-      "share": 6.3
+      "name": "Prineville, Oregon",
+      "sessions": 2,
+      "share": 7.7
     },
     {
-      "name": "Chongqing, Chongqing",
-      "sessions": 1,
-      "share": 6.3
+      "name": "Springfield, Nebraska",
+      "sessions": 2,
+      "share": 7.7
     },
     {
-      "name": "Houston, Texas",
+      "name": "Unknown",
       "sessions": 1,
-      "share": 6.3
+      "share": 3.8
     }
   ],
   "events": [
     {
       "name": "scroll_depth",
-      "count": 16,
+      "count": 36,
       "engagedShare": null
     }
   ],
