@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T21:35:14.359Z",
+  "generated_at": "2026-12-05T03:35:14.178Z",
   "source": "YouTube",
   "channel": {
     "channel_id": "UCgL4mzUUcYtqxx-0IdjoqIw",
@@ -8,45 +8,38 @@
     "url": "https://www.youtube.com/channel/UCgL4mzUUcYtqxx-0IdjoqIw",
     "published_at": "2025-04-14T03:40:06.969878Z",
     "thumbnail": "https://yt3.ggpht.com/IpsLcp29bRpbou_LxaA2FazbHG9QfOHy_bcBiI8vkg_EBDaje4f78m2f1t4vsaB_gk5wqLLz=s800-c-k-c0x00ffffff-no-rj",
-    "views_lifetime": 247014,
+    "views_lifetime": 248039,
     "subscribers": 12200,
     "subscribers_hidden": false,
     "video_count": 113
   },
   "windows": {
     "last_48h": {
-      "start": "2026-11-30",
-      "end": "2026-12-02"
+      "start": "2026-12-01",
+      "end": "2026-12-03"
     },
     "last_7": {
-      "start": "2026-11-27",
-      "end": "2026-12-04"
+      "start": "2026-11-28",
+      "end": "2026-12-05"
     },
     "last_30": {
-      "start": "2026-11-04",
-      "end": "2026-12-04"
+      "start": "2026-11-05",
+      "end": "2026-12-05"
     }
   },
   "watch_time": {
     "last_7": {
-      "views": 244,
-      "watchMinutes": 203,
-      "avgViewDurationSec": 100
+      "views": 150,
+      "watchMinutes": 183,
+      "avgViewDurationSec": 122
     },
     "last_30": {
-      "views": 1857,
-      "watchMinutes": 1302,
+      "views": 1850,
+      "watchMinutes": 1300,
       "avgViewDurationSec": 90
     }
   },
-  "last_48h_countries": [
-    {
-      "code": "US",
-      "name": "United States",
-      "flag": "🇺🇸",
-      "views": 11
-    }
-  ],
+  "last_48h_countries": [],
   "last_30d_countries": [
     {
       "code": "US",
@@ -96,7 +89,7 @@
       "videoId": "8khugdipSJM",
       "title": "God Rest Ye Merry Gentlemen (Metal Version) | Shieldbearer - Tidings of Comfort and Joy",
       "thumbnail": "https://i.ytimg.com/vi/8khugdipSJM/mqdefault.jpg",
-      "views": 8433,
+      "views": 8438,
       "likes": 27,
       "publishedAt": "2025-10-24T00:24:36Z",
       "url": "https://www.youtube.com/watch?v=8khugdipSJM"
@@ -145,11 +138,6 @@
     }
   ],
   "daily_views": [
-    {
-      "date": "2026-09-05",
-      "views": 34,
-      "minutes": 49
-    },
     {
       "date": "2026-09-06",
       "views": 55,
@@ -595,22 +583,22 @@
     {
       "source": "SHORTS",
       "label": "Shorts feed",
-      "views": 884
+      "views": 883
     },
     {
       "source": "YT_SEARCH",
       "label": "YouTube search",
-      "views": 491
-    },
-    {
-      "source": "SUBSCRIBER",
-      "label": "From subscriptions",
-      "views": 94
+      "views": 486
     },
     {
       "source": "RELATED_VIDEO",
       "label": "Related video",
       "views": 94
+    },
+    {
+      "source": "SUBSCRIBER",
+      "label": "From subscriptions",
+      "views": 93
     },
     {
       "source": "EXT_URL",
