@@ -7,6 +7,12 @@ Versioning note:
 - Major bumps track architecture-level changes
 - Always add the newest entry at the top of the file
 
+## v2.34.5 - December 2026
+- Homepage MusicGroup JSON-LD sameAs: added the new Wikidata item
+  (Q142385485) and MusicBrainz artist (ff5a8c55-fad8-4368-a6a2-35bac4f636c7),
+  both created 2026-12-04, so Google can recognize Shieldbearer as a music
+  entity rather than the dictionary word.
+
 ## v2.34.4 - December 2026
 - Homepage MusicGroup JSON-LD: Facebook Page added to sameAs (Spotify,
   YouTube, Instagram were already listed) so Google can tie every official
