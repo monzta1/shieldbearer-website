@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T03:35:14.524Z",
+  "generated_at": "2026-12-06T21:35:14.136Z",
   "source": "YouTube",
   "channel": {
     "channel_id": "UCgL4mzUUcYtqxx-0IdjoqIw",
@@ -29,23 +29,90 @@
   },
   "watch_time": {
     "last_7": {
-      "views": 157,
-      "watchMinutes": 224,
-      "avgViewDurationSec": 135
+      "views": 1113,
+      "watchMinutes": 420,
+      "avgViewDurationSec": 53
     },
     "last_30": {
-      "views": 1864,
-      "watchMinutes": 1309,
-      "avgViewDurationSec": 90
+      "views": 2820,
+      "watchMinutes": 1505,
+      "avgViewDurationSec": 72
     }
   },
-  "last_48h_countries": [],
+  "last_48h_countries": [
+    {
+      "code": "US",
+      "name": "United States",
+      "flag": "🇺🇸",
+      "views": 375
+    },
+    {
+      "code": "JP",
+      "name": "Japan",
+      "flag": "🇯🇵",
+      "views": 190
+    },
+    {
+      "code": "ID",
+      "name": "Indonesia",
+      "flag": "🇮🇩",
+      "views": 51
+    },
+    {
+      "code": "DE",
+      "name": "Germany",
+      "flag": "🇩🇪",
+      "views": 31
+    },
+    {
+      "code": "GB",
+      "name": "United Kingdom",
+      "flag": "🇬🇧",
+      "views": 21
+    },
+    {
+      "code": "RU",
+      "name": "Russia",
+      "flag": "🇷🇺",
+      "views": 20
+    }
+  ],
   "last_30d_countries": [
     {
       "code": "US",
       "name": "United States",
       "flag": "🇺🇸",
-      "views": 537
+      "views": 912
+    },
+    {
+      "code": "JP",
+      "name": "Japan",
+      "flag": "🇯🇵",
+      "views": 190
+    },
+    {
+      "code": "ID",
+      "name": "Indonesia",
+      "flag": "🇮🇩",
+      "views": 51
+    },
+    {
+      "code": "DE",
+      "name": "Germany",
+      "flag": "🇩🇪",
+      "views": 31
+    },
+    {
+      "code": "GB",
+      "name": "United Kingdom",
+      "flag": "🇬🇧",
+      "views": 21
+    },
+    {
+      "code": "RU",
+      "name": "Russia",
+      "flag": "🇷🇺",
+      "views": 20
     }
   ],
   "top_videos": [
@@ -89,7 +156,7 @@
       "videoId": "8khugdipSJM",
       "title": "God Rest Ye Merry Gentlemen (Metal Version) | Shieldbearer - Tidings of Comfort and Joy",
       "thumbnail": "https://i.ytimg.com/vi/8khugdipSJM/mqdefault.jpg",
-      "views": 8446,
+      "views": 8450,
       "likes": 27,
       "publishedAt": "2025-10-24T00:24:36Z",
       "url": "https://www.youtube.com/watch?v=8khugdipSJM"
@@ -97,12 +164,20 @@
   ],
   "top_videos_30d": [
     {
+      "videoId": "0mPzAg2jPv8",
+      "title": "Prompt: Play Faster. Me: | Shieldbearer #Shorts",
+      "thumbnail": "https://i.ytimg.com/vi/0mPzAg2jPv8/mqdefault.jpg",
+      "publishedAt": "2026-12-04T13:30:05Z",
+      "url": "https://www.youtube.com/watch?v=0mPzAg2jPv8",
+      "views": 922
+    },
+    {
       "videoId": "ItogxDwG8ac",
       "title": "Carol of the Bells Goes Metal: Forged in Liquid Metal | Shieldbearer #Shorts",
       "thumbnail": "https://i.ytimg.com/vi/ItogxDwG8ac/mqdefault.jpg",
       "publishedAt": "2026-11-25T19:05:00Z",
       "url": "https://www.youtube.com/watch?v=ItogxDwG8ac",
-      "views": 595
+      "views": 597
     },
     {
       "videoId": "U5PFUAFlUT4",
@@ -118,7 +193,7 @@
       "thumbnail": "https://i.ytimg.com/vi/6tygBKCVVTs/mqdefault.jpg",
       "publishedAt": "2026-11-14T14:33:30Z",
       "url": "https://www.youtube.com/watch?v=6tygBKCVVTs",
-      "views": 172
+      "views": 174
     },
     {
       "videoId": "H7ln7Mg1ZvU",
@@ -126,15 +201,7 @@
       "thumbnail": "https://i.ytimg.com/vi/H7ln7Mg1ZvU/mqdefault.jpg",
       "publishedAt": "2026-11-23T17:00:23Z",
       "url": "https://www.youtube.com/watch?v=H7ln7Mg1ZvU",
-      "views": 154
-    },
-    {
-      "videoId": "ZYxVhizyZIQ",
-      "title": "Demon Hunter I'm Done, Metal Cover: The Final Chorus Hits | Shieldbearer #Shorts",
-      "thumbnail": "https://i.ytimg.com/vi/ZYxVhizyZIQ/mqdefault.jpg",
-      "publishedAt": "2026-11-20T17:00:25Z",
-      "url": "https://www.youtube.com/watch?v=ZYxVhizyZIQ",
-      "views": 133
+      "views": 155
     }
   ],
   "daily_views": [
@@ -577,43 +644,48 @@
       "date": "2026-12-03",
       "views": 30,
       "minutes": 49
+    },
+    {
+      "date": "2026-12-04",
+      "views": 956,
+      "minutes": 196
     }
   ],
   "traffic_sources_30d": [
     {
       "source": "SHORTS",
       "label": "Shorts feed",
-      "views": 883
+      "views": 1739
     },
     {
       "source": "YT_SEARCH",
       "label": "YouTube search",
-      "views": 496
-    },
-    {
-      "source": "RELATED_VIDEO",
-      "label": "Related video",
-      "views": 94
-    },
-    {
-      "source": "SUBSCRIBER",
-      "label": "From subscriptions",
-      "views": 91
+      "views": 520
     },
     {
       "source": "EXT_URL",
       "label": "External URL",
-      "views": 89
+      "views": 104
+    },
+    {
+      "source": "SUBSCRIBER",
+      "label": "From subscriptions",
+      "views": 101
     },
     {
       "source": "YT_OTHER_PAGE",
       "label": "Other YouTube page",
-      "views": 59
+      "views": 101
+    },
+    {
+      "source": "RELATED_VIDEO",
+      "label": "Related video",
+      "views": 95
     },
     {
       "source": "NO_LINK_OTHER",
       "label": "No referrer",
-      "views": 51
+      "views": 59
     },
     {
       "source": "PLAYLIST",
