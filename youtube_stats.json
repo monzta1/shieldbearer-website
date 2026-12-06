@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T21:35:14.156Z",
+  "generated_at": "2026-12-06T03:35:14.524Z",
   "source": "YouTube",
   "channel": {
     "channel_id": "UCgL4mzUUcYtqxx-0IdjoqIw",
@@ -15,28 +15,28 @@
   },
   "windows": {
     "last_48h": {
-      "start": "2026-12-01",
-      "end": "2026-12-03"
+      "start": "2026-12-02",
+      "end": "2026-12-04"
     },
     "last_7": {
-      "start": "2026-11-28",
-      "end": "2026-12-05"
+      "start": "2026-11-29",
+      "end": "2026-12-06"
     },
     "last_30": {
-      "start": "2026-11-05",
-      "end": "2026-12-05"
+      "start": "2026-11-06",
+      "end": "2026-12-06"
     }
   },
   "watch_time": {
     "last_7": {
-      "views": 180,
-      "watchMinutes": 233,
-      "avgViewDurationSec": 123
+      "views": 157,
+      "watchMinutes": 224,
+      "avgViewDurationSec": 135
     },
     "last_30": {
-      "views": 1880,
-      "watchMinutes": 1349,
-      "avgViewDurationSec": 91
+      "views": 1864,
+      "watchMinutes": 1309,
+      "avgViewDurationSec": 90
     }
   },
   "last_48h_countries": [],
@@ -138,11 +138,6 @@
     }
   ],
   "daily_views": [
-    {
-      "date": "2026-09-06",
-      "views": 55,
-      "minutes": 58
-    },
     {
       "date": "2026-09-07",
       "views": 47,
@@ -593,27 +588,27 @@
     {
       "source": "YT_SEARCH",
       "label": "YouTube search",
-      "views": 502
+      "views": 496
     },
     {
       "source": "RELATED_VIDEO",
       "label": "Related video",
-      "views": 96
+      "views": 94
     },
     {
       "source": "SUBSCRIBER",
       "label": "From subscriptions",
-      "views": 93
+      "views": 91
     },
     {
       "source": "EXT_URL",
       "label": "External URL",
-      "views": 91
+      "views": 89
     },
     {
       "source": "YT_OTHER_PAGE",
       "label": "Other YouTube page",
-      "views": 60
+      "views": 59
     },
     {
       "source": "NO_LINK_OTHER",
@@ -623,7 +618,7 @@
     {
       "source": "PLAYLIST",
       "label": "From a playlist",
-      "views": 51
+      "views": 48
     },
     {
       "source": "YT_CHANNEL",
