@@ -1,94 +1,94 @@
 {
-  "generatedAt": "2026-12-08T08:00:15.791Z",
+  "generatedAt": "2026-12-09T08:00:15.364Z",
   "period": {
     "label": "December 2026 so far",
     "start": "2026-12-01",
     "end": "2026-12-31"
   },
   "headline": {
-    "sessions": 45,
-    "deltaPct": -43,
+    "sessions": 54,
+    "deltaPct": -31.6,
     "comparison": "vs November 2026"
   },
   "channels": [
     {
       "name": "Direct",
-      "sessions": 25,
-      "share": 55.6
+      "sessions": 27,
+      "share": 50
     },
     {
       "name": "Organic Social",
-      "sessions": 7,
-      "share": 15.6
+      "sessions": 12,
+      "share": 22.2
     },
     {
       "name": "Organic Search",
-      "sessions": 5,
+      "sessions": 6,
       "share": 11.1
     }
   ],
   "geography": [
     {
       "name": "United States",
-      "sessions": 25,
-      "share": 53.2
+      "sessions": 33,
+      "share": 58.9
     },
     {
       "name": "China",
       "sessions": 5,
-      "share": 10.6
+      "share": 8.9
     },
     {
       "name": "Bangladesh",
       "sessions": 2,
-      "share": 4.3
+      "share": 3.6
     },
     {
       "name": "Brazil",
       "sessions": 2,
-      "share": 4.3
+      "share": 3.6
     },
     {
       "name": "Indonesia",
       "sessions": 2,
-      "share": 4.3
+      "share": 3.6
     },
     {
-      "name": "Sweden",
+      "name": "Singapore",
       "sessions": 2,
-      "share": 4.3
+      "share": 3.6
     }
   ],
   "cities": [
     {
       "name": "(not set), Virginia",
       "sessions": 9,
-      "share": 21.4
+      "share": 19.1
     },
     {
       "name": "(not set)",
       "sessions": 6,
-      "share": 14.3
+      "share": 12.8
+    },
+    {
+      "name": "Springfield, Nebraska",
+      "sessions": 6,
+      "share": 12.8
     },
     {
       "name": "Banguntapan, Special Region of Yogyakarta",
       "sessions": 2,
-      "share": 4.8
+      "share": 4.3
     },
     {
       "name": "Houston, Texas",
       "sessions": 2,
-      "share": 4.8
+      "share": 4.3
     },
     {
       "name": "Prineville, Oregon",
       "sessions": 2,
-      "share": 4.8
-    },
-    {
-      "name": "Springfield, Nebraska",
-      "sessions": 2,
-      "share": 4.8
+      "share": 4.3
     }
   ],
   "events": [
