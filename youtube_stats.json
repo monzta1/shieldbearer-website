@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T03:35:14.025Z",
+  "generated_at": "2026-12-09T21:35:14.534Z",
   "source": "YouTube",
   "channel": {
     "channel_id": "UCgL4mzUUcYtqxx-0IdjoqIw",
@@ -29,13 +29,13 @@
   },
   "watch_time": {
     "last_7": {
-      "views": 2087,
-      "watchMinutes": 485,
-      "avgViewDurationSec": 27
+      "views": 2190,
+      "watchMinutes": 527,
+      "avgViewDurationSec": 28
     },
     "last_30": {
-      "views": 3833,
-      "watchMinutes": 1499,
+      "views": 3936,
+      "watchMinutes": 1541,
       "avgViewDurationSec": 49
     }
   },
@@ -44,7 +44,7 @@
       "code": "US",
       "name": "United States",
       "flag": "🇺🇸",
-      "views": 183
+      "views": 195
     },
     {
       "code": "JP",
@@ -130,7 +130,7 @@
       "code": "US",
       "name": "United States",
       "flag": "🇺🇸",
-      "views": 1082
+      "views": 1094
     },
     {
       "code": "JP",
@@ -252,7 +252,7 @@
       "videoId": "8khugdipSJM",
       "title": "God Rest Ye Merry Gentlemen (Metal Version) | Shieldbearer - Tidings of Comfort and Joy",
       "thumbnail": "https://i.ytimg.com/vi/8khugdipSJM/mqdefault.jpg",
-      "views": 8462,
+      "views": 8466,
       "likes": 27,
       "publishedAt": "2025-10-24T00:24:36Z",
       "url": "https://www.youtube.com/watch?v=8khugdipSJM"
@@ -260,20 +260,20 @@
   ],
   "top_videos_30d": [
     {
-      "videoId": "0mPzAg2jPv8",
-      "title": "Prompt: Play Faster. Me: | Shieldbearer #Shorts",
-      "thumbnail": "https://i.ytimg.com/vi/0mPzAg2jPv8/mqdefault.jpg",
-      "publishedAt": "2026-12-04T13:30:05Z",
-      "url": "https://www.youtube.com/watch?v=0mPzAg2jPv8",
-      "views": 1003
-    },
-    {
       "videoId": "2IxQIoi0Gp4",
       "title": "One Song. Five Divebombs. | Shieldbearer #Shorts",
       "thumbnail": "https://i.ytimg.com/vi/2IxQIoi0Gp4/mqdefault.jpg",
       "publishedAt": "2026-12-05T14:00:25Z",
       "url": "https://www.youtube.com/watch?v=2IxQIoi0Gp4",
-      "views": 938
+      "views": 1010
+    },
+    {
+      "videoId": "0mPzAg2jPv8",
+      "title": "Prompt: Play Faster. Me: | Shieldbearer #Shorts",
+      "thumbnail": "https://i.ytimg.com/vi/0mPzAg2jPv8/mqdefault.jpg",
+      "publishedAt": "2026-12-04T13:30:05Z",
+      "url": "https://www.youtube.com/watch?v=0mPzAg2jPv8",
+      "views": 1006
     },
     {
       "videoId": "ItogxDwG8ac",
@@ -281,7 +281,7 @@
       "thumbnail": "https://i.ytimg.com/vi/ItogxDwG8ac/mqdefault.jpg",
       "publishedAt": "2026-11-25T19:05:00Z",
       "url": "https://www.youtube.com/watch?v=ItogxDwG8ac",
-      "views": 599
+      "views": 602
     },
     {
       "videoId": "U5PFUAFlUT4",
@@ -297,7 +297,7 @@
       "thumbnail": "https://i.ytimg.com/vi/6tygBKCVVTs/mqdefault.jpg",
       "publishedAt": "2026-11-14T14:33:30Z",
       "url": "https://www.youtube.com/watch?v=6tygBKCVVTs",
-      "views": 180
+      "views": 185
     }
   ],
   "daily_views": [
@@ -733,40 +733,45 @@
     },
     {
       "date": "2026-12-05",
-      "views": 1054,
+      "views": 1052,
       "minutes": 153
     },
     {
       "date": "2026-12-06",
       "views": 28,
       "minutes": 20
+    },
+    {
+      "date": "2026-12-07",
+      "views": 105,
+      "minutes": 42
     }
   ],
   "traffic_sources_30d": [
     {
       "source": "SHORTS",
       "label": "Shorts feed",
-      "views": 2704
+      "views": 2772
     },
     {
       "source": "YT_SEARCH",
       "label": "YouTube search",
-      "views": 559
+      "views": 576
     },
     {
       "source": "YT_OTHER_PAGE",
       "label": "Other YouTube page",
-      "views": 129
+      "views": 131
     },
     {
       "source": "EXT_URL",
       "label": "External URL",
-      "views": 106
+      "views": 110
     },
     {
       "source": "SUBSCRIBER",
       "label": "From subscriptions",
-      "views": 99
+      "views": 101
     },
     {
       "source": "RELATED_VIDEO",
@@ -776,17 +781,17 @@
     {
       "source": "NO_LINK_OTHER",
       "label": "No referrer",
-      "views": 63
+      "views": 66
     },
     {
       "source": "YT_CHANNEL",
       "label": "Channel page",
-      "views": 45
+      "views": 51
     },
     {
       "source": "PLAYLIST",
       "label": "From a playlist",
-      "views": 27
+      "views": 28
     },
     {
       "source": "NOTIFICATION",
