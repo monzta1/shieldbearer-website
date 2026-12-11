@@ -1,37 +1,44 @@
 {
-  "generatedAt": "2026-11-25T02:09:14.905Z",
+  "generatedAt": "2026-12-11T10:00:30.056Z",
   "source": "sentinelbot-event-consumer",
   "homepage": {
     "banner": {
-      "title": "Redemption (A Liquid Metal Christmas)",
-      "image": "https://img.youtube.com/vi/6tygBKCVVTs/hqdefault.jpg",
-      "sourceUrl": "https://www.youtube.com/watch?v=6tygBKCVVTs",
-      "activeReleaseId": "6tygBKCVVTs"
+      "title": "O Come All Ye Faithful (Official Video)",
+      "image": "https://img.youtube.com/vi/9wW71spAzY8/hqdefault.jpg",
+      "sourceUrl": "https://www.youtube.com/watch?v=9wW71spAzY8",
+      "activeReleaseId": "9wW71spAzY8"
     },
     "featuredRelease": {
-      "songId": "6tygBKCVVTs",
-      "title": "Redemption (A Liquid Metal Christmas)",
-      "videoId": "6tygBKCVVTs",
-      "sourceUrl": "https://www.youtube.com/watch?v=6tygBKCVVTs",
-      "artwork": "https://img.youtube.com/vi/6tygBKCVVTs/hqdefault.jpg",
+      "songId": "9wW71spAzY8",
+      "title": "O Come All Ye Faithful (Official Video)",
+      "videoId": "9wW71spAzY8",
+      "sourceUrl": "https://www.youtube.com/watch?v=9wW71spAzY8",
+      "artwork": "https://img.youtube.com/vi/9wW71spAzY8/hqdefault.jpg",
       "lyrics": "",
-      "songMeaning": "Redemption (A Liquid Metal Christmas) is Shieldbearer’s metal take on the Terminator theme and Carol of the Bells, released November 14, 2026.\n\nOriginal compositions: \"The Terminator\" main theme by Brad Fiedel (1984) and \"Shchedryk\" (Carol of the Bells) by Mykola Leontovych (1914).",
+      "songMeaning": "He ran from the light. The light waited for him. Scripture-centered, christ, faith",
       "reference": "",
       "scripture": {
         "ref": "",
         "quote": ""
       },
-      "publishedAt": "2026-11-14T14:33:30Z"
+      "publishedAt": "2026-12-08T11:28:10Z"
     },
-    "lastUpdatedAt": "2026-11-25T02:09:14.905Z"
+    "lastUpdatedAt": "2026-12-11T10:00:30.056Z"
   },
   "release": {
-    "id": "6tygBKCVVTs",
+    "id": "9wW71spAzY8",
     "source": "release-detector-youtube",
-    "publishedAt": "2026-11-14T14:33:30Z",
-    "traceId": "youtube:6tygBKCVVTs"
+    "publishedAt": "2026-12-08T11:28:10Z",
+    "traceId": "youtube:9wW71spAzY8"
   },
   "releaseIndex": {
+    "o come all ye faithful official video": {
+      "id": "9wW71spAzY8",
+      "title": "O Come All Ye Faithful (Official Video)",
+      "publishedAt": "2026-12-08T11:28:10Z",
+      "sourceUrl": "https://www.youtube.com/watch?v=9wW71spAzY8",
+      "traceId": "youtube:9wW71spAzY8"
+    },
     "redemption a liquid metal christmas": {
       "id": "6tygBKCVVTs",
       "title": "Redemption (A Liquid Metal Christmas)",
@@ -1967,6 +1974,25 @@
   ],
   "released": [
     {
+      "songId": "9wW71spAzY8",
+      "videoId": "9wW71spAzY8",
+      "title": "O Come All Ye Faithful (Official Video)",
+      "state": "released",
+      "traceId": "youtube:9wW71spAzY8",
+      "publishedAt": "2026-12-08T11:28:10Z",
+      "sourceUrl": "https://www.youtube.com/watch?v=9wW71spAzY8",
+      "artwork": "",
+      "lyrics": "",
+      "songMeaning": "He ran from the light. The light waited for him. Scripture-centered, christ, faith",
+      "reference": "",
+      "scripture": {
+        "ref": "",
+        "quote": ""
+      },
+      "updatedAt": "2026-12-11T10:00:30.056Z",
+      "contentHash": ""
+    },
+    {
       "songId": "6tygBKCVVTs",
       "videoId": "6tygBKCVVTs",
       "title": "Redemption (A Liquid Metal Christmas)",
@@ -2045,8 +2071,26 @@
   ],
   "signalCount": 99,
   "comingSoonCount": 1,
-  "releasedCount": 4,
+  "releasedCount": 5,
   "events": [
+    {
+      "id": "9wW71spAzY8",
+      "songId": "9wW71spAzY8",
+      "eventType": "SONG_RELEASED",
+      "stateAfter": "released",
+      "timestamp": "2026-12-11T10:00:30.056Z",
+      "title": "O Come All Ye Faithful (Official Video)",
+      "publishedAt": "2026-12-08T11:28:10Z",
+      "sourceUrl": "https://www.youtube.com/watch?v=9wW71spAzY8",
+      "source": "release-detector-youtube",
+      "albumId": "",
+      "albumTitle": "",
+      "albumUrl": "",
+      "videoType": "",
+      "isShort": false,
+      "contentFormat": "full",
+      "excludeFromTimeline": false
+    },
     {
       "id": "TsJvHYh3iJo",
       "songId": "TsJvHYh3iJo",
@@ -3820,24 +3864,6 @@
       "title": "Rabbit Pig",
       "publishedAt": "2026-03-27T16:43:41Z",
       "sourceUrl": "https://www.youtube.com/watch?v=9zvO0HeoEIM",
-      "source": "youtube",
-      "albumId": "",
-      "albumTitle": "",
-      "albumUrl": "",
-      "videoType": "",
-      "isShort": false,
-      "contentFormat": "full",
-      "excludeFromTimeline": false
-    },
-    {
-      "id": "0jPL3Mg88ZQ",
-      "songId": "0jPL3Mg88ZQ",
-      "eventType": "new_content_detected",
-      "stateAfter": "released",
-      "timestamp": "2026-04-19T02:19:54.231Z",
-      "title": "SENTINELS",
-      "publishedAt": "2026-04-14T22:17:26Z",
-      "sourceUrl": "https://www.youtube.com/watch?v=0jPL3Mg88ZQ",
       "source": "youtube",
       "albumId": "",
       "albumTitle": "",
