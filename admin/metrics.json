@@ -1,62 +1,62 @@
 {
-  "generatedAt": "2026-12-10T08:00:15.122Z",
+  "generatedAt": "2026-12-11T08:00:15.076Z",
   "period": {
     "label": "December 2026 so far",
     "start": "2026-12-01",
     "end": "2026-12-31"
   },
   "headline": {
-    "sessions": 55,
-    "deltaPct": -30.4,
+    "sessions": 58,
+    "deltaPct": -26.6,
     "comparison": "vs November 2026"
   },
   "channels": [
     {
       "name": "Direct",
-      "sessions": 27,
-      "share": 49.1
+      "sessions": 28,
+      "share": 48.3
     },
     {
       "name": "Organic Social",
       "sessions": 12,
-      "share": 21.8
+      "share": 20.7
     },
     {
       "name": "Organic Search",
-      "sessions": 7,
-      "share": 12.7
+      "sessions": 8,
+      "share": 13.8
     }
   ],
   "geography": [
     {
       "name": "United States",
-      "sessions": 34,
-      "share": 59.6
+      "sessions": 36,
+      "share": 60
     },
     {
       "name": "China",
       "sessions": 5,
-      "share": 8.8
+      "share": 8.3
     },
     {
       "name": "Bangladesh",
       "sessions": 2,
-      "share": 3.5
+      "share": 3.3
     },
     {
       "name": "Brazil",
       "sessions": 2,
-      "share": 3.5
+      "share": 3.3
     },
     {
       "name": "Indonesia",
       "sessions": 2,
-      "share": 3.5
+      "share": 3.3
     },
     {
       "name": "Singapore",
       "sessions": 2,
-      "share": 3.5
+      "share": 3.3
     }
   ],
   "cities": [
@@ -94,7 +94,7 @@
   "events": [
     {
       "name": "scroll_depth",
-      "count": 72,
+      "count": 76,
       "engagedShare": null
     }
   ],
