@@ -1,100 +1,100 @@
 {
-  "generatedAt": "2026-12-11T08:00:15.076Z",
+  "generatedAt": "2026-12-12T08:00:15.124Z",
   "period": {
     "label": "December 2026 so far",
     "start": "2026-12-01",
     "end": "2026-12-31"
   },
   "headline": {
-    "sessions": 58,
-    "deltaPct": -26.6,
+    "sessions": 62,
+    "deltaPct": -21.5,
     "comparison": "vs November 2026"
   },
   "channels": [
     {
       "name": "Direct",
-      "sessions": 28,
-      "share": 48.3
+      "sessions": 30,
+      "share": 48.4
     },
     {
       "name": "Organic Social",
       "sessions": 12,
-      "share": 20.7
+      "share": 19.4
     },
     {
       "name": "Organic Search",
-      "sessions": 8,
-      "share": 13.8
+      "sessions": 10,
+      "share": 16.1
     }
   ],
   "geography": [
     {
       "name": "United States",
-      "sessions": 36,
-      "share": 60
+      "sessions": 38,
+      "share": 59.4
     },
     {
       "name": "China",
-      "sessions": 5,
-      "share": 8.3
+      "sessions": 6,
+      "share": 9.4
     },
     {
       "name": "Bangladesh",
       "sessions": 2,
-      "share": 3.3
+      "share": 3.1
     },
     {
       "name": "Brazil",
       "sessions": 2,
-      "share": 3.3
+      "share": 3.1
     },
     {
       "name": "Indonesia",
       "sessions": 2,
-      "share": 3.3
+      "share": 3.1
     },
     {
       "name": "Singapore",
       "sessions": 2,
-      "share": 3.3
+      "share": 3.1
     }
   ],
   "cities": [
     {
       "name": "(not set), Virginia",
       "sessions": 10,
-      "share": 20.4
+      "share": 19.6
     },
     {
       "name": "(not set)",
       "sessions": 6,
-      "share": 12.2
+      "share": 11.8
     },
     {
       "name": "Springfield, Nebraska",
       "sessions": 6,
-      "share": 12.2
+      "share": 11.8
     },
     {
       "name": "Banguntapan, Special Region of Yogyakarta",
       "sessions": 2,
-      "share": 4.1
+      "share": 3.9
     },
     {
-      "name": "Houston, Texas",
+      "name": "Clearwater, Florida",
       "sessions": 2,
-      "share": 4.1
+      "share": 3.9
     },
     {
-      "name": "Prineville, Oregon",
+      "name": "Dalian, Liaoning",
       "sessions": 2,
-      "share": 4.1
+      "share": 3.9
     }
   ],
   "events": [
     {
       "name": "scroll_depth",
-      "count": 76,
+      "count": 82,
       "engagedShare": null
     }
   ],
