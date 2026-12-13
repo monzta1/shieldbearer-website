@@ -7,6 +7,11 @@ Versioning note:
 - Major bumps track architecture-level changes
 - Always add the newest entry at the top of the file
 
+## v2.34.8 - December 2026
+- Fourth Spotify short link: /tt (TikTok) forwards to the Shieldbearer
+  Spotify artist page the same way as /ig, /fb and /yt, counted as a GA4
+  page_view on /tt and a listen_click labeled "short link tiktok".
+
 ## v2.34.7 - December 2026
 - Fixed a dead Spotify artist link (21erHgXhVTuSDq5ZOy0XFz, Spotify "Page
   not found") in the footers of 404, /are-you-an-ai-band, /god-uses-tools,
