@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T21:35:14.221Z",
+  "generated_at": "2026-12-13T03:35:14.468Z",
   "source": "YouTube",
   "channel": {
     "channel_id": "UCgL4mzUUcYtqxx-0IdjoqIw",
@@ -15,27 +15,27 @@
   },
   "windows": {
     "last_48h": {
-      "start": "2026-12-08",
-      "end": "2026-12-10"
+      "start": "2026-12-09",
+      "end": "2026-12-11"
     },
     "last_7": {
-      "start": "2026-12-05",
-      "end": "2026-12-12"
+      "start": "2026-12-06",
+      "end": "2026-12-13"
     },
     "last_30": {
-      "start": "2026-11-12",
-      "end": "2026-12-12"
+      "start": "2026-11-13",
+      "end": "2026-12-13"
     }
   },
   "watch_time": {
     "last_7": {
-      "views": 1686,
-      "watchMinutes": 470,
-      "avgViewDurationSec": 29
+      "views": 634,
+      "watchMinutes": 317,
+      "avgViewDurationSec": 68
     },
     "last_30": {
-      "views": 4174,
-      "watchMinutes": 1742,
+      "views": 4169,
+      "watchMinutes": 1738,
       "avgViewDurationSec": 52
     }
   },
@@ -44,7 +44,7 @@
       "code": "US",
       "name": "United States",
       "flag": "🇺🇸",
-      "views": 63
+      "views": 34
     }
   ],
   "last_30d_countries": [
@@ -174,7 +174,7 @@
       "videoId": "8khugdipSJM",
       "title": "God Rest Ye Merry Gentlemen (Metal Version) | Shieldbearer - Tidings of Comfort and Joy",
       "thumbnail": "https://i.ytimg.com/vi/8khugdipSJM/mqdefault.jpg",
-      "views": 8480,
+      "views": 8482,
       "likes": 27,
       "publishedAt": "2025-10-24T00:24:36Z",
       "url": "https://www.youtube.com/watch?v=8khugdipSJM"
@@ -223,11 +223,6 @@
     }
   ],
   "daily_views": [
-    {
-      "date": "2026-09-13",
-      "views": 15,
-      "minutes": 15
-    },
     {
       "date": "2026-09-14",
       "views": 11,
@@ -678,7 +673,7 @@
     {
       "source": "YT_SEARCH",
       "label": "YouTube search",
-      "views": 608
+      "views": 607
     },
     {
       "source": "YT_OTHER_PAGE",
@@ -688,12 +683,12 @@
     {
       "source": "SUBSCRIBER",
       "label": "From subscriptions",
-      "views": 126
+      "views": 125
     },
     {
       "source": "EXT_URL",
       "label": "External URL",
-      "views": 121
+      "views": 119
     },
     {
       "source": "RELATED_VIDEO",
@@ -713,7 +708,7 @@
     {
       "source": "PLAYLIST",
       "label": "From a playlist",
-      "views": 31
+      "views": 30
     },
     {
       "source": "NOTIFICATION",
