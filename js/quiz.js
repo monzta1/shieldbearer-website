@@ -406,7 +406,7 @@
     html += '<button class="btn btn--red" id="dlCard">Download your share card</button>';
     html += '<button class="btn btn--ghost" id="swapPath">Take the ' + other + ' quiz</button>';
     html += '<a href="/manifesto" class="btn btn--ghost">Read the Manifesto</a>';
-    html += '<a href="https://open.spotify.com/artist/1qxEc4mWmJQY0YjP11L0fG" target="_blank" rel="noopener" class="btn btn--ghost">Listen on Spotify</a>';
+    html += '<a href="https://open.spotify.com/artist/21erHgXhVTuSDq5ZOy0XFz" target="_blank" rel="noopener" class="btn btn--ghost">Listen on Spotify</a>';
     html += '</div>';
 
     html += '<div class="result-share">';

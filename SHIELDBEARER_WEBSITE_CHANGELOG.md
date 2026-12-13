@@ -7,6 +7,12 @@ Versioning note:
 - Major bumps track architecture-level changes
 - Always add the newest entry at the top of the file
 
+## v2.34.7 - December 2026
+- Fixed a dead Spotify artist link (21erHgXhVTuSDq5ZOy0XFz, Spotify "Page
+  not found") in the footers of 404, /are-you-an-ai-band, /god-uses-tools,
+  the archived artist-freedom pages, and the quiz result button in
+  js/quiz.js. All now point to the live artist page 21erHgXhVTuSDq5ZOy0XFz.
+
 ## v2.34.6 - December 2026
 - Per-platform Spotify short links: /ig, /fb and /yt each forward to the
   Shieldbearer Spotify artist page. Before forwarding, each page records a
