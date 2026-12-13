@@ -7,6 +7,14 @@ Versioning note:
 - Major bumps track architecture-level changes
 - Always add the newest entry at the top of the file
 
+## v2.34.13 - December 2026
+- /tiktok/: the posting form resets after a successful post and when the
+  browser restores the page with Back (title cleared, privacy back to
+  "Select privacy", interaction and disclosure boxes unticked, Post
+  disabled until privacy is chosen). Form fields no longer autofill.
+  Before, Back restored the old title and preselected "Followers".
+- tests/run-tests.js: jsdom regression test for the /tiktok/ form reset.
+
 ## v2.34.12 - December 2026
 - /tiktok/: when the local helper cannot be reached, the message now also
   says to allow Chrome's local network access prompt for this site (Chrome

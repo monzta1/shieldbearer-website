@@ -1158,6 +1158,57 @@ function makeScriptureDom(innerHtml, scriptureCfg) {
 })();
 
 // ----------------------------------------------------------------------
+// TikTok Publisher page (/tiktok/): the form must start clean, never
+// preselect privacy, and reset after a successful post and on a
+// back/forward cache restore (take 2 bug: old title kept, privacy
+// came back as "Followers").
+// ----------------------------------------------------------------------
+(async () => {
+  const html = fs.readFileSync(path.join(ROOT, "tiktok/index.html"), "utf8");
+  const replies = {
+    "/api/me": { logged_in: true, env: "sandbox", user: { display_name: "Shieldbearer" }, scopes: [],
+      creator: { creator_nickname: "Shieldbearer", creator_username: "shieldbearerusa",
+        privacy_level_options: ["FOLLOWER_OF_CREATOR", "MUTUAL_FOLLOW_FRIENDS", "SELF_ONLY"],
+        comment_disabled: false, duet_disabled: true, stitch_disabled: true, max_video_post_duration_sec: 600 } },
+    "/api/clips": [{ name: "cut 4.mp4", width: 1080, height: 1920, duration: 24, size: 14365133 }],
+    "/api/upload": { job: "j1" },
+    "/api/job?id=j1": { phase: "done", publish_id: "p1", status: "PUBLISH_COMPLETE", text: "Posted." }
+  };
+  const dom = new JSDOM(html, {
+    url: "https://shieldbearerusa.com/tiktok/", runScripts: "dangerously",
+    beforeParse(w) {
+      w.fetch = (u) => {
+        const key = String(u).replace("http://127.0.0.1:8790", "");
+        return Promise.resolve({ ok: key in replies, json: () => Promise.resolve(replies[key] || { error: "x" }) });
+      };
+      w.HTMLMediaElement.prototype.load = () => {};
+    }
+  });
+  for (let i = 0; i < 20; i += 1) await flushMicrotasks();
+  const d = dom.window.document, $ = (id) => d.getElementById(id);
+  const change = (id) => $(id).dispatchEvent(new dom.window.Event("change"));
+  assertEqual($("privacy").value, "", "tiktok: privacy starts unselected");
+  assert($("post").disabled, "tiktok: Post disabled until privacy is chosen");
+  assert($("c_duet").disabled && !$("c_duet").checked, "tiktok: duet greyed out per creator_info");
+  $("title").value = "Then He Brought The Light Back";
+  $("privacy").value = "SELF_ONLY"; change("privacy");
+  $("c_comment").checked = true;
+  assert(!$("post").disabled, "tiktok: Post enabled once privacy is chosen");
+  $("post").click();
+  for (let i = 0; i < 20; i += 1) await flushMicrotasks();
+  assertEqual($("title").value, "", "tiktok: title cleared after a successful post");
+  assertEqual($("privacy").value, "", "tiktok: privacy back to Select privacy after a post");
+  assert(!$("c_comment").checked, "tiktok: interactions unticked after a post");
+  assert($("post").disabled, "tiktok: Post disabled again after a post");
+  assert($("status").textContent.includes("PUBLISH_COMPLETE"), "tiktok: post status stays visible");
+  $("title").value = "stale"; $("privacy").value = "FOLLOWER_OF_CREATOR"; $("commercial").checked = true;
+  const ev = new dom.window.Event("pageshow"); ev.persisted = true;
+  dom.window.dispatchEvent(ev);
+  assertEqual([$("title").value, $("privacy").value, $("commercial").checked], ["", "", false],
+    "tiktok: back/forward restore resets the form");
+})();
+
+// ----------------------------------------------------------------------
 setTimeout(() => {
   console.log("\n=========================================");
   console.log(`Website JS tests: ${passed} passed, ${failed} failed`);

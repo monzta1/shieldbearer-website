@@ -50,13 +50,13 @@
   <div id="app" class="hide">
     <div class="row">
       <div class="col card">
-        <label>Clip <select id="clip"></select></label>
+        <label>Clip <select id="clip" autocomplete="off"></select></label>
         <video id="preview" controls playsinline></video>
         <p class="muted note" id="clipinfo"></p>
       </div>
       <div class="col card">
         <label>How to send
-          <select id="mode">
+          <select id="mode" autocomplete="off">
             <option value="direct">Post directly to TikTok</option>
             <option value="draft">Send as a draft to the TikTok inbox (finish and post in the app)</option>
           </select>
@@ -68,23 +68,23 @@
 
         <div id="directbox">
           <p class="note">Posting to: <b id="dnick"></b></p>
-          <label>Title <input type="text" id="title" maxlength="2200" placeholder="Write a title"></label>
+          <label>Title <input type="text" id="title" maxlength="2200" placeholder="Write a title" autocomplete="off"></label>
           <label>Who can view this post
-            <select id="privacy"><option value="" selected disabled>Select privacy</option></select>
+            <select id="privacy" autocomplete="off"><option value="" selected disabled>Select privacy</option></select>
           </label>
           <p class="note muted" id="sandboxnote"></p>
           <div>Allow users to:
-            <label class="inline"><input type="checkbox" id="c_comment"> Comment</label>
-            <label class="inline"><input type="checkbox" id="c_duet"> Duet</label>
-            <label class="inline"><input type="checkbox" id="c_stitch"> Stitch</label>
+            <label class="inline"><input type="checkbox" id="c_comment" autocomplete="off"> Comment</label>
+            <label class="inline"><input type="checkbox" id="c_duet" autocomplete="off"> Duet</label>
+            <label class="inline"><input type="checkbox" id="c_stitch" autocomplete="off"> Stitch</label>
           </div>
-          <label><input type="checkbox" id="aigc"> Label as AI-generated content</label>
+          <label><input type="checkbox" id="aigc" autocomplete="off"> Label as AI-generated content</label>
           <div class="card" style="margin:.8rem 0">
-            <label><input type="checkbox" id="commercial"> Disclose video content
+            <label><input type="checkbox" id="commercial" autocomplete="off"> Disclose video content
               <span class="muted note">(turn on if this video promotes a brand, product or service)</span></label>
             <div id="commbox" class="hide">
-              <label><input type="checkbox" id="b_yours"> Your brand <span class="muted note">You are promoting yourself or your own business.</span></label>
-              <label><input type="checkbox" id="b_branded"> Branded content <span class="muted note">You are promoting another brand or a third party.</span></label>
+              <label><input type="checkbox" id="b_yours" autocomplete="off"> Your brand <span class="muted note">You are promoting yourself or your own business.</span></label>
+              <label><input type="checkbox" id="b_branded" autocomplete="off"> Branded content <span class="muted note">You are promoting another brand or a third party.</span></label>
               <p class="note" id="commlabel"></p>
             </div>
           </div>
@@ -170,7 +170,7 @@
         return j('/api/clips').then(function (c) {
           clips = c;
           $('clip').innerHTML = clips.length ? clips.map(function (x, i) { return '<option value="' + i + '">' + esc(x.name.replace(/\.[^.]+$/, '')) + '</option>'; }).join('') : '<option>No vertical clips in the folder</option>';
-          showClip(); refresh();
+          showClip(); resetForm();
         });
       }).catch(function () {
         $('acct').innerHTML = '<p class="err">Cannot reach the Shieldbearer Publisher helper on this computer.</p>' +
@@ -198,6 +198,17 @@
       if ($('b_branded').checked && $('privacy').value === 'SELF_ONLY') p.push('Branded content visibility cannot be set to private.');
       var max = creator.max_video_post_duration_sec; if (max && c.duration > max) p.push('Clip is longer than ' + max + ' s.');
       return p;
+    }
+
+    /* Back to a clean form: no title, no privacy chosen (never preselected),
+       interactions and disclosure off. Used on load, after a successful post,
+       and when the browser restores the page from its back/forward cache. */
+    function resetForm() {
+      $('title').value = '';
+      $('privacy').selectedIndex = 0;
+      $('privacy').value = '';
+      ['c_comment', 'c_duet', 'c_stitch', 'aigc', 'commercial', 'b_yours', 'b_branded'].forEach(function (id) { $(id).checked = false; });
+      refresh();
     }
 
     function refresh() {
@@ -243,6 +254,7 @@
         if (d.fail_reason) h += '<br><span class="err">Reason: ' + esc(d.fail_reason) + '</span>';
         if (d.phase === 'error') h += '<span class="err">' + esc(d.error) + '</span>';
         $('status').innerHTML = h || 'Starting...';
+        if (d.phase === 'done' && d.status !== 'FAILED') { resetForm(); return; }
         if (d.phase === 'done' || d.phase === 'error') { refresh(); return; }
         setTimeout(function () { poll(job); }, 2000);
       });
@@ -262,6 +274,8 @@
         $('statsnote').textContent = v.length ? '' : 'TikTok returned no videos for this account.';
       }).catch(function (e) { $('statsnote').innerHTML = '<span class="err">' + esc(e.message) + '</span>'; });
     };
+
+    window.addEventListener('pageshow', function (e) { if (e.persisted && clips.length) resetForm(); });
 
     init();
   })();
