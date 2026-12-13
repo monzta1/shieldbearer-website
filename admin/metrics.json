@@ -1,100 +1,105 @@
 {
-  "generatedAt": "2026-12-12T08:00:15.124Z",
+  "generatedAt": "2026-12-13T08:00:15.644Z",
   "period": {
     "label": "December 2026 so far",
     "start": "2026-12-01",
     "end": "2026-12-31"
   },
   "headline": {
-    "sessions": 62,
-    "deltaPct": -21.5,
+    "sessions": 67,
+    "deltaPct": -15.2,
     "comparison": "vs November 2026"
   },
   "channels": [
     {
       "name": "Direct",
-      "sessions": 30,
-      "share": 48.4
+      "sessions": 32,
+      "share": 47.8
     },
     {
       "name": "Organic Social",
-      "sessions": 12,
-      "share": 19.4
+      "sessions": 15,
+      "share": 22.4
     },
     {
       "name": "Organic Search",
       "sessions": 10,
-      "share": 16.1
+      "share": 14.9
     }
   ],
   "geography": [
     {
       "name": "United States",
-      "sessions": 38,
-      "share": 59.4
+      "sessions": 39,
+      "share": 56.5
     },
     {
       "name": "China",
-      "sessions": 6,
-      "share": 9.4
+      "sessions": 7,
+      "share": 10.1
+    },
+    {
+      "name": "Sweden",
+      "sessions": 4,
+      "share": 5.8
+    },
+    {
+      "name": "Singapore",
+      "sessions": 3,
+      "share": 4.3
     },
     {
       "name": "Bangladesh",
       "sessions": 2,
-      "share": 3.1
+      "share": 2.9
     },
     {
       "name": "Brazil",
       "sessions": 2,
-      "share": 3.1
-    },
-    {
-      "name": "Indonesia",
-      "sessions": 2,
-      "share": 3.1
-    },
-    {
-      "name": "Singapore",
-      "sessions": 2,
-      "share": 3.1
+      "share": 2.9
     }
   ],
   "cities": [
     {
       "name": "(not set), Virginia",
       "sessions": 10,
-      "share": 19.6
+      "share": 18.2
     },
     {
       "name": "(not set)",
-      "sessions": 6,
-      "share": 11.8
+      "sessions": 7,
+      "share": 12.7
     },
     {
       "name": "Springfield, Nebraska",
-      "sessions": 6,
-      "share": 11.8
+      "sessions": 7,
+      "share": 12.7
+    },
+    {
+      "name": "Lulea, Norrbotten County",
+      "sessions": 3,
+      "share": 5.5
     },
     {
       "name": "Banguntapan, Special Region of Yogyakarta",
       "sessions": 2,
-      "share": 3.9
+      "share": 3.6
     },
     {
       "name": "Clearwater, Florida",
       "sessions": 2,
-      "share": 3.9
-    },
-    {
-      "name": "Dalian, Liaoning",
-      "sessions": 2,
-      "share": 3.9
+      "share": 3.6
     }
   ],
   "events": [
     {
       "name": "scroll_depth",
       "count": 82,
+      "engagedShare": null
+    },
+    {
+      "name": "listen_click",
+      "count": 2,
       "engagedShare": null
     }
   ],
