@@ -7,6 +7,19 @@ Versioning note:
 - Major bumps track architecture-level changes
 - Always add the newest entry at the top of the file
 
+## v2.34.9 - December 2026
+- New /terms (Terms of Service) and /privacy (Privacy Policy) pages, effective
+  2026-12-12, covering the site and the Shieldbearer Publisher TikTok app.
+  The privacy policy describes what the site actually collects: GA4 via GTM,
+  Microsoft Clarity, the visit log (IP, approximate location, user agent),
+  SentinelBot chat logs (Anthropic generates answers), quiz logs, and
+  Formspree forms.
+- New /tiktok/callback OAuth landing page (noindex, no analytics). It hands
+  the code and state to the local helper at localhost:8790 and shows the
+  code with a copy button as a fallback, or shows any error TikTok returns.
+- Footer: Terms and Privacy links added on pages with the standard footer
+  bottom row.
+
 ## v2.34.8 - December 2026
 - Fourth Spotify short link: /tt (TikTok) forwards to the Shieldbearer
   Spotify artist page the same way as /ig, /fb and /yt, counted as a GA4
