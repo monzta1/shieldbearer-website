@@ -7,6 +7,11 @@ Versioning note:
 - Major bumps track architecture-level changes
 - Always add the newest entry at the top of the file
 
+## v2.34.10 - December 2026
+- TikTok for Developers URL-prefix verification file at the site root
+  (tiktokgmAHZiEDP5jCd0OW3LA8CgAmmwL3BKRz.txt) so the Shieldbearer Publisher app can verify
+  shieldbearerusa.com.
+
 ## v2.34.9 - December 2026
 - New /terms (Terms of Service) and /privacy (Privacy Policy) pages, effective
   2026-12-12, covering the site and the Shieldbearer Publisher TikTok app.
