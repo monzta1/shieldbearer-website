@@ -173,8 +173,8 @@
           showClip(); refresh();
         });
       }).catch(function () {
-        $('acct').innerHTML = '<p class="err">The Shieldbearer Publisher helper is not running on this computer.</p>' +
-          '<p class="muted note">Start it with: python3 -I tiktok_api.py ui</p>';
+        $('acct').innerHTML = '<p class="err">Cannot reach the Shieldbearer Publisher helper on this computer.</p>' +
+          '<p class="muted note">Start it with: python3 -I tiktok_api.py ui. If Chrome asks to let this site connect to devices on your local network, choose Allow.</p>';
       });
       var p = new URLSearchParams(window.location.search);
       if (p.get('login')) history.replaceState(null, '', '/tiktok/');

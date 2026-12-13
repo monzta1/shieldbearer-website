@@ -7,6 +7,11 @@ Versioning note:
 - Major bumps track architecture-level changes
 - Always add the newest entry at the top of the file
 
+## v2.34.12 - December 2026
+- /tiktok/: when the local helper cannot be reached, the message now also
+  says to allow Chrome's local network access prompt for this site (Chrome
+  asks before a website may connect to 127.0.0.1).
+
 ## v2.34.11 - December 2026
 - New /tiktok/ page: the Shieldbearer Publisher front end (noindex, no
   analytics). It talks only to the local helper on 127.0.0.1:8790, which
