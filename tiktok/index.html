@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shieldbearer Publisher | Shieldbearer</title>
+  <meta name="description" content="Shieldbearer Publisher: posts Shieldbearer's own video clips to the Shieldbearer TikTok account.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="no-referrer">
+  <link rel="canonical" href="https://shieldbearerusa.com/tiktok/">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'self' https:; media-src http://127.0.0.1:8790; connect-src http://127.0.0.1:8790; base-uri 'none'; form-action 'none'">
+  <link rel="icon" href="/images/favicon.png">
+  <style>
+    body { margin: 0; background: #0d0d0d; color: #d8d4cc; font: 15px/1.5 system-ui, sans-serif; }
+    main { max-width: 980px; margin: 0 auto; padding: 1.5rem; }
+    header { display: flex; align-items: center; gap: 1rem; border-bottom: 1px solid #2a2a2a; padding-bottom: 1rem; }
+    header img { width: 96px; height: auto; }
+    h1 { color: #f0ebe0; font-size: 1.5rem; margin: 0; }
+    h2 { color: #f0ebe0; font-size: 1.1rem; margin-top: 2rem; }
+    a { color: #e0705f; }
+    .card { background: #151515; border: 1px solid #2a2a2a; padding: 1rem 1.2rem; margin: 1rem 0; }
+    button { background: #c0392b; color: #fff; border: 0; padding: .65rem 1.3rem; font-size: 1rem; cursor: pointer; min-height: 44px; }
+    button.secondary { background: #333; }
+    button:disabled { background: #555; cursor: not-allowed; }
+    select, input[type=text] { background: #0d0d0d; color: #f0ebe0; border: 1px solid #444; padding: .5rem; font-size: 1rem; width: 100%; box-sizing: border-box; }
+    label { display: block; margin: .5rem 0; }
+    .inline { display: inline-block; margin-right: 1.2rem; }
+    .muted { color: #8a857c; } .err { color: #e74c3c; } .note { font-size: .9rem; }
+    .row { display: flex; gap: 1.5rem; flex-wrap: wrap; } .col { flex: 1; min-width: 280px; }
+    video { width: 100%; max-height: 520px; background: #000; }
+    img.av { width: 48px; height: 48px; border-radius: 50%; vertical-align: middle; margin-right: .6rem; }
+    table { border-collapse: collapse; width: 100%; } td, th { border-bottom: 1px solid #2a2a2a; padding: .4rem; text-align: left; }
+    td.n, th.n { text-align: right; }
+    .hide { display: none; }
+    @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <img src="/images/logo-480.jpg" alt="Shieldbearer" width="480" height="320">
+    <div>
+      <h1>Shieldbearer Publisher</h1>
+      <p class="muted note" style="margin:0">Posts Shieldbearer's own clips to the Shieldbearer TikTok account. <span id="env"></span></p>
+    </div>
+  </header>
+
+  <div class="card" id="acct"><p class="muted">Checking the TikTok connection...</p></div>
+
+  <div id="app" class="hide">
+    <div class="row">
+      <div class="col card">
+        <label>Clip <select id="clip"></select></label>
+        <video id="preview" controls playsinline></video>
+        <p class="muted note" id="clipinfo"></p>
+      </div>
+      <div class="col card">
+        <label>How to send
+          <select id="mode">
+            <option value="direct">Post directly to TikTok</option>
+            <option value="draft">Send as a draft to the TikTok inbox (finish and post in the app)</option>
+          </select>
+        </label>
+
+        <div id="draftbox" class="hide">
+          <p class="note">The clip goes to the TikTok inbox of the account above as a draft. You add the caption, choose who can see it, and tap Post in the TikTok app. Nothing is published until you do.</p>
+        </div>
+
+        <div id="directbox">
+          <p class="note">Posting to: <b id="dnick"></b></p>
+          <label>Title <input type="text" id="title" maxlength="2200" placeholder="Write a title"></label>
+          <label>Who can view this post
+            <select id="privacy"><option value="" selected disabled>Select privacy</option></select>
+          </label>
+          <p class="note muted" id="sandboxnote"></p>
+          <div>Allow users to:
+            <label class="inline"><input type="checkbox" id="c_comment"> Comment</label>
+            <label class="inline"><input type="checkbox" id="c_duet"> Duet</label>
+            <label class="inline"><input type="checkbox" id="c_stitch"> Stitch</label>
+          </div>
+          <label><input type="checkbox" id="aigc"> Label as AI-generated content</label>
+          <div class="card" style="margin:.8rem 0">
+            <label><input type="checkbox" id="commercial"> Disclose video content
+              <span class="muted note">(turn on if this video promotes a brand, product or service)</span></label>
+            <div id="commbox" class="hide">
+              <label><input type="checkbox" id="b_yours"> Your brand <span class="muted note">You are promoting yourself or your own business.</span></label>
+              <label><input type="checkbox" id="b_branded"> Branded content <span class="muted note">You are promoting another brand or a third party.</span></label>
+              <p class="note" id="commlabel"></p>
+            </div>
+          </div>
+        </div>
+
+        <p class="note" id="declaration"></p>
+        <p class="note muted">After you post, TikTok may take a few minutes to process the video before it appears on the profile.</p>
+        <span id="postwrap"><button id="post" type="button">Post to TikTok</button></span>
+        <div id="status" class="card note hide" aria-live="polite"></div>
+      </div>
+    </div>
+
+    <h2>Your clips' stats</h2>
+    <div class="card">
+      <button id="loadstats" type="button" class="secondary">Load stats from TikTok</button>
+      <table id="stats" class="hide">
+        <thead><tr><th>Posted</th><th>Title</th><th class="n">Views</th><th class="n">Likes</th><th class="n">Comments</th><th class="n">Shares</th></tr></thead>
+        <tbody></tbody>
+      </table>
+      <p class="muted note" id="statsnote"></p>
+    </div>
+  </div>
+</main>
+<script>
+  /* Shieldbearer Publisher front end. It talks only to the local helper on this
+     computer (tiktok_api.py ui, http://127.0.0.1:8790). The TikTok client secret
+     and tokens stay in the helper; this page never sees them. No analytics. */
+  (function () {
+    var API = 'http://127.0.0.1:8790';
+    var LABELS = { PUBLIC_TO_EVERYONE: 'Everyone', MUTUAL_FOLLOW_FRIENDS: 'Friends', FOLLOWER_OF_CREATOR: 'Followers', SELF_ONLY: 'Only me' };
+    var MUSIC = 'https://www.tiktok.com/legal/page/global/music-usage-confirmation/en';
+    var BC = 'https://www.tiktok.com/legal/page/global/bc-policy/en';
+    var $ = function (id) { return document.getElementById(id); };
+    var esc = function (s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
+    var me = null, clips = [], creator = null;
+
+    function j(path, opts) {
+      return fetch(API + path, opts).then(function (r) {
+        return r.json().then(function (d) { if (!r.ok) throw new Error(d.error || r.status); return d; });
+      });
+    }
+
+    function login() {
+      j('/api/login-url').then(function (d) { window.location.assign(d.url); })
+        .catch(function (e) { $('acct').innerHTML = '<p class="err">' + esc(e.message) + '</p>'; });
+    }
+
+    function logout() {
+      j('/api/logout', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: '{}' })
+        .then(function () { window.location.replace('/tiktok/'); });
+    }
+
+    function init() {
+      j('/api/me').then(function (d) {
+        me = d;
+        $('env').textContent = me.env === 'sandbox' ? 'TikTok sandbox (test mode).' : '';
+        if (!me.logged_in) {
+          $('acct').innerHTML = '<p>Not connected to TikTok.</p><button id="login" type="button">Log in with TikTok</button>';
+          $('login').onclick = login;
+          return;
+        }
+        var u = me.user || {};
+        creator = me.creator || null;
+        $('acct').innerHTML = (u.avatar_url ? '<img class="av" src="' + esc(u.avatar_url) + '" alt="">' : '') +
+          'Connected to TikTok as <b>' + esc(u.display_name) + '</b> ' +
+          '<button id="logout" type="button" class="secondary" style="margin-left:1rem">Log out</button>' +
+          (me.creator_error ? '<p class="err note">' + esc(me.creator_error) + '</p>' : '');
+        $('logout').onclick = logout;
+        $('app').classList.remove('hide');
+        if (!creator) {
+          $('mode').value = 'draft';
+          $('mode').options[0].disabled = true;
+        } else {
+          $('dnick').textContent = creator.creator_nickname + ' (@' + creator.creator_username + ')';
+          (creator.privacy_level_options || []).forEach(function (p) {
+            var o = document.createElement('option'); o.value = p; o.textContent = LABELS[p] || p; $('privacy').appendChild(o);
+          });
+          [['c_comment', 'comment_disabled'], ['c_duet', 'duet_disabled'], ['c_stitch', 'stitch_disabled']].forEach(function (x) {
+            if (creator[x[1]]) { $(x[0]).disabled = true; $(x[0]).parentElement.classList.add('muted'); $(x[0]).parentElement.title = 'Turned off in this account\'s TikTok settings'; }
+          });
+          if (me.env === 'sandbox') $('sandboxnote').textContent = 'Test mode: until TikTok approves this app, direct posts can only be seen by the account owner (Only me).';
+        }
+        return j('/api/clips').then(function (c) {
+          clips = c;
+          $('clip').innerHTML = clips.length ? clips.map(function (x, i) { return '<option value="' + i + '">' + esc(x.name.replace(/\.[^.]+$/, '')) + '</option>'; }).join('') : '<option>No vertical clips in the folder</option>';
+          showClip(); refresh();
+        });
+      }).catch(function () {
+        $('acct').innerHTML = '<p class="err">The Shieldbearer Publisher helper is not running on this computer.</p>' +
+          '<p class="muted note">Start it with: python3 -I tiktok_api.py ui</p>';
+      });
+      var p = new URLSearchParams(window.location.search);
+      if (p.get('login')) history.replaceState(null, '', '/tiktok/');
+    }
+
+    function showClip() {
+      var c = clips[$('clip').value]; if (!c) return;
+      var src = API + '/clip/' + encodeURIComponent(c.name);
+      if ($('preview').getAttribute('src') !== src) $('preview').src = src;
+      var max = creator && creator.max_video_post_duration_sec;
+      $('clipinfo').innerHTML = c.width + ' x ' + c.height + ', ' + (c.duration || 0).toFixed(1) + ' s, ' + (c.size / 1048576).toFixed(1) + ' MB' +
+        (max && c.duration > max && $('mode').value === 'direct' ? '<br><span class="err">Longer than this account may post (' + max + ' s).</span>' : '');
+    }
+
+    function problems() {
+      var c = clips[$('clip').value]; if (!c) return ['Pick a clip.'];
+      if ($('mode').value === 'draft') return [];
+      var p = []; if (!creator) return ['Creator info not available.'];
+      if (!$('privacy').value) p.push('Choose who can view this post.');
+      if ($('commercial').checked && !$('b_yours').checked && !$('b_branded').checked) p.push('You need to indicate if your content promotes yourself, a third party, or both.');
+      if ($('b_branded').checked && $('privacy').value === 'SELF_ONLY') p.push('Branded content visibility cannot be set to private.');
+      var max = creator.max_video_post_duration_sec; if (max && c.duration > max) p.push('Clip is longer than ' + max + ' s.');
+      return p;
+    }
+
+    function refresh() {
+      var direct = $('mode').value === 'direct';
+      $('draftbox').classList.toggle('hide', direct); $('directbox').classList.toggle('hide', !direct);
+      $('commbox').classList.toggle('hide', !$('commercial').checked);
+      if (!$('commercial').checked) { $('b_yours').checked = false; $('b_branded').checked = false; }
+      var priv = $('privacy').value === 'SELF_ONLY';
+      $('b_branded').disabled = priv; if (priv) $('b_branded').checked = false;
+      $('b_branded').parentElement.title = priv ? 'Branded content visibility cannot be set to private.' : '';
+      var only = Array.prototype.find.call($('privacy').options, function (o) { return o.value === 'SELF_ONLY'; });
+      if (only) { only.disabled = $('b_branded').checked; only.title = $('b_branded').checked ? 'Branded content visibility cannot be set to private.' : ''; }
+      var y = $('b_yours').checked, b = $('b_branded').checked;
+      $('commlabel').textContent = b ? 'Your photo/video will be labeled as "Paid partnership".' : y ? 'Your photo/video will be labeled as "Promotional content".' : '';
+      $('declaration').innerHTML = direct && b
+        ? 'By posting, you agree to TikTok\'s <a href="' + BC + '" target="_blank" rel="noopener">Branded Content Policy</a> and <a href="' + MUSIC + '" target="_blank" rel="noopener">Music Usage Confirmation</a>.'
+        : 'By posting, you agree to TikTok\'s <a href="' + MUSIC + '" target="_blank" rel="noopener">Music Usage Confirmation</a>.';
+      $('post').textContent = direct ? 'Post to TikTok' : 'Upload to TikTok as draft';
+      var p = problems(); $('post').disabled = p.length > 0; $('postwrap').title = p.join(' ');
+      showClip();
+    }
+
+    ['mode', 'privacy', 'commercial', 'b_yours', 'b_branded', 'clip'].forEach(function (id) { $(id).addEventListener('change', refresh); });
+
+    $('post').onclick = function () {
+      var c = clips[$('clip').value], direct = $('mode').value === 'direct';
+      var body = { clip: c.name, mode: direct ? 'direct' : 'draft', consent: true, title: $('title').value, privacy_level: $('privacy').value,
+        allow_comment: $('c_comment').checked, allow_duet: $('c_duet').checked, allow_stitch: $('c_stitch').checked, is_aigc: $('aigc').checked,
+        commercial: $('commercial').checked, brand_organic: $('b_yours').checked, brand_content: $('b_branded').checked };
+      $('post').disabled = true;
+      var s = $('status'); s.classList.remove('hide'); s.textContent = 'Starting...';
+      j('/api/upload', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) })
+        .then(function (d) { poll(d.job); })
+        .catch(function (e) { s.innerHTML = '<span class="err">' + esc(e.message) + '</span>'; refresh(); });
+    };
+
+    function poll(job) {
+      j('/api/job?id=' + job).then(function (d) {
+        var h = '';
+        if (d.publish_id) h += 'Publish ID: <code>' + esc(d.publish_id) + '</code><br>';
+        if (d.phase === 'uploading') h += 'Uploading ' + (100 * d.sent / d.size).toFixed(0) + '% (' + d.chunks + ' chunk' + (d.chunks > 1 ? 's' : '') + ')';
+        else if (d.status) h += 'TikTok status: <b>' + esc(d.status) + '</b><br>' + esc(d.text || '');
+        if (d.fail_reason) h += '<br><span class="err">Reason: ' + esc(d.fail_reason) + '</span>';
+        if (d.phase === 'error') h += '<span class="err">' + esc(d.error) + '</span>';
+        $('status').innerHTML = h || 'Starting...';
+        if (d.phase === 'done' || d.phase === 'error') { refresh(); return; }
+        setTimeout(function () { poll(job); }, 2000);
+      });
+    }
+
+    $('loadstats').onclick = function () {
+      $('statsnote').textContent = 'Loading...';
+      j('/api/stats').then(function (v) {
+        $('stats').querySelector('tbody').innerHTML = v.map(function (x) {
+          var t = esc(x.title || x.video_description || x.id);
+          return '<tr><td>' + new Date(x.create_time * 1000).toLocaleDateString() + '</td><td>' +
+            (x.share_url ? '<a href="' + esc(x.share_url) + '" target="_blank" rel="noopener">' + t + '</a>' : t) +
+            '</td><td class="n">' + esc(x.view_count) + '</td><td class="n">' + esc(x.like_count) + '</td><td class="n">' +
+            esc(x.comment_count) + '</td><td class="n">' + esc(x.share_count) + '</td></tr>';
+        }).join('');
+        $('stats').classList.toggle('hide', !v.length);
+        $('statsnote').textContent = v.length ? '' : 'TikTok returned no videos for this account.';
+      }).catch(function (e) { $('statsnote').innerHTML = '<span class="err">' + esc(e.message) + '</span>'; });
+    };
+
+    init();
+  })();
+</script>
+</body>
+</html>

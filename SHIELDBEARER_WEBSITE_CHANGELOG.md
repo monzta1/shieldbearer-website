@@ -7,6 +7,20 @@ Versioning note:
 - Major bumps track architecture-level changes
 - Always add the newest entry at the top of the file
 
+## v2.34.11 - December 2026
+- New /tiktok/ page: the Shieldbearer Publisher front end (noindex, no
+  analytics). It talks only to the local helper on 127.0.0.1:8790, which
+  holds the TikTok secret and tokens in the macOS Keychain. Shows login and
+  logout, the connected account, a clip picker with preview, draft or direct
+  posting with TikTok's required privacy, interaction, disclosure and consent
+  controls, live post status and a stats table.
+- /tiktok/callback now hands the code to the helper by fetch and returns to
+  /tiktok/, so the address bar stays on shieldbearerusa.com. The old
+  localhost redirect and the copy box remain as the fallback.
+- scripts/test.sh: checks that the TikTok pages are noindex, connect only to
+  the local helper, load no analytics, carry no secret, and keep their
+  mirrors in sync.
+
 ## v2.34.10 - December 2026
 - TikTok for Developers URL-prefix verification file at the site root
   (tiktokgmAHZiEDP5jCd0OW3LA8CgAmmwL3BKRz.txt) so the Shieldbearer Publisher app can verify

@@ -393,6 +393,20 @@ else
   check "External target=_blank links carry rel=noopener" "true"
 fi
 
+# 28. TikTok Publisher pages (Shieldbearer Publisher app review). The
+#     front end may talk only to the local helper on 127.0.0.1:8790, must
+#     stay out of search, must load no analytics, and must never carry a
+#     client secret or token.
+for f in tiktok/index.html tiktok/callback/index.html; do
+  check "TikTok page is noindex: $f" "$(grep -q 'name="robots" content="noindex, nofollow"' "$f" && echo true || echo false)"
+  check "TikTok page connects only to the local helper: $f" "$(grep -q "connect-src http://127.0.0.1:8790;" "$f" && echo true || echo false)"
+  check "TikTok page loads no analytics: $f" "$(grep -qE 'googletagmanager|clarity|analytics.js' "$f" && echo false || echo true)"
+  check "TikTok page holds no secret or token: $f" "$(grep -qiE 'client_secret|access_token|refresh_token|act\.[A-Za-z0-9]{10}' "$f" && echo false || echo true)"
+done
+check "TikTok Publisher legacy mirror matches: tiktok.html" "$(diff -q tiktok.html tiktok/index.html >/dev/null && echo true || echo false)"
+check "TikTok callback mirror matches: tiktok/callback.html" "$(diff -q tiktok/callback.html tiktok/callback/index.html >/dev/null && echo true || echo false)"
+check "TikTok callback hands off to the helper API" "$(grep -q "127.0.0.1:8790/api/callback" tiktok/callback/index.html && echo true || echo false)"
+
 echo "========================================="
 echo "Results: $PASS passed, $FAIL failed"
 if [ $FAIL -gt 0 ]; then
