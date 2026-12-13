@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google Tag Manager -->
+  <script>
+    (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-N7SR64KL');
+  </script>
+  <!-- End Google Tag Manager -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shieldbearer on Spotify (from Facebook) | Shieldbearer</title>
+  <meta name="description" content="Shieldbearer on Spotify.">
+  <meta name="robots" content="noindex, follow">
+  <link rel="canonical" href="https://shieldbearerusa.com/fb" />
+  <meta property="og:title" content="Shieldbearer on Spotify" />
+  <meta property="og:description" content="Listen to Shieldbearer on Spotify." />
+  <meta property="og:image" content="https://shieldbearerusa.com/images/og-shieldbearer-1200x630.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:url" content="https://shieldbearerusa.com/fb" />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Shieldbearer on Spotify" />
+  <meta name="twitter:description" content="Listen to Shieldbearer on Spotify." />
+  <meta name="twitter:image" content="https://shieldbearerusa.com/images/og-shieldbearer-1200x630.jpg" />
+  <!-- Security meta tags -->
+  <meta http-equiv="X-Content-Type-Options" content="nosniff">
+  <meta http-equiv="X-Frame-Options" content="SAMEORIGIN">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Content-Security-Policy" content="
+    default-src 'self';
+    script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com https://tagassistant.google.com https://www.clarity.ms https://scripts.clarity.ms;
+    style-src 'self' 'unsafe-inline';
+    img-src 'self' data: https://www.google-analytics.com https://www.googletagmanager.com https://www.clarity.ms https://c.clarity.ms;
+    connect-src 'self' https://www.google-analytics.com https://region1.google-analytics.com https://stats.g.doubleclick.net https://www.googletagmanager.com https://www.clarity.ms https://c.clarity.ms https://j.clarity.ms https://tagassistant.google.com;
+  ">
+  <noscript><meta http-equiv="refresh" content="0; url=https://open.spotify.com/artist/21erHgXhVTuSDq5ZOy0XFz"></noscript>
+  <link rel="icon" href="/images/favicon.png">
+  <style>
+    body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center; background: #0d0d0d; color: #c9c5be; font-family: system-ui, sans-serif; text-align: center; padding: 1.5rem; box-sizing: border-box; }
+    a { color: #e74c3c; font-size: 1.1rem; display: inline-block; padding: .75rem 1rem; }
+  </style>
+</head>
+<body>
+  <p>Opening Shieldbearer on Spotify.<br><a href="https://open.spotify.com/artist/21erHgXhVTuSDq5ZOy0XFz" rel="noopener">Tap here if it does not open.</a></p>
+  <script src="/js/config.js"></script>
+  <script src="/js/analytics.js"></script>
+  <script>
+    /* Per-platform short link: count the visit, then forward to Spotify.
+       page_view lands on /fb; listen_click carries from_path /fb. */
+    (function () {
+      var dest = 'https://open.spotify.com/artist/21erHgXhVTuSDq5ZOy0XFz';
+      var done = false;
+      function go() { if (done) return; done = true; window.location.replace(dest); }
+      if (window.sbTrack) {
+        window.sbTrack('listen_click', {
+          platform: 'spotify', track_name: 'artist', from_path: '/fb',
+          to_url: dest, label: 'short link facebook',
+          eventCallback: go, eventTimeout: 1200
+        });
+      }
+      setTimeout(go, 1500);
+    })();
+  </script>
+</body>
+</html>

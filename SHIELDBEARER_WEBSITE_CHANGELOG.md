@@ -7,6 +7,15 @@ Versioning note:
 - Major bumps track architecture-level changes
 - Always add the newest entry at the top of the file
 
+## v2.34.6 - December 2026
+- Per-platform Spotify short links: /ig, /fb and /yt each forward to the
+  Shieldbearer Spotify artist page. Before forwarding, each page records a
+  GA4 page_view on its own path and a listen_click (platform spotify,
+  from_path /ig, /fb or /yt) through sbTrack, so Spotify clicks can be
+  counted per social platform. Redirect waits for GTM (1.2 s cap, 1.5 s
+  hard fallback); no-JS visitors get a meta refresh and a plain link.
+  Pages are noindex and stay out of the sitemap.
+
 ## v2.34.5 - December 2026
 - Homepage MusicGroup JSON-LD sameAs: added the new Wikidata item
   (Q142385485) and MusicBrainz artist (ff5a8c55-fad8-4368-a6a2-35bac4f636c7),
