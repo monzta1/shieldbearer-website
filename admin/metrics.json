@@ -1,104 +1,109 @@
 {
-  "generatedAt": "2026-12-13T08:00:15.644Z",
+  "generatedAt": "2026-12-14T08:00:14.888Z",
   "period": {
     "label": "December 2026 so far",
     "start": "2026-12-01",
     "end": "2026-12-31"
   },
   "headline": {
-    "sessions": 67,
-    "deltaPct": -15.2,
+    "sessions": 72,
+    "deltaPct": -8.9,
     "comparison": "vs November 2026"
   },
   "channels": [
     {
       "name": "Direct",
-      "sessions": 32,
-      "share": 47.8
+      "sessions": 35,
+      "share": 48.6
     },
     {
       "name": "Organic Social",
       "sessions": 15,
-      "share": 22.4
+      "share": 20.8
     },
     {
       "name": "Organic Search",
-      "sessions": 10,
-      "share": 14.9
+      "sessions": 12,
+      "share": 16.7
     }
   ],
   "geography": [
     {
       "name": "United States",
-      "sessions": 39,
-      "share": 56.5
+      "sessions": 41,
+      "share": 55.4
     },
     {
       "name": "China",
-      "sessions": 7,
-      "share": 10.1
+      "sessions": 8,
+      "share": 10.8
+    },
+    {
+      "name": "Singapore",
+      "sessions": 4,
+      "share": 5.4
     },
     {
       "name": "Sweden",
       "sessions": 4,
-      "share": 5.8
-    },
-    {
-      "name": "Singapore",
-      "sessions": 3,
-      "share": 4.3
+      "share": 5.4
     },
     {
       "name": "Bangladesh",
       "sessions": 2,
-      "share": 2.9
+      "share": 2.7
     },
     {
       "name": "Brazil",
       "sessions": 2,
-      "share": 2.9
+      "share": 2.7
     }
   ],
   "cities": [
     {
       "name": "(not set), Virginia",
       "sessions": 10,
-      "share": 18.2
+      "share": 17.2
     },
     {
       "name": "(not set)",
       "sessions": 7,
-      "share": 12.7
+      "share": 12.1
     },
     {
       "name": "Springfield, Nebraska",
       "sessions": 7,
-      "share": 12.7
+      "share": 12.1
+    },
+    {
+      "name": "Clearwater, Florida",
+      "sessions": 3,
+      "share": 5.2
     },
     {
       "name": "Lulea, Norrbotten County",
       "sessions": 3,
-      "share": 5.5
+      "share": 5.2
     },
     {
-      "name": "Banguntapan, Special Region of Yogyakarta",
-      "sessions": 2,
-      "share": 3.6
-    },
-    {
-      "name": "Clearwater, Florida",
-      "sessions": 2,
-      "share": 3.6
+      "name": "Singapore",
+      "sessions": 3,
+      "share": 5.2
     }
   ],
   "events": [
     {
       "name": "scroll_depth",
-      "count": 82,
+      "count": 88,
       "engagedShare": null
     },
     {
       "name": "listen_click",
+      "count": 2,
+      "engagedShare": null
+    },
+    {
+      "name": "merch_click",
       "count": 2,
       "engagedShare": null
     }
