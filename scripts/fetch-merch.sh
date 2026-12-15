@@ -24,10 +24,8 @@ trap 'rm -f "$TMP"' EXIT
 curl -sfL "$PRODUCTS_URL" -o "$TMP"
 
 python3 - "$TMP" "$OUT" <<'PY'
-import sys, json, re
+import sys, json, re, time, subprocess
 import xml.etree.ElementTree as ET
-from urllib.request import urlopen, Request
-from urllib.error import URLError
 
 NS = {
     "s": "http://www.sitemaps.org/schemas/sitemap/0.9",
@@ -76,17 +74,47 @@ def trim(text, max_chars=200):
         text = text[:max_chars - 1].rstrip() + "..."
     return text
 
-for item in items:
+# Previous bake, keyed by product URL. If a product page fetch fails
+# (Shopify answers 429 when hit in a burst), keep the description we
+# already had instead of blanking it.
+previous = {}
+try:
+    with open(out_path, encoding="utf-8") as f:
+        for p in json.load(f).get("products", []):
+            if p.get("url"):
+                previous[p["url"]] = p.get("description", "")
+except (OSError, ValueError):
+    pass
+
+def fetch_html(url, attempts=3):
+    """GET a product page with curl. Shopify answers 429 to HTTP/1.1
+    clients such as Python's urllib, while curl negotiates HTTP/2 and
+    gets a 200. Retries with a growing wait if it still says 429."""
+    for attempt in range(attempts):
+        result = subprocess.run(
+            ["curl", "-sL", "--max-time", "15", "-A", "shieldbearer-merch-baker/1.0",
+             "-w", "\n%{http_code}", url],
+            capture_output=True, text=True, errors="ignore",
+        )
+        body, _, code = result.stdout.rpartition("\n")
+        if code == "200":
+            return body
+        if code != "429" or attempt == attempts - 1:
+            raise RuntimeError(f"HTTP {code or 'error'}")
+        time.sleep(5 * (attempt + 1))
+
+for index, item in enumerate(items):
+    if index:
+        time.sleep(1.5)  # space requests out; Shopify rate-limits bursts
     desc = ""
     try:
-        req = Request(item["url"], headers={"User-Agent": "shieldbearer-merch-baker/1.0"})
-        with urlopen(req, timeout=10) as resp:
-            html = resp.read().decode("utf-8", errors="ignore")
-        m = META_RE.search(html)
+        m = META_RE.search(fetch_html(item["url"]))
         if m:
             desc = trim(m.group(1))
-    except (URLError, TimeoutError, Exception) as error:
-        print(f"  warn: could not fetch description for {item['title']}: {error}", file=sys.stderr)
+    except Exception as error:
+        desc = previous.get(item["url"], "")
+        kept = " (kept previous)" if desc else ""
+        print(f"  warn: could not fetch description for {item['title']}: {error}{kept}", file=sys.stderr)
     item["description"] = desc
 
 with open(out_path, "w", encoding="utf-8") as f:
