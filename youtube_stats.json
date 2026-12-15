@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T21:35:14.029Z",
+  "generated_at": "2026-12-15T03:35:14.289Z",
   "source": "YouTube",
   "channel": {
     "channel_id": "UCgL4mzUUcYtqxx-0IdjoqIw",
@@ -15,28 +15,28 @@
   },
   "windows": {
     "last_48h": {
-      "start": "2026-12-10",
-      "end": "2026-12-12"
+      "start": "2026-12-11",
+      "end": "2026-12-13"
     },
     "last_7": {
-      "start": "2026-12-07",
-      "end": "2026-12-14"
+      "start": "2026-12-08",
+      "end": "2026-12-15"
     },
     "last_30": {
-      "start": "2026-11-14",
-      "end": "2026-12-14"
+      "start": "2026-11-15",
+      "end": "2026-12-15"
     }
   },
   "watch_time": {
     "last_7": {
-      "views": 737,
-      "watchMinutes": 343,
-      "avgViewDurationSec": 64
+      "views": 633,
+      "watchMinutes": 301,
+      "avgViewDurationSec": 74
     },
     "last_30": {
-      "views": 4296,
-      "watchMinutes": 1775,
-      "avgViewDurationSec": 51
+      "views": 4194,
+      "watchMinutes": 1547,
+      "avgViewDurationSec": 46
     }
   },
   "last_48h_countries": [
@@ -52,7 +52,7 @@
       "code": "US",
       "name": "United States",
       "flag": "🇺🇸",
-      "views": 1140
+      "views": 1109
     },
     {
       "code": "JP",
@@ -156,7 +156,7 @@
       "videoId": "vBGEIMXs6h0",
       "title": "Celestial Shield (Lyric Video) – Shieldbearer | Christian Metal | Israel, Prophecy & Warfare",
       "thumbnail": "https://i.ytimg.com/vi/vBGEIMXs6h0/mqdefault.jpg",
-      "views": 12078,
+      "views": 12079,
       "likes": 526,
       "publishedAt": "2025-07-15T02:04:57Z",
       "url": "https://www.youtube.com/watch?v=vBGEIMXs6h0"
@@ -174,8 +174,8 @@
       "videoId": "8khugdipSJM",
       "title": "God Rest Ye Merry Gentlemen (Metal Version) | Shieldbearer - Tidings of Comfort and Joy",
       "thumbnail": "https://i.ytimg.com/vi/8khugdipSJM/mqdefault.jpg",
-      "views": 8493,
-      "likes": 27,
+      "views": 8497,
+      "likes": 28,
       "publishedAt": "2025-10-24T00:24:36Z",
       "url": "https://www.youtube.com/watch?v=8khugdipSJM"
     }
@@ -214,20 +214,15 @@
       "views": 349
     },
     {
-      "videoId": "6tygBKCVVTs",
-      "title": "Terminator Theme x Carol of the Bells (Metal Christmas) | Shieldbearer - Redemption",
-      "thumbnail": "https://i.ytimg.com/vi/6tygBKCVVTs/mqdefault.jpg",
-      "publishedAt": "2026-11-14T14:33:30Z",
-      "url": "https://www.youtube.com/watch?v=6tygBKCVVTs",
-      "views": 192
+      "videoId": "H7ln7Mg1ZvU",
+      "title": "Carol of the Bells, But It's Metal (Terminator Theme) | Shieldbearer #Shorts",
+      "thumbnail": "https://i.ytimg.com/vi/H7ln7Mg1ZvU/mqdefault.jpg",
+      "publishedAt": "2026-11-23T17:00:23Z",
+      "url": "https://www.youtube.com/watch?v=H7ln7Mg1ZvU",
+      "views": 166
     }
   ],
   "daily_views": [
-    {
-      "date": "2026-09-15",
-      "views": 2,
-      "minutes": 0
-    },
     {
       "date": "2026-09-16",
       "views": 6,
@@ -678,42 +673,42 @@
     {
       "source": "YT_SEARCH",
       "label": "YouTube search",
-      "views": 653
+      "views": 645
     },
     {
       "source": "YT_OTHER_PAGE",
       "label": "Other YouTube page",
-      "views": 133
+      "views": 130
     },
     {
       "source": "SUBSCRIBER",
       "label": "From subscriptions",
-      "views": 125
+      "views": 112
     },
     {
       "source": "EXT_URL",
       "label": "External URL",
-      "views": 119
-    },
-    {
-      "source": "RELATED_VIDEO",
-      "label": "Related video",
-      "views": 96
+      "views": 102
     },
     {
       "source": "NO_LINK_OTHER",
       "label": "No referrer",
-      "views": 84
+      "views": 76
     },
     {
       "source": "YT_CHANNEL",
       "label": "Channel page",
-      "views": 60
+      "views": 59
+    },
+    {
+      "source": "RELATED_VIDEO",
+      "label": "Related video",
+      "views": 47
     },
     {
       "source": "PLAYLIST",
       "label": "From a playlist",
-      "views": 33
+      "views": 30
     },
     {
       "source": "NOTIFICATION",
