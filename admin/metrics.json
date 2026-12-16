@@ -1,100 +1,100 @@
 {
-  "generatedAt": "2026-12-15T08:00:15.246Z",
+  "generatedAt": "2026-12-16T08:00:15.091Z",
   "period": {
     "label": "December 2026 so far",
     "start": "2026-12-01",
     "end": "2026-12-31"
   },
   "headline": {
-    "sessions": 80,
-    "deltaPct": 1.3,
+    "sessions": 83,
+    "deltaPct": 5.1,
     "comparison": "vs November 2026"
   },
   "channels": [
     {
       "name": "Direct",
       "sessions": 39,
-      "share": 48.8
+      "share": 47
     },
     {
       "name": "Organic Search",
-      "sessions": 15,
-      "share": 18.8
+      "sessions": 18,
+      "share": 21.7
     },
     {
       "name": "Organic Social",
       "sessions": 15,
-      "share": 18.8
+      "share": 18.1
     }
   ],
   "geography": [
     {
       "name": "United States",
-      "sessions": 44,
-      "share": 53
+      "sessions": 47,
+      "share": 54.7
     },
     {
       "name": "China",
       "sessions": 9,
-      "share": 10.8
+      "share": 10.5
     },
     {
       "name": "Singapore",
       "sessions": 4,
-      "share": 4.8
+      "share": 4.7
     },
     {
       "name": "Sweden",
       "sessions": 4,
-      "share": 4.8
+      "share": 4.7
     },
     {
       "name": "(not set)",
-      "sessions": 2,
-      "share": 2.4
+      "sessions": 3,
+      "share": 3.5
     },
     {
       "name": "Bangladesh",
       "sessions": 2,
-      "share": 2.4
+      "share": 2.3
     }
   ],
   "cities": [
     {
-      "name": "(not set), Virginia",
-      "sessions": 10,
-      "share": 16.1
+      "name": "(not set)",
+      "sessions": 11,
+      "share": 16.9
     },
     {
-      "name": "(not set)",
-      "sessions": 9,
-      "share": 14.5
+      "name": "(not set), Virginia",
+      "sessions": 10,
+      "share": 15.4
     },
     {
       "name": "Springfield, Nebraska",
       "sessions": 7,
-      "share": 11.3
+      "share": 10.8
     },
     {
       "name": "Clearwater, Florida",
-      "sessions": 5,
-      "share": 8.1
+      "sessions": 6,
+      "share": 9.2
     },
     {
       "name": "Lulea, Norrbotten County",
       "sessions": 3,
-      "share": 4.8
+      "share": 4.6
     },
     {
       "name": "Singapore",
       "sessions": 3,
-      "share": 4.8
+      "share": 4.6
     }
   ],
   "events": [
     {
       "name": "scroll_depth",
-      "count": 121,
+      "count": 159,
       "engagedShare": null
     },
     {
