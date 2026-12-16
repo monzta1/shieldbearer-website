@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T03:35:14.708Z",
+  "generated_at": "2026-12-16T21:35:14.753Z",
   "source": "YouTube",
   "channel": {
     "channel_id": "UCgL4mzUUcYtqxx-0IdjoqIw",
@@ -8,10 +8,10 @@
     "url": "https://www.youtube.com/channel/UCgL4mzUUcYtqxx-0IdjoqIw",
     "published_at": "2025-04-14T03:40:06.969878Z",
     "thumbnail": "https://yt3.ggpht.com/IpsLcp29bRpbou_LxaA2FazbHG9QfOHy_bcBiI8vkg_EBDaje4f78m2f1t4vsaB_gk5wqLLz=s800-c-k-c0x00ffffff-no-rj",
-    "views_lifetime": 250081,
+    "views_lifetime": 250154,
     "subscribers": 12200,
     "subscribers_hidden": false,
-    "video_count": 123
+    "video_count": 124
   },
   "windows": {
     "last_48h": {
@@ -29,13 +29,13 @@
   },
   "watch_time": {
     "last_7": {
-      "views": 647,
-      "watchMinutes": 157,
-      "avgViewDurationSec": 40
+      "views": 735,
+      "watchMinutes": 183,
+      "avgViewDurationSec": 42
     },
     "last_30": {
-      "views": 4258,
-      "watchMinutes": 1486,
+      "views": 4346,
+      "watchMinutes": 1512,
       "avgViewDurationSec": 44
     }
   },
@@ -156,7 +156,7 @@
       "videoId": "vBGEIMXs6h0",
       "title": "Celestial Shield (Lyric Video) – Shieldbearer | Christian Metal | Israel, Prophecy & Warfare",
       "thumbnail": "https://i.ytimg.com/vi/vBGEIMXs6h0/mqdefault.jpg",
-      "views": 12079,
+      "views": 12080,
       "likes": 526,
       "publishedAt": "2025-07-15T02:04:57Z",
       "url": "https://www.youtube.com/watch?v=vBGEIMXs6h0"
@@ -165,7 +165,7 @@
       "videoId": "9FHgbbVBT1A",
       "title": "Ruler of the Storm – Shieldbearer (Official Lyric Video | Christian Metal Anthem)",
       "thumbnail": "https://i.ytimg.com/vi/9FHgbbVBT1A/mqdefault.jpg",
-      "views": 9859,
+      "views": 9860,
       "likes": 717,
       "publishedAt": "2025-05-16T10:00:06Z",
       "url": "https://www.youtube.com/watch?v=9FHgbbVBT1A"
@@ -174,7 +174,7 @@
       "videoId": "8khugdipSJM",
       "title": "God Rest Ye Merry Gentlemen (Metal Version) | Shieldbearer - Tidings of Comfort and Joy",
       "thumbnail": "https://i.ytimg.com/vi/8khugdipSJM/mqdefault.jpg",
-      "views": 8501,
+      "views": 8503,
       "likes": 30,
       "publishedAt": "2025-10-24T00:24:36Z",
       "url": "https://www.youtube.com/watch?v=8khugdipSJM"
@@ -203,7 +203,7 @@
       "thumbnail": "https://i.ytimg.com/vi/ItogxDwG8ac/mqdefault.jpg",
       "publishedAt": "2026-11-25T19:05:00Z",
       "url": "https://www.youtube.com/watch?v=ItogxDwG8ac",
-      "views": 604
+      "views": 605
     },
     {
       "videoId": "8nFHKP125BY",
@@ -655,25 +655,30 @@
     },
     {
       "date": "2026-12-12",
-      "views": 68,
+      "views": 67,
       "minutes": 11
     },
     {
       "date": "2026-12-13",
       "views": 91,
       "minutes": 30
+    },
+    {
+      "date": "2026-12-14",
+      "views": 89,
+      "minutes": 26
     }
   ],
   "traffic_sources_30d": [
     {
       "source": "SHORTS",
       "label": "Shorts feed",
-      "views": 3033
+      "views": 3096
     },
     {
       "source": "YT_SEARCH",
       "label": "YouTube search",
-      "views": 670
+      "views": 686
     },
     {
       "source": "YT_OTHER_PAGE",
@@ -688,22 +693,22 @@
     {
       "source": "EXT_URL",
       "label": "External URL",
-      "views": 94
+      "views": 100
     },
     {
       "source": "NO_LINK_OTHER",
       "label": "No referrer",
-      "views": 77
+      "views": 78
     },
     {
       "source": "YT_CHANNEL",
       "label": "Channel page",
-      "views": 57
+      "views": 58
     },
     {
       "source": "RELATED_VIDEO",
       "label": "Related video",
-      "views": 47
+      "views": 48
     },
     {
       "source": "PLAYLIST",
