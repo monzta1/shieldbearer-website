@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T03:35:14.426Z",
+  "generated_at": "2026-12-17T21:35:14.103Z",
   "source": "YouTube",
   "channel": {
     "channel_id": "UCgL4mzUUcYtqxx-0IdjoqIw",
@@ -8,7 +8,7 @@
     "url": "https://www.youtube.com/channel/UCgL4mzUUcYtqxx-0IdjoqIw",
     "published_at": "2025-04-14T03:40:06.969878Z",
     "thumbnail": "https://yt3.ggpht.com/IpsLcp29bRpbou_LxaA2FazbHG9QfOHy_bcBiI8vkg_EBDaje4f78m2f1t4vsaB_gk5wqLLz=s800-c-k-c0x00ffffff-no-rj",
-    "views_lifetime": 250154,
+    "views_lifetime": 250297,
     "subscribers": 12200,
     "subscribers_hidden": false,
     "video_count": 124
@@ -29,14 +29,14 @@
   },
   "watch_time": {
     "last_7": {
-      "views": 448,
-      "watchMinutes": 124,
-      "avgViewDurationSec": 47
+      "views": 509,
+      "watchMinutes": 190,
+      "avgViewDurationSec": 62
     },
     "last_30": {
-      "views": 4330,
-      "watchMinutes": 1473,
-      "avgViewDurationSec": 43
+      "views": 4391,
+      "watchMinutes": 1538,
+      "avgViewDurationSec": 45
     }
   },
   "last_48h_countries": [],
@@ -167,7 +167,7 @@
       "videoId": "8khugdipSJM",
       "title": "God Rest Ye Merry Gentlemen (Metal Version) | Shieldbearer - Tidings of Comfort and Joy",
       "thumbnail": "https://i.ytimg.com/vi/8khugdipSJM/mqdefault.jpg",
-      "views": 8507,
+      "views": 8511,
       "likes": 31,
       "publishedAt": "2025-10-24T00:24:36Z",
       "url": "https://www.youtube.com/watch?v=8khugdipSJM"
@@ -648,50 +648,55 @@
     },
     {
       "date": "2026-12-13",
-      "views": 91,
+      "views": 89,
       "minutes": 30
     },
     {
       "date": "2026-12-14",
       "views": 89,
       "minutes": 26
+    },
+    {
+      "date": "2026-12-15",
+      "views": 63,
+      "minutes": 65
     }
   ],
   "traffic_sources_30d": [
     {
       "source": "SHORTS",
       "label": "Shorts feed",
-      "views": 3096
+      "views": 3129
     },
     {
       "source": "YT_SEARCH",
       "label": "YouTube search",
-      "views": 684
+      "views": 694
     },
     {
       "source": "YT_OTHER_PAGE",
       "label": "Other YouTube page",
-      "views": 132
+      "views": 133
     },
     {
       "source": "SUBSCRIBER",
       "label": "From subscriptions",
-      "views": 106
+      "views": 114
     },
     {
       "source": "EXT_URL",
       "label": "External URL",
-      "views": 98
+      "views": 102
     },
     {
       "source": "NO_LINK_OTHER",
       "label": "No referrer",
-      "views": 72
+      "views": 73
     },
     {
       "source": "YT_CHANNEL",
       "label": "Channel page",
-      "views": 55
+      "views": 59
     },
     {
       "source": "RELATED_VIDEO",
