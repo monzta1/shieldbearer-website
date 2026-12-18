@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T21:35:14.103Z",
+  "generated_at": "2026-12-18T03:35:13.665Z",
   "source": "YouTube",
   "channel": {
     "channel_id": "UCgL4mzUUcYtqxx-0IdjoqIw",
@@ -11,32 +11,32 @@
     "views_lifetime": 250297,
     "subscribers": 12200,
     "subscribers_hidden": false,
-    "video_count": 124
+    "video_count": 125
   },
   "windows": {
     "last_48h": {
-      "start": "2026-12-13",
-      "end": "2026-12-15"
+      "start": "2026-12-14",
+      "end": "2026-12-16"
     },
     "last_7": {
-      "start": "2026-12-10",
-      "end": "2026-12-17"
+      "start": "2026-12-11",
+      "end": "2026-12-18"
     },
     "last_30": {
-      "start": "2026-11-17",
-      "end": "2026-12-17"
+      "start": "2026-11-18",
+      "end": "2026-12-18"
     }
   },
   "watch_time": {
     "last_7": {
-      "views": 509,
-      "watchMinutes": 190,
-      "avgViewDurationSec": 62
+      "views": 373,
+      "watchMinutes": 168,
+      "avgViewDurationSec": 70
     },
     "last_30": {
-      "views": 4391,
-      "watchMinutes": 1538,
-      "avgViewDurationSec": 45
+      "views": 4369,
+      "watchMinutes": 1493,
+      "avgViewDurationSec": 44
     }
   },
   "last_48h_countries": [],
@@ -158,7 +158,7 @@
       "videoId": "9FHgbbVBT1A",
       "title": "Ruler of the Storm – Shieldbearer (Official Lyric Video | Christian Metal Anthem)",
       "thumbnail": "https://i.ytimg.com/vi/9FHgbbVBT1A/mqdefault.jpg",
-      "views": 9860,
+      "views": 9861,
       "likes": 717,
       "publishedAt": "2025-05-16T10:00:06Z",
       "url": "https://www.youtube.com/watch?v=9FHgbbVBT1A"
@@ -167,7 +167,7 @@
       "videoId": "8khugdipSJM",
       "title": "God Rest Ye Merry Gentlemen (Metal Version) | Shieldbearer - Tidings of Comfort and Joy",
       "thumbnail": "https://i.ytimg.com/vi/8khugdipSJM/mqdefault.jpg",
-      "views": 8511,
+      "views": 8514,
       "likes": 31,
       "publishedAt": "2025-10-24T00:24:36Z",
       "url": "https://www.youtube.com/watch?v=8khugdipSJM"
@@ -216,11 +216,6 @@
     }
   ],
   "daily_views": [
-    {
-      "date": "2026-09-18",
-      "views": 29,
-      "minutes": 72
-    },
     {
       "date": "2026-09-19",
       "views": 9,
@@ -671,7 +666,7 @@
     {
       "source": "YT_SEARCH",
       "label": "YouTube search",
-      "views": 694
+      "views": 687
     },
     {
       "source": "YT_OTHER_PAGE",
@@ -686,7 +681,7 @@
     {
       "source": "EXT_URL",
       "label": "External URL",
-      "views": 102
+      "views": 99
     },
     {
       "source": "NO_LINK_OTHER",
@@ -696,17 +691,17 @@
     {
       "source": "YT_CHANNEL",
       "label": "Channel page",
-      "views": 59
+      "views": 54
     },
     {
       "source": "RELATED_VIDEO",
       "label": "Related video",
-      "views": 48
+      "views": 43
     },
     {
       "source": "PLAYLIST",
       "label": "From a playlist",
-      "views": 30
+      "views": 28
     },
     {
       "source": "NOTIFICATION",
