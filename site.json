@@ -1,37 +1,44 @@
 {
-  "generatedAt": "2026-12-11T10:00:30.056Z",
+  "generatedAt": "2026-12-18T19:00:29.979Z",
   "source": "sentinelbot-event-consumer",
   "homepage": {
     "banner": {
-      "title": "O Come All Ye Faithful (Official Video)",
-      "image": "https://img.youtube.com/vi/9wW71spAzY8/hqdefault.jpg",
-      "sourceUrl": "https://www.youtube.com/watch?v=9wW71spAzY8",
-      "activeReleaseId": "9wW71spAzY8"
+      "title": "Tidings of Comfort and Joy (Official Video)",
+      "image": "https://img.youtube.com/vi/Bx2gtlscpS8/hqdefault.jpg",
+      "sourceUrl": "https://www.youtube.com/watch?v=Bx2gtlscpS8",
+      "activeReleaseId": "Bx2gtlscpS8"
     },
     "featuredRelease": {
-      "songId": "9wW71spAzY8",
-      "title": "O Come All Ye Faithful (Official Video)",
-      "videoId": "9wW71spAzY8",
-      "sourceUrl": "https://www.youtube.com/watch?v=9wW71spAzY8",
-      "artwork": "https://img.youtube.com/vi/9wW71spAzY8/hqdefault.jpg",
+      "songId": "Bx2gtlscpS8",
+      "title": "Tidings of Comfort and Joy (Official Video)",
+      "videoId": "Bx2gtlscpS8",
+      "sourceUrl": "https://www.youtube.com/watch?v=Bx2gtlscpS8",
+      "artwork": "https://img.youtube.com/vi/Bx2gtlscpS8/hqdefault.jpg",
       "lyrics": "",
-      "songMeaning": "He ran from the light. The light waited for him. Scripture-centered, christ, faith",
+      "songMeaning": "A river of light poured from the moon and ran through the whole world. It led the shepherds somewhere they never expected. Scripture-centered, christ, god",
       "reference": "",
       "scripture": {
         "ref": "",
         "quote": ""
       },
-      "publishedAt": "2026-12-08T11:28:10Z"
+      "publishedAt": "2026-12-18T17:00:37Z"
     },
-    "lastUpdatedAt": "2026-12-11T10:00:30.056Z"
+    "lastUpdatedAt": "2026-12-18T19:00:29.979Z"
   },
   "release": {
-    "id": "9wW71spAzY8",
+    "id": "Bx2gtlscpS8",
     "source": "release-detector-youtube",
-    "publishedAt": "2026-12-08T11:28:10Z",
-    "traceId": "youtube:9wW71spAzY8"
+    "publishedAt": "2026-12-18T17:00:37Z",
+    "traceId": "youtube:Bx2gtlscpS8"
   },
   "releaseIndex": {
+    "tidings of comfort and joy official video": {
+      "id": "Bx2gtlscpS8",
+      "title": "Tidings of Comfort and Joy (Official Video)",
+      "publishedAt": "2026-12-18T17:00:37Z",
+      "sourceUrl": "https://www.youtube.com/watch?v=Bx2gtlscpS8",
+      "traceId": "youtube:Bx2gtlscpS8"
+    },
     "o come all ye faithful official video": {
       "id": "9wW71spAzY8",
       "title": "O Come All Ye Faithful (Official Video)",
@@ -1974,6 +1981,25 @@
   ],
   "released": [
     {
+      "songId": "Bx2gtlscpS8",
+      "videoId": "Bx2gtlscpS8",
+      "title": "Tidings of Comfort and Joy (Official Video)",
+      "state": "released",
+      "traceId": "youtube:Bx2gtlscpS8",
+      "publishedAt": "2026-12-18T17:00:37Z",
+      "sourceUrl": "https://www.youtube.com/watch?v=Bx2gtlscpS8",
+      "artwork": "",
+      "lyrics": "",
+      "songMeaning": "A river of light poured from the moon and ran through the whole world. It led the shepherds somewhere they never expected. Scripture-centered, christ, god",
+      "reference": "",
+      "scripture": {
+        "ref": "",
+        "quote": ""
+      },
+      "updatedAt": "2026-12-18T19:00:29.979Z",
+      "contentHash": ""
+    },
+    {
       "songId": "9wW71spAzY8",
       "videoId": "9wW71spAzY8",
       "title": "O Come All Ye Faithful (Official Video)",
@@ -2071,8 +2097,26 @@
   ],
   "signalCount": 99,
   "comingSoonCount": 1,
-  "releasedCount": 5,
+  "releasedCount": 6,
   "events": [
+    {
+      "id": "Bx2gtlscpS8",
+      "songId": "Bx2gtlscpS8",
+      "eventType": "SONG_RELEASED",
+      "stateAfter": "released",
+      "timestamp": "2026-12-18T19:00:29.979Z",
+      "title": "Tidings of Comfort and Joy (Official Video)",
+      "publishedAt": "2026-12-18T17:00:37Z",
+      "sourceUrl": "https://www.youtube.com/watch?v=Bx2gtlscpS8",
+      "source": "release-detector-youtube",
+      "albumId": "",
+      "albumTitle": "",
+      "albumUrl": "",
+      "videoType": "",
+      "isShort": false,
+      "contentFormat": "full",
+      "excludeFromTimeline": false
+    },
     {
       "id": "9wW71spAzY8",
       "songId": "9wW71spAzY8",
@@ -3846,24 +3890,6 @@
       "title": "My Neighbors Are Listening to Metal Tonight (Whether They Like It or Not)",
       "publishedAt": "2026-03-15T01:41:29Z",
       "sourceUrl": "https://www.youtube.com/watch?v=JKbStFqCWn0",
-      "source": "youtube",
-      "albumId": "",
-      "albumTitle": "",
-      "albumUrl": "",
-      "videoType": "",
-      "isShort": false,
-      "contentFormat": "full",
-      "excludeFromTimeline": false
-    },
-    {
-      "id": "9zvO0HeoEIM",
-      "songId": "9zvO0HeoEIM",
-      "eventType": "new_content_detected",
-      "stateAfter": "released",
-      "timestamp": "2026-04-19T02:19:54.350Z",
-      "title": "Rabbit Pig",
-      "publishedAt": "2026-03-27T16:43:41Z",
-      "sourceUrl": "https://www.youtube.com/watch?v=9zvO0HeoEIM",
       "source": "youtube",
       "albumId": "",
       "albumTitle": "",
