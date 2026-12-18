@@ -1,57 +1,57 @@
 {
-  "generatedAt": "2026-12-17T08:00:17.473Z",
+  "generatedAt": "2026-12-18T08:00:15.324Z",
   "period": {
     "label": "December 2026 so far",
     "start": "2026-12-01",
     "end": "2026-12-31"
   },
   "headline": {
-    "sessions": 86,
-    "deltaPct": 8.9,
+    "sessions": 89,
+    "deltaPct": 12.7,
     "comparison": "vs November 2026"
   },
   "channels": [
     {
       "name": "Direct",
-      "sessions": 40,
-      "share": 46.5
+      "sessions": 42,
+      "share": 47.2
     },
     {
       "name": "Organic Search",
-      "sessions": 19,
-      "share": 22.1
+      "sessions": 20,
+      "share": 22.5
     },
     {
       "name": "Organic Social",
       "sessions": 16,
-      "share": 18.6
+      "share": 18
     }
   ],
   "geography": [
     {
       "name": "United States",
-      "sessions": 50,
-      "share": 56.2
+      "sessions": 52,
+      "share": 56.5
     },
     {
       "name": "China",
       "sessions": 9,
-      "share": 10.1
+      "share": 9.8
     },
     {
       "name": "Singapore",
-      "sessions": 4,
-      "share": 4.5
+      "sessions": 5,
+      "share": 5.4
     },
     {
       "name": "Sweden",
       "sessions": 4,
-      "share": 4.5
+      "share": 4.3
     },
     {
       "name": "(not set)",
       "sessions": 3,
-      "share": 3.4
+      "share": 3.3
     },
     {
       "name": "Bangladesh",
@@ -61,34 +61,34 @@
   ],
   "cities": [
     {
-      "name": "(not set)",
-      "sessions": 11,
-      "share": 16.4
+      "name": "(not set), Virginia",
+      "sessions": 12,
+      "share": 17.4
     },
     {
-      "name": "(not set), Virginia",
+      "name": "(not set)",
       "sessions": 11,
-      "share": 16.4
+      "share": 15.9
     },
     {
       "name": "Springfield, Nebraska",
       "sessions": 7,
-      "share": 10.4
+      "share": 10.1
     },
     {
       "name": "Clearwater, Florida",
       "sessions": 6,
-      "share": 9
+      "share": 8.7
     },
     {
       "name": "Lulea, Norrbotten County",
       "sessions": 3,
-      "share": 4.5
+      "share": 4.3
     },
     {
       "name": "Prineville, Oregon",
       "sessions": 3,
-      "share": 4.5
+      "share": 4.3
     }
   ],
   "events": [
