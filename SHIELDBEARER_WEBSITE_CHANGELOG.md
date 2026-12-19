@@ -7,6 +7,14 @@ Versioning note:
 - Major bumps track architecture-level changes
 - Always add the newest entry at the top of the file
 
+## v2.34.15 - December 2026
+- Spam guard on every Formspree form (Signal signup on home, music,
+  process and song-meanings, plus the contact enquiry form): a hidden
+  `_gotcha` honeypot field. Formspree drops any submission that fills
+  it, so bots are filtered while people never see the field. Prompted
+  by a bot burst on 2026-12-19 (5 signups 10 s apart from a domain
+  registered 5 days earlier).
+
 ## v2.34.14 - December 2026
 - Homepage merch rotator: data/merch.json re-baked from the Shopify
   sitemap. Adds the five new 2027 tee listings (SB Glyph Tee black and
