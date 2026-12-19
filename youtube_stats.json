@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T21:35:14.361Z",
+  "generated_at": "2026-12-19T03:35:14.042Z",
   "source": "YouTube",
   "channel": {
     "channel_id": "UCgL4mzUUcYtqxx-0IdjoqIw",
@@ -15,28 +15,28 @@
   },
   "windows": {
     "last_48h": {
-      "start": "2026-12-14",
-      "end": "2026-12-16"
+      "start": "2026-12-15",
+      "end": "2026-12-17"
     },
     "last_7": {
-      "start": "2026-12-11",
-      "end": "2026-12-18"
+      "start": "2026-12-12",
+      "end": "2026-12-19"
     },
     "last_30": {
-      "start": "2026-11-18",
-      "end": "2026-12-18"
+      "start": "2026-11-19",
+      "end": "2026-12-19"
     }
   },
   "watch_time": {
     "last_7": {
-      "views": 511,
-      "watchMinutes": 238,
+      "views": 446,
+      "watchMinutes": 203,
       "avgViewDurationSec": 77
     },
     "last_30": {
-      "views": 4507,
-      "watchMinutes": 1562,
-      "avgViewDurationSec": 45
+      "views": 4480,
+      "watchMinutes": 1479,
+      "avgViewDurationSec": 43
     }
   },
   "last_48h_countries": [
@@ -52,7 +52,7 @@
       "code": "US",
       "name": "United States",
       "flag": "🇺🇸",
-      "views": 1109
+      "views": 1096
     },
     {
       "code": "JP",
@@ -156,7 +156,7 @@
       "videoId": "vBGEIMXs6h0",
       "title": "Celestial Shield (Lyric Video) – Shieldbearer | Christian Metal | Israel, Prophecy & Warfare",
       "thumbnail": "https://i.ytimg.com/vi/vBGEIMXs6h0/mqdefault.jpg",
-      "views": 12080,
+      "views": 12082,
       "likes": 526,
       "publishedAt": "2025-07-15T02:04:57Z",
       "url": "https://www.youtube.com/watch?v=vBGEIMXs6h0"
@@ -165,7 +165,7 @@
       "videoId": "9FHgbbVBT1A",
       "title": "Ruler of the Storm – Shieldbearer (Official Lyric Video | Christian Metal Anthem)",
       "thumbnail": "https://i.ytimg.com/vi/9FHgbbVBT1A/mqdefault.jpg",
-      "views": 9861,
+      "views": 9862,
       "likes": 717,
       "publishedAt": "2025-05-16T10:00:06Z",
       "url": "https://www.youtube.com/watch?v=9FHgbbVBT1A"
@@ -174,7 +174,7 @@
       "videoId": "8khugdipSJM",
       "title": "God Rest Ye Merry Gentlemen (Metal Version) | Shieldbearer - Tidings of Comfort and Joy",
       "thumbnail": "https://i.ytimg.com/vi/8khugdipSJM/mqdefault.jpg",
-      "views": 8518,
+      "views": 8533,
       "likes": 31,
       "publishedAt": "2025-10-24T00:24:36Z",
       "url": "https://www.youtube.com/watch?v=8khugdipSJM"
@@ -223,11 +223,6 @@
     }
   ],
   "daily_views": [
-    {
-      "date": "2026-09-19",
-      "views": 9,
-      "minutes": 1
-    },
     {
       "date": "2026-09-20",
       "views": 21,
@@ -678,7 +673,7 @@
     {
       "source": "YT_SEARCH",
       "label": "YouTube search",
-      "views": 712
+      "views": 706
     },
     {
       "source": "YT_OTHER_PAGE",
@@ -688,32 +683,32 @@
     {
       "source": "SUBSCRIBER",
       "label": "From subscriptions",
-      "views": 122
+      "views": 121
     },
     {
       "source": "EXT_URL",
       "label": "External URL",
-      "views": 102
+      "views": 101
     },
     {
       "source": "NO_LINK_OTHER",
       "label": "No referrer",
-      "views": 74
+      "views": 72
     },
     {
       "source": "YT_CHANNEL",
       "label": "Channel page",
-      "views": 54
+      "views": 51
     },
     {
       "source": "RELATED_VIDEO",
       "label": "Related video",
-      "views": 47
+      "views": 34
     },
     {
       "source": "PLAYLIST",
       "label": "From a playlist",
-      "views": 28
+      "views": 27
     },
     {
       "source": "NOTIFICATION",
