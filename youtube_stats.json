@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T21:35:14.460Z",
+  "generated_at": "2026-12-20T03:35:14.233Z",
   "source": "YouTube",
   "channel": {
     "channel_id": "UCgL4mzUUcYtqxx-0IdjoqIw",
@@ -15,28 +15,28 @@
   },
   "windows": {
     "last_48h": {
-      "start": "2026-12-15",
-      "end": "2026-12-17"
+      "start": "2026-12-16",
+      "end": "2026-12-18"
     },
     "last_7": {
-      "start": "2026-12-12",
-      "end": "2026-12-19"
+      "start": "2026-12-13",
+      "end": "2026-12-20"
     },
     "last_30": {
-      "start": "2026-11-19",
-      "end": "2026-12-19"
+      "start": "2026-11-20",
+      "end": "2026-12-20"
     }
   },
   "watch_time": {
     "last_7": {
-      "views": 555,
-      "watchMinutes": 293,
-      "avgViewDurationSec": 93
+      "views": 488,
+      "watchMinutes": 281,
+      "avgViewDurationSec": 102
     },
     "last_30": {
-      "views": 4589,
-      "watchMinutes": 1569,
-      "avgViewDurationSec": 45
+      "views": 4554,
+      "watchMinutes": 1536,
+      "avgViewDurationSec": 44
     }
   },
   "last_48h_countries": [
@@ -156,7 +156,7 @@
       "videoId": "vBGEIMXs6h0",
       "title": "Celestial Shield (Lyric Video) – Shieldbearer | Christian Metal | Israel, Prophecy & Warfare",
       "thumbnail": "https://i.ytimg.com/vi/vBGEIMXs6h0/mqdefault.jpg",
-      "views": 12082,
+      "views": 12084,
       "likes": 526,
       "publishedAt": "2025-07-15T02:04:57Z",
       "url": "https://www.youtube.com/watch?v=vBGEIMXs6h0"
@@ -174,7 +174,7 @@
       "videoId": "8khugdipSJM",
       "title": "God Rest Ye Merry Gentlemen (Metal Version) | Shieldbearer - Tidings of Comfort and Joy",
       "thumbnail": "https://i.ytimg.com/vi/8khugdipSJM/mqdefault.jpg",
-      "views": 8538,
+      "views": 8542,
       "likes": 31,
       "publishedAt": "2025-10-24T00:24:36Z",
       "url": "https://www.youtube.com/watch?v=8khugdipSJM"
@@ -223,11 +223,6 @@
     }
   ],
   "daily_views": [
-    {
-      "date": "2026-09-20",
-      "views": 21,
-      "minutes": 21
-    },
     {
       "date": "2026-09-21",
       "views": 15,
@@ -673,12 +668,12 @@
     {
       "source": "SHORTS",
       "label": "Shorts feed",
-      "views": 3289
+      "views": 3270
     },
     {
       "source": "YT_SEARCH",
       "label": "YouTube search",
-      "views": 728
+      "views": 723
     },
     {
       "source": "YT_OTHER_PAGE",
@@ -688,17 +683,17 @@
     {
       "source": "SUBSCRIBER",
       "label": "From subscriptions",
-      "views": 125
+      "views": 122
     },
     {
       "source": "EXT_URL",
       "label": "External URL",
-      "views": 105
+      "views": 104
     },
     {
       "source": "NO_LINK_OTHER",
       "label": "No referrer",
-      "views": 72
+      "views": 71
     },
     {
       "source": "YT_CHANNEL",
@@ -706,28 +701,28 @@
       "views": 51
     },
     {
-      "source": "PLAYLIST",
-      "label": "From a playlist",
-      "views": 37
-    },
-    {
       "source": "RELATED_VIDEO",
       "label": "Related video",
       "views": 35
     },
     {
-      "source": "NOTIFICATION",
-      "label": "Notifications",
-      "views": 11
+      "source": "PLAYLIST",
+      "label": "From a playlist",
+      "views": 34
     },
     {
-      "source": "SHORTS_CONTENT_LINKS",
-      "label": "shorts content links",
-      "views": 2
+      "source": "NOTIFICATION",
+      "label": "Notifications",
+      "views": 9
     },
     {
       "source": "HASHTAGS",
       "label": "Hashtag pages",
+      "views": 1
+    },
+    {
+      "source": "SHORTS_CONTENT_LINKS",
+      "label": "shorts content links",
       "views": 1
     }
   ]
