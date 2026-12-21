@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T21:35:14.148Z",
+  "generated_at": "2026-12-21T03:35:14.342Z",
   "source": "YouTube",
   "channel": {
     "channel_id": "UCgL4mzUUcYtqxx-0IdjoqIw",
@@ -15,38 +15,31 @@
   },
   "windows": {
     "last_48h": {
-      "start": "2026-12-16",
-      "end": "2026-12-18"
+      "start": "2026-12-17",
+      "end": "2026-12-19"
     },
     "last_7": {
-      "start": "2026-12-13",
-      "end": "2026-12-20"
+      "start": "2026-12-14",
+      "end": "2026-12-21"
     },
     "last_30": {
-      "start": "2026-11-20",
-      "end": "2026-12-20"
+      "start": "2026-11-21",
+      "end": "2026-12-21"
     }
   },
   "watch_time": {
     "last_7": {
-      "views": 570,
-      "watchMinutes": 326,
-      "avgViewDurationSec": 95
+      "views": 481,
+      "watchMinutes": 296,
+      "avgViewDurationSec": 103
     },
     "last_30": {
-      "views": 4636,
-      "watchMinutes": 1581,
-      "avgViewDurationSec": 44
+      "views": 4517,
+      "watchMinutes": 1520,
+      "avgViewDurationSec": 43
     }
   },
-  "last_48h_countries": [
-    {
-      "code": "BR",
-      "name": "Brazil",
-      "flag": "🇧🇷",
-      "views": 0
-    }
-  ],
+  "last_48h_countries": [],
   "last_30d_countries": [
     {
       "code": "US",
@@ -219,15 +212,10 @@
       "thumbnail": "https://i.ytimg.com/vi/8khugdipSJM/mqdefault.jpg",
       "publishedAt": "2025-10-24T00:24:36Z",
       "url": "https://www.youtube.com/watch?v=8khugdipSJM",
-      "views": 168
+      "views": 167
     }
   ],
   "daily_views": [
-    {
-      "date": "2026-09-21",
-      "views": 15,
-      "minutes": 31
-    },
     {
       "date": "2026-09-22",
       "views": 11,
@@ -673,47 +661,47 @@
     {
       "source": "SHORTS",
       "label": "Shorts feed",
-      "views": 3290
+      "views": 3227
     },
     {
       "source": "YT_SEARCH",
       "label": "YouTube search",
-      "views": 762
-    },
-    {
-      "source": "SUBSCRIBER",
-      "label": "From subscriptions",
-      "views": 133
+      "views": 725
     },
     {
       "source": "YT_OTHER_PAGE",
       "label": "Other YouTube page",
-      "views": 133
+      "views": 132
+    },
+    {
+      "source": "SUBSCRIBER",
+      "label": "From subscriptions",
+      "views": 130
     },
     {
       "source": "EXT_URL",
       "label": "External URL",
-      "views": 107
+      "views": 106
     },
     {
       "source": "NO_LINK_OTHER",
       "label": "No referrer",
-      "views": 73
+      "views": 71
     },
     {
       "source": "YT_CHANNEL",
       "label": "Channel page",
-      "views": 51
+      "views": 44
     },
     {
       "source": "RELATED_VIDEO",
       "label": "Related video",
-      "views": 40
+      "views": 37
     },
     {
       "source": "PLAYLIST",
       "label": "From a playlist",
-      "views": 36
+      "views": 34
     },
     {
       "source": "NOTIFICATION",
