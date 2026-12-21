@@ -1,94 +1,94 @@
 {
-  "generatedAt": "2026-12-20T08:00:15.064Z",
+  "generatedAt": "2026-12-21T08:00:15.074Z",
   "period": {
     "label": "December 2026 so far",
     "start": "2026-12-01",
     "end": "2026-12-31"
   },
   "headline": {
-    "sessions": 104,
-    "deltaPct": 31.6,
+    "sessions": 108,
+    "deltaPct": 36.7,
     "comparison": "vs November 2026"
   },
   "channels": [
     {
       "name": "Direct",
-      "sessions": 53,
-      "share": 50.5
+      "sessions": 56,
+      "share": 51.9
     },
     {
       "name": "Organic Search",
-      "sessions": 23,
-      "share": 21.9
+      "sessions": 24,
+      "share": 22.2
     },
     {
       "name": "Organic Social",
       "sessions": 17,
-      "share": 16.2
+      "share": 15.7
     }
   ],
   "geography": [
     {
       "name": "United States",
-      "sessions": 64,
-      "share": 59.8
+      "sessions": 65,
+      "share": 58.6
     },
     {
       "name": "China",
-      "sessions": 9,
-      "share": 8.4
+      "sessions": 11,
+      "share": 9.9
     },
     {
       "name": "Singapore",
       "sessions": 5,
-      "share": 4.7
+      "share": 4.5
     },
     {
       "name": "Germany",
       "sessions": 4,
-      "share": 3.7
+      "share": 3.6
     },
     {
       "name": "Sweden",
       "sessions": 4,
-      "share": 3.7
+      "share": 3.6
     },
     {
       "name": "(not set)",
       "sessions": 3,
-      "share": 2.8
+      "share": 2.7
     }
   ],
   "cities": [
     {
       "name": "(not set), Virginia",
       "sessions": 14,
-      "share": 17.5
+      "share": 17.3
     },
     {
       "name": "(not set)",
-      "sessions": 11,
-      "share": 13.8
+      "sessions": 13,
+      "share": 16
     },
     {
       "name": "Springfield, Nebraska",
       "sessions": 7,
-      "share": 8.8
+      "share": 8.6
     },
     {
       "name": "Clearwater, Florida",
       "sessions": 6,
-      "share": 7.5
+      "share": 7.4
     },
     {
       "name": "Augusta, Georgia",
       "sessions": 5,
-      "share": 6.3
+      "share": 6.2
     },
     {
       "name": "San Jose, California",
       "sessions": 4,
-      "share": 5
+      "share": 4.9
     }
   ],
   "events": [
