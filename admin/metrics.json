@@ -1,57 +1,57 @@
 {
-  "generatedAt": "2026-12-21T08:00:15.074Z",
+  "generatedAt": "2026-12-22T08:00:33.092Z",
   "period": {
     "label": "December 2026 so far",
     "start": "2026-12-01",
     "end": "2026-12-31"
   },
   "headline": {
-    "sessions": 108,
-    "deltaPct": 36.7,
+    "sessions": 110,
+    "deltaPct": 39.2,
     "comparison": "vs November 2026"
   },
   "channels": [
     {
       "name": "Direct",
       "sessions": 56,
-      "share": 51.9
+      "share": 50.9
     },
     {
       "name": "Organic Search",
-      "sessions": 24,
-      "share": 22.2
+      "sessions": 26,
+      "share": 23.6
     },
     {
       "name": "Organic Social",
       "sessions": 17,
-      "share": 15.7
+      "share": 15.5
     }
   ],
   "geography": [
     {
       "name": "United States",
       "sessions": 65,
-      "share": 58.6
+      "share": 57.5
     },
     {
       "name": "China",
       "sessions": 11,
-      "share": 9.9
+      "share": 9.7
     },
     {
       "name": "Singapore",
       "sessions": 5,
-      "share": 4.5
+      "share": 4.4
     },
     {
       "name": "Germany",
       "sessions": 4,
-      "share": 3.6
+      "share": 3.5
     },
     {
       "name": "Sweden",
       "sessions": 4,
-      "share": 3.6
+      "share": 3.5
     },
     {
       "name": "(not set)",
@@ -61,29 +61,29 @@
   ],
   "cities": [
     {
-      "name": "(not set), Virginia",
+      "name": "(not set)",
       "sessions": 14,
-      "share": 17.3
+      "share": 17.1
     },
     {
-      "name": "(not set)",
-      "sessions": 13,
-      "share": 16
+      "name": "(not set), Virginia",
+      "sessions": 14,
+      "share": 17.1
     },
     {
       "name": "Springfield, Nebraska",
       "sessions": 7,
-      "share": 8.6
+      "share": 8.5
     },
     {
       "name": "Clearwater, Florida",
       "sessions": 6,
-      "share": 7.4
+      "share": 7.3
     },
     {
       "name": "Augusta, Georgia",
       "sessions": 5,
-      "share": 6.2
+      "share": 6.1
     },
     {
       "name": "San Jose, California",
