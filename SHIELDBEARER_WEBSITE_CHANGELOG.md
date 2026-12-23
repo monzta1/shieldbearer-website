@@ -7,6 +7,13 @@ Versioning note:
 - Major bumps track architecture-level changes
 - Always add the newest entry at the top of the file
 
+## v2.34.16 - December 2026
+- /interviews: two new Eternal Flames UK interviews published
+  2026-12-22, placed above the GALILEAN feature: Part I "Bandsoff and
+  the Human Behind the Console" and Part II "ToneCommand: Guitar Tone
+  Under Human Control" (both also in Polish on eternalflames.co.uk).
+  Added to the page's ItemList JSON-LD as positions 7 and 8.
+
 ## v2.34.15 - December 2026
 - Spam guard on every Formspree form (Signal signup on home, music,
   process and song-meanings, plus the contact enquiry form): a hidden
