@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T03:35:14.459Z",
+  "generated_at": "2026-12-23T21:35:14.327Z",
   "source": "YouTube",
   "channel": {
     "channel_id": "UCgL4mzUUcYtqxx-0IdjoqIw",
@@ -8,7 +8,7 @@
     "url": "https://www.youtube.com/channel/UCgL4mzUUcYtqxx-0IdjoqIw",
     "published_at": "2025-04-14T03:40:06.969878Z",
     "thumbnail": "https://yt3.ggpht.com/IpsLcp29bRpbou_LxaA2FazbHG9QfOHy_bcBiI8vkg_EBDaje4f78m2f1t4vsaB_gk5wqLLz=s800-c-k-c0x00ffffff-no-rj",
-    "views_lifetime": 250641,
+    "views_lifetime": 250786,
     "subscribers": 12200,
     "subscribers_hidden": false,
     "video_count": 128
@@ -29,13 +29,13 @@
   },
   "watch_time": {
     "last_7": {
-      "views": 407,
-      "watchMinutes": 283,
-      "avgViewDurationSec": 101
+      "views": 462,
+      "watchMinutes": 302,
+      "avgViewDurationSec": 94
     },
     "last_30": {
-      "views": 4434,
-      "watchMinutes": 1508,
+      "views": 4489,
+      "watchMinutes": 1528,
       "avgViewDurationSec": 43
     }
   },
@@ -167,7 +167,7 @@
       "videoId": "8khugdipSJM",
       "title": "God Rest Ye Merry Gentlemen (Metal Version) | Shieldbearer - Tidings of Comfort and Joy",
       "thumbnail": "https://i.ytimg.com/vi/8khugdipSJM/mqdefault.jpg",
-      "views": 8551,
+      "views": 8562,
       "likes": 31,
       "publishedAt": "2025-10-24T00:24:36Z",
       "url": "https://www.youtube.com/watch?v=8khugdipSJM"
@@ -212,7 +212,7 @@
       "thumbnail": "https://i.ytimg.com/vi/8khugdipSJM/mqdefault.jpg",
       "publishedAt": "2025-10-24T00:24:36Z",
       "url": "https://www.youtube.com/watch?v=8khugdipSJM",
-      "views": 170
+      "views": 175
     }
   ],
   "daily_views": [
@@ -648,30 +648,35 @@
     },
     {
       "date": "2026-12-19",
-      "views": 41,
+      "views": 40,
       "minutes": 39
     },
     {
       "date": "2026-12-20",
       "views": 38,
       "minutes": 44
+    },
+    {
+      "date": "2026-12-21",
+      "views": 56,
+      "minutes": 19
     }
   ],
   "traffic_sources_30d": [
     {
       "source": "SHORTS",
       "label": "Shorts feed",
-      "views": 3157
+      "views": 3164
     },
     {
       "source": "YT_SEARCH",
       "label": "YouTube search",
-      "views": 702
+      "views": 718
     },
     {
       "source": "SUBSCRIBER",
       "label": "From subscriptions",
-      "views": 145
+      "views": 171
     },
     {
       "source": "YT_OTHER_PAGE",
@@ -681,12 +686,12 @@
     {
       "source": "EXT_URL",
       "label": "External URL",
-      "views": 114
+      "views": 118
     },
     {
       "source": "NO_LINK_OTHER",
       "label": "No referrer",
-      "views": 72
+      "views": 73
     },
     {
       "source": "YT_CHANNEL",
@@ -701,7 +706,7 @@
     {
       "source": "PLAYLIST",
       "label": "From a playlist",
-      "views": 32
+      "views": 33
     },
     {
       "source": "NOTIFICATION",
