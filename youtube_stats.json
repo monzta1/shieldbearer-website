@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T03:35:14.014Z",
+  "generated_at": "2026-12-24T21:35:13.938Z",
   "source": "YouTube",
   "channel": {
     "channel_id": "UCgL4mzUUcYtqxx-0IdjoqIw",
@@ -8,10 +8,10 @@
     "url": "https://www.youtube.com/channel/UCgL4mzUUcYtqxx-0IdjoqIw",
     "published_at": "2025-04-14T03:40:06.969878Z",
     "thumbnail": "https://yt3.ggpht.com/IpsLcp29bRpbou_LxaA2FazbHG9QfOHy_bcBiI8vkg_EBDaje4f78m2f1t4vsaB_gk5wqLLz=s800-c-k-c0x00ffffff-no-rj",
-    "views_lifetime": 250786,
+    "views_lifetime": 250885,
     "subscribers": 12200,
     "subscribers_hidden": false,
-    "video_count": 129
+    "video_count": 131
   },
   "windows": {
     "last_48h": {
@@ -29,23 +29,30 @@
   },
   "watch_time": {
     "last_7": {
-      "views": 323,
-      "watchMinutes": 233,
-      "avgViewDurationSec": 93
+      "views": 455,
+      "watchMinutes": 271,
+      "avgViewDurationSec": 79
     },
     "last_30": {
-      "views": 4381,
-      "watchMinutes": 1501,
+      "views": 4513,
+      "watchMinutes": 1540,
       "avgViewDurationSec": 43
     }
   },
-  "last_48h_countries": [],
+  "last_48h_countries": [
+    {
+      "code": "US",
+      "name": "United States",
+      "flag": "🇺🇸",
+      "views": 35
+    }
+  ],
   "last_30d_countries": [
     {
       "code": "US",
       "name": "United States",
       "flag": "🇺🇸",
-      "views": 1096
+      "views": 1131
     },
     {
       "code": "JP",
@@ -167,7 +174,7 @@
       "videoId": "8khugdipSJM",
       "title": "God Rest Ye Merry Gentlemen (Metal Version) | Shieldbearer - Tidings of Comfort and Joy",
       "thumbnail": "https://i.ytimg.com/vi/8khugdipSJM/mqdefault.jpg",
-      "views": 8564,
+      "views": 8576,
       "likes": 31,
       "publishedAt": "2025-10-24T00:24:36Z",
       "url": "https://www.youtube.com/watch?v=8khugdipSJM"
@@ -212,7 +219,7 @@
       "thumbnail": "https://i.ytimg.com/vi/8khugdipSJM/mqdefault.jpg",
       "publishedAt": "2025-10-24T00:24:36Z",
       "url": "https://www.youtube.com/watch?v=8khugdipSJM",
-      "views": 174
+      "views": 178
     }
   ],
   "daily_views": [
@@ -655,23 +662,28 @@
       "date": "2026-12-21",
       "views": 56,
       "minutes": 19
+    },
+    {
+      "date": "2026-12-22",
+      "views": 132,
+      "minutes": 38
     }
   ],
   "traffic_sources_30d": [
     {
       "source": "SHORTS",
       "label": "Shorts feed",
-      "views": 3128
+      "views": 3189
     },
     {
       "source": "YT_SEARCH",
       "label": "YouTube search",
-      "views": 662
+      "views": 722
     },
     {
       "source": "SUBSCRIBER",
       "label": "From subscriptions",
-      "views": 165
+      "views": 171
     },
     {
       "source": "YT_OTHER_PAGE",
@@ -681,12 +693,12 @@
     {
       "source": "EXT_URL",
       "label": "External URL",
-      "views": 117
+      "views": 119
     },
     {
       "source": "NO_LINK_OTHER",
       "label": "No referrer",
-      "views": 73
+      "views": 74
     },
     {
       "source": "YT_CHANNEL",
@@ -694,14 +706,14 @@
       "views": 41
     },
     {
-      "source": "PLAYLIST",
-      "label": "From a playlist",
+      "source": "RELATED_VIDEO",
+      "label": "Related video",
       "views": 32
     },
     {
-      "source": "RELATED_VIDEO",
-      "label": "Related video",
-      "views": 30
+      "source": "PLAYLIST",
+      "label": "From a playlist",
+      "views": 32
     },
     {
       "source": "NOTIFICATION",
