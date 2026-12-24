@@ -7,6 +7,13 @@ Versioning note:
 - Major bumps track architecture-level changes
 - Always add the newest entry at the top of the file
 
+## v2.34.17 - December 2026
+- sitemap.xml: /reach/streams and /reach/youtube now listed with the
+  trailing slash. Cause: GitHub Pages serves those folders with a 301
+  to the slashed URL, so Search Console flagged them "Page with
+  redirect" (2026-12-24) and left them unindexed. The other 28 sitemap
+  URLs already answer 200.
+
 ## v2.34.16 - December 2026
 - /interviews: two new Eternal Flames UK interviews published
   2026-12-22, placed above the GALILEAN feature: Part I "Bandsoff and
