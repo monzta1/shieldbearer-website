@@ -7,6 +7,19 @@ Versioning note:
 - Major bumps track architecture-level changes
 - Always add the newest entry at the top of the file
 
+## v2.34.18 - December 2026
+- Home MusicGroup JSON-LD: sameAs now also lists TikTok, Apple Music
+  and Amazon Music artist pages. Cause: Search Console (Sep 25 to
+  Dec 23) showed 581 impressions and 0 clicks for "shieldbearer" and
+  "shield bearer" at about position 10, below game wikis and
+  dictionaries; more verified profile links help Google tie the name
+  to the band.
+- /gatekeeping: FAQPage JSON-LD with three questions answered from
+  the page's existing text (who the gatekeepers were, what Scripture
+  says, the spiritual meaning). Cause: "gatekeepers in the bible"
+  style queries show the page at positions 25 to 54. No visible copy
+  changed.
+
 ## v2.34.17 - December 2026
 - sitemap.xml: /reach/streams and /reach/youtube now listed with the
   trailing slash. Cause: GitHub Pages serves those folders with a 301
