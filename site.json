@@ -1,37 +1,44 @@
 {
-  "generatedAt": "2026-12-18T19:00:29.979Z",
+  "generatedAt": "2026-12-25T10:00:29.299Z",
   "source": "sentinelbot-event-consumer",
   "homepage": {
     "banner": {
-      "title": "Tidings of Comfort and Joy (Official Video)",
-      "image": "https://img.youtube.com/vi/Bx2gtlscpS8/hqdefault.jpg",
-      "sourceUrl": "https://www.youtube.com/watch?v=Bx2gtlscpS8",
-      "activeReleaseId": "Bx2gtlscpS8"
+      "title": "Tidings of Comfort and Joy (Official Lyric Video)",
+      "image": "https://img.youtube.com/vi/FmrZ9zgE_nk/hqdefault.jpg",
+      "sourceUrl": "https://www.youtube.com/watch?v=FmrZ9zgE_nk",
+      "activeReleaseId": "FmrZ9zgE_nk"
     },
     "featuredRelease": {
-      "songId": "Bx2gtlscpS8",
-      "title": "Tidings of Comfort and Joy (Official Video)",
-      "videoId": "Bx2gtlscpS8",
-      "sourceUrl": "https://www.youtube.com/watch?v=Bx2gtlscpS8",
-      "artwork": "https://img.youtube.com/vi/Bx2gtlscpS8/hqdefault.jpg",
-      "lyrics": "",
-      "songMeaning": "A river of light poured from the moon and ran through the whole world. It led the shepherds somewhere they never expected. Scripture-centered, christ, god",
+      "songId": "FmrZ9zgE_nk",
+      "title": "Tidings of Comfort and Joy (Official Lyric Video)",
+      "videoId": "FmrZ9zgE_nk",
+      "sourceUrl": "https://www.youtube.com/watch?v=FmrZ9zgE_nk",
+      "artwork": "https://img.youtube.com/vi/FmrZ9zgE_nk/hqdefault.jpg",
+      "lyrics": "Lyrics\nHark now, all who seek the Light,\nLift up your hearts and hear,\nFor Christ the Lord, Redeemer come,\nHas silenced doubt and fear;\nHe breaks the chains that bound the night,\nAnd draws salvation near.\nGlad tidings of comfort and of joy,\nComfort and joy!\nGlad tidings of comfort and of joy!\nIn Bethlehem of Judah,\nThis holy Child was born,\nAnd laid within a manger\nUpon that blessed morn;\nHis mother, pure and faithful,\nBeheld her Son new-born.\nGlad tidings of comfort and of joy,\nComfort and joy!\nGlad tidings of comfort and of joy!\nFrom God, our loving Father,\nAn angel bright was sent,\nTo shepherds in the fields by night,\nWith Heaven’s message meant:\nThat Christ the Lord, the promised One,\nTo Earth in mercy went.\nGlad tidings of comfort and of joy,\nComfort and joy!\nGlad tidings of comfort and of joy!\n“Fear not,” declared the angel voice,\n“Let nothing bring dismay,\nFor born to you a Savior comes,\nThe Light, the Truth, the Way;\nTo free all souls who trust in Him\nFrom darkness and decay.”\nGlad tidings of comfort and of joy,\nComfort and joy!\nGlad tidings of comfort and of joy!\nThe shepherds at that holy word\nRejoiced with hearts aflame,\nThey left their flocks in tempest winds\nAnd to the city came,\nTo find the Babe of prophecy,\nAnd praise His holy name.\nGlad tidings of comfort and of joy,\nComfort and joy!\nGlad tidings of comfort and of joy!\nWhen they beheld the Holy Child,\nWhere humble oxen fed,\nThey bowed in awe and worshipped there,\nBefore His lowly bed;\nAnd Mary softly lifted praise\nTo God who sent her Bread.\nGlad tidings of comfort and of joy,\nComfort and joy!\nGlad tidings of comfort and of joy!\nNow raise your songs and praises high,\nAll hearts within this place,\nWith love that binds the brotherhood,\nAnd peace that crowns His grace;\nThis holy time of Christmas shines,\nWith heaven’s bright embrace.\nGlad tidings of comfort and of joy,\nComfort and joy!\nGlad tidings of comfort and of joy!",
+      "songMeaning": "Sing it with us this Christmas Eve. The lyric video for Tidings of Comfort and Joy. Scripture-centered, christ, god, grace",
       "reference": "",
       "scripture": {
         "ref": "",
         "quote": ""
       },
-      "publishedAt": "2026-12-18T17:00:37Z"
+      "publishedAt": "2026-12-24T17:22:30Z"
     },
-    "lastUpdatedAt": "2026-12-18T19:00:29.979Z"
+    "lastUpdatedAt": "2026-12-25T10:00:29.299Z"
   },
   "release": {
-    "id": "Bx2gtlscpS8",
+    "id": "FmrZ9zgE_nk",
     "source": "release-detector-youtube",
-    "publishedAt": "2026-12-18T17:00:37Z",
-    "traceId": "youtube:Bx2gtlscpS8"
+    "publishedAt": "2026-12-24T17:22:30Z",
+    "traceId": "youtube:FmrZ9zgE_nk"
   },
   "releaseIndex": {
+    "tidings of comfort and joy official lyric video": {
+      "id": "FmrZ9zgE_nk",
+      "title": "Tidings of Comfort and Joy (Official Lyric Video)",
+      "publishedAt": "2026-12-24T17:22:30Z",
+      "sourceUrl": "https://www.youtube.com/watch?v=FmrZ9zgE_nk",
+      "traceId": "youtube:FmrZ9zgE_nk"
+    },
     "tidings of comfort and joy official video": {
       "id": "Bx2gtlscpS8",
       "title": "Tidings of Comfort and Joy (Official Video)",
@@ -1981,6 +1988,25 @@
   ],
   "released": [
     {
+      "songId": "FmrZ9zgE_nk",
+      "videoId": "FmrZ9zgE_nk",
+      "title": "Tidings of Comfort and Joy (Official Lyric Video)",
+      "state": "released",
+      "traceId": "youtube:FmrZ9zgE_nk",
+      "publishedAt": "2026-12-24T17:22:30Z",
+      "sourceUrl": "https://www.youtube.com/watch?v=FmrZ9zgE_nk",
+      "artwork": "",
+      "lyrics": "Lyrics\nHark now, all who seek the Light,\nLift up your hearts and hear,\nFor Christ the Lord, Redeemer come,\nHas silenced doubt and fear;\nHe breaks the chains that bound the night,\nAnd draws salvation near.\nGlad tidings of comfort and of joy,\nComfort and joy!\nGlad tidings of comfort and of joy!\nIn Bethlehem of Judah,\nThis holy Child was born,\nAnd laid within a manger\nUpon that blessed morn;\nHis mother, pure and faithful,\nBeheld her Son new-born.\nGlad tidings of comfort and of joy,\nComfort and joy!\nGlad tidings of comfort and of joy!\nFrom God, our loving Father,\nAn angel bright was sent,\nTo shepherds in the fields by night,\nWith Heaven’s message meant:\nThat Christ the Lord, the promised One,\nTo Earth in mercy went.\nGlad tidings of comfort and of joy,\nComfort and joy!\nGlad tidings of comfort and of joy!\n“Fear not,” declared the angel voice,\n“Let nothing bring dismay,\nFor born to you a Savior comes,\nThe Light, the Truth, the Way;\nTo free all souls who trust in Him\nFrom darkness and decay.”\nGlad tidings of comfort and of joy,\nComfort and joy!\nGlad tidings of comfort and of joy!\nThe shepherds at that holy word\nRejoiced with hearts aflame,\nThey left their flocks in tempest winds\nAnd to the city came,\nTo find the Babe of prophecy,\nAnd praise His holy name.\nGlad tidings of comfort and of joy,\nComfort and joy!\nGlad tidings of comfort and of joy!\nWhen they beheld the Holy Child,\nWhere humble oxen fed,\nThey bowed in awe and worshipped there,\nBefore His lowly bed;\nAnd Mary softly lifted praise\nTo God who sent her Bread.\nGlad tidings of comfort and of joy,\nComfort and joy!\nGlad tidings of comfort and of joy!\nNow raise your songs and praises high,\nAll hearts within this place,\nWith love that binds the brotherhood,\nAnd peace that crowns His grace;\nThis holy time of Christmas shines,\nWith heaven’s bright embrace.\nGlad tidings of comfort and of joy,\nComfort and joy!\nGlad tidings of comfort and of joy!",
+      "songMeaning": "Sing it with us this Christmas Eve. The lyric video for Tidings of Comfort and Joy. Scripture-centered, christ, god, grace",
+      "reference": "",
+      "scripture": {
+        "ref": "",
+        "quote": ""
+      },
+      "updatedAt": "2026-12-25T10:00:29.299Z",
+      "contentHash": ""
+    },
+    {
       "songId": "Bx2gtlscpS8",
       "videoId": "Bx2gtlscpS8",
       "title": "Tidings of Comfort and Joy (Official Video)",
@@ -2097,8 +2123,26 @@
   ],
   "signalCount": 99,
   "comingSoonCount": 1,
-  "releasedCount": 6,
+  "releasedCount": 7,
   "events": [
+    {
+      "id": "FmrZ9zgE_nk",
+      "songId": "FmrZ9zgE_nk",
+      "eventType": "SONG_RELEASED",
+      "stateAfter": "released",
+      "timestamp": "2026-12-25T10:00:29.299Z",
+      "title": "Tidings of Comfort and Joy (Official Lyric Video)",
+      "publishedAt": "2026-12-24T17:22:30Z",
+      "sourceUrl": "https://www.youtube.com/watch?v=FmrZ9zgE_nk",
+      "source": "release-detector-youtube",
+      "albumId": "",
+      "albumTitle": "",
+      "albumUrl": "",
+      "videoType": "",
+      "isShort": false,
+      "contentFormat": "full",
+      "excludeFromTimeline": false
+    },
     {
       "id": "Bx2gtlscpS8",
       "songId": "Bx2gtlscpS8",
@@ -3872,24 +3916,6 @@
       "title": "For an AI Band… We Have Way Too Much Guitar Gear",
       "publishedAt": "2026-03-08T23:06:56Z",
       "sourceUrl": "https://www.youtube.com/watch?v=c3wIjZxsSHg",
-      "source": "youtube",
-      "albumId": "",
-      "albumTitle": "",
-      "albumUrl": "",
-      "videoType": "",
-      "isShort": false,
-      "contentFormat": "full",
-      "excludeFromTimeline": false
-    },
-    {
-      "id": "JKbStFqCWn0",
-      "songId": "JKbStFqCWn0",
-      "eventType": "new_content_detected",
-      "stateAfter": "released",
-      "timestamp": "2026-04-19T02:19:54.409Z",
-      "title": "My Neighbors Are Listening to Metal Tonight (Whether They Like It or Not)",
-      "publishedAt": "2026-03-15T01:41:29Z",
-      "sourceUrl": "https://www.youtube.com/watch?v=JKbStFqCWn0",
       "source": "youtube",
       "albumId": "",
       "albumTitle": "",
