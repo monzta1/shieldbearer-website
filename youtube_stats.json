@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T21:35:14.036Z",
+  "generated_at": "2026-12-26T03:35:13.637Z",
   "source": "YouTube",
   "channel": {
     "channel_id": "UCgL4mzUUcYtqxx-0IdjoqIw",
@@ -15,28 +15,28 @@
   },
   "windows": {
     "last_48h": {
-      "start": "2026-12-21",
-      "end": "2026-12-23"
+      "start": "2026-12-22",
+      "end": "2026-12-24"
     },
     "last_7": {
-      "start": "2026-12-18",
-      "end": "2026-12-25"
+      "start": "2026-12-19",
+      "end": "2026-12-26"
     },
     "last_30": {
-      "start": "2026-11-25",
-      "end": "2026-12-25"
+      "start": "2026-11-26",
+      "end": "2026-12-26"
     }
   },
   "watch_time": {
     "last_7": {
-      "views": 454,
-      "watchMinutes": 231,
-      "avgViewDurationSec": 65
+      "views": 374,
+      "watchMinutes": 191,
+      "avgViewDurationSec": 67
     },
     "last_30": {
-      "views": 4569,
-      "watchMinutes": 1558,
-      "avgViewDurationSec": 44
+      "views": 4112,
+      "watchMinutes": 1517,
+      "avgViewDurationSec": 47
     }
   },
   "last_48h_countries": [
@@ -52,7 +52,7 @@
       "code": "US",
       "name": "United States",
       "flag": "🇺🇸",
-      "views": 1131
+      "views": 742
     },
     {
       "code": "JP",
@@ -174,7 +174,7 @@
       "videoId": "8khugdipSJM",
       "title": "God Rest Ye Merry Gentlemen (Metal Version) | Shieldbearer - Tidings of Comfort and Joy",
       "thumbnail": "https://i.ytimg.com/vi/8khugdipSJM/mqdefault.jpg",
-      "views": 8597,
+      "views": 8601,
       "likes": 32,
       "publishedAt": "2025-10-24T00:24:36Z",
       "url": "https://www.youtube.com/watch?v=8khugdipSJM"
@@ -198,14 +198,6 @@
       "views": 1007
     },
     {
-      "videoId": "ItogxDwG8ac",
-      "title": "Carol of the Bells Goes Metal: Forged in Liquid Metal | Shieldbearer #Shorts",
-      "thumbnail": "https://i.ytimg.com/vi/ItogxDwG8ac/mqdefault.jpg",
-      "publishedAt": "2026-11-25T19:05:00Z",
-      "url": "https://www.youtube.com/watch?v=ItogxDwG8ac",
-      "views": 605
-    },
-    {
       "videoId": "8nFHKP125BY",
       "title": "He Stole the Light | O Come All Ye Faithful, Christmas Metal | Shieldbearer #Shorts",
       "thumbnail": "https://i.ytimg.com/vi/8nFHKP125BY/mqdefault.jpg",
@@ -219,15 +211,18 @@
       "thumbnail": "https://i.ytimg.com/vi/8khugdipSJM/mqdefault.jpg",
       "publishedAt": "2025-10-24T00:24:36Z",
       "url": "https://www.youtube.com/watch?v=8khugdipSJM",
-      "views": 191
+      "views": 187
+    },
+    {
+      "videoId": "ItogxDwG8ac",
+      "title": "Carol of the Bells Goes Metal: Forged in Liquid Metal | Shieldbearer #Shorts",
+      "thumbnail": "https://i.ytimg.com/vi/ItogxDwG8ac/mqdefault.jpg",
+      "publishedAt": "2026-11-25T19:05:00Z",
+      "url": "https://www.youtube.com/watch?v=ItogxDwG8ac",
+      "views": 183
     }
   ],
   "daily_views": [
-    {
-      "date": "2026-09-26",
-      "views": 22,
-      "minutes": 11
-    },
     {
       "date": "2026-09-27",
       "views": 9,
@@ -673,27 +668,27 @@
     {
       "source": "SHORTS",
       "label": "Shorts feed",
-      "views": 3240
+      "views": 2866
     },
     {
       "source": "YT_SEARCH",
       "label": "YouTube search",
-      "views": 716
+      "views": 663
     },
     {
       "source": "SUBSCRIBER",
       "label": "From subscriptions",
-      "views": 175
-    },
-    {
-      "source": "YT_OTHER_PAGE",
-      "label": "Other YouTube page",
-      "views": 124
+      "views": 174
     },
     {
       "source": "EXT_URL",
       "label": "External URL",
       "views": 122
+    },
+    {
+      "source": "YT_OTHER_PAGE",
+      "label": "Other YouTube page",
+      "views": 101
     },
     {
       "source": "NO_LINK_OTHER",
@@ -703,7 +698,7 @@
     {
       "source": "YT_CHANNEL",
       "label": "Channel page",
-      "views": 41
+      "views": 38
     },
     {
       "source": "PLAYLIST",
@@ -713,12 +708,12 @@
     {
       "source": "RELATED_VIDEO",
       "label": "Related video",
-      "views": 28
+      "views": 27
     },
     {
       "source": "NOTIFICATION",
       "label": "Notifications",
-      "views": 9
+      "views": 7
     },
     {
       "source": "HASHTAGS",
