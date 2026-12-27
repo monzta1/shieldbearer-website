@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T21:35:13.888Z",
+  "generated_at": "2026-12-27T03:35:14.302Z",
   "source": "YouTube",
   "channel": {
     "channel_id": "UCgL4mzUUcYtqxx-0IdjoqIw",
@@ -11,48 +11,41 @@
     "views_lifetime": 251073,
     "subscribers": 12200,
     "subscribers_hidden": false,
-    "video_count": 131
+    "video_count": 132
   },
   "windows": {
     "last_48h": {
-      "start": "2026-12-22",
-      "end": "2026-12-24"
+      "start": "2026-12-23",
+      "end": "2026-12-25"
     },
     "last_7": {
-      "start": "2026-12-19",
-      "end": "2026-12-26"
+      "start": "2026-12-20",
+      "end": "2026-12-27"
     },
     "last_30": {
-      "start": "2026-11-26",
-      "end": "2026-12-26"
+      "start": "2026-11-27",
+      "end": "2026-12-27"
     }
   },
   "watch_time": {
     "last_7": {
-      "views": 550,
-      "watchMinutes": 292,
+      "views": 510,
+      "watchMinutes": 253,
       "avgViewDurationSec": 73
     },
     "last_30": {
-      "views": 4288,
-      "watchMinutes": 1618,
-      "avgViewDurationSec": 48
+      "views": 4156,
+      "watchMinutes": 1581,
+      "avgViewDurationSec": 49
     }
   },
-  "last_48h_countries": [
-    {
-      "code": "US",
-      "name": "United States",
-      "flag": "🇺🇸",
-      "views": 35
-    }
-  ],
+  "last_48h_countries": [],
   "last_30d_countries": [
     {
       "code": "US",
       "name": "United States",
       "flag": "🇺🇸",
-      "views": 742
+      "views": 714
     },
     {
       "code": "JP",
@@ -211,23 +204,18 @@
       "thumbnail": "https://i.ytimg.com/vi/8khugdipSJM/mqdefault.jpg",
       "publishedAt": "2025-10-24T00:24:36Z",
       "url": "https://www.youtube.com/watch?v=8khugdipSJM",
-      "views": 210
+      "views": 207
     },
     {
-      "videoId": "ItogxDwG8ac",
-      "title": "Carol of the Bells Goes Metal: Forged in Liquid Metal | Shieldbearer #Shorts",
-      "thumbnail": "https://i.ytimg.com/vi/ItogxDwG8ac/mqdefault.jpg",
-      "publishedAt": "2026-11-25T19:05:00Z",
-      "url": "https://www.youtube.com/watch?v=ItogxDwG8ac",
-      "views": 183
+      "videoId": "9wW71spAzY8",
+      "title": "O Come All Ye Faithful METAL Version | Shieldbearer (Official Video)",
+      "thumbnail": "https://i.ytimg.com/vi/9wW71spAzY8/mqdefault.jpg",
+      "publishedAt": "2026-12-08T11:28:10Z",
+      "url": "https://www.youtube.com/watch?v=9wW71spAzY8",
+      "views": 152
     }
   ],
   "daily_views": [
-    {
-      "date": "2026-09-27",
-      "views": 9,
-      "minutes": 4
-    },
     {
       "date": "2026-09-28",
       "views": 6,
@@ -673,22 +661,22 @@
     {
       "source": "SHORTS",
       "label": "Shorts feed",
-      "views": 2952
+      "views": 2886
     },
     {
       "source": "YT_SEARCH",
       "label": "YouTube search",
-      "views": 715
+      "views": 664
     },
     {
       "source": "SUBSCRIBER",
       "label": "From subscriptions",
-      "views": 192
+      "views": 188
     },
     {
       "source": "EXT_URL",
       "label": "External URL",
-      "views": 130
+      "views": 127
     },
     {
       "source": "YT_OTHER_PAGE",
@@ -698,27 +686,27 @@
     {
       "source": "NO_LINK_OTHER",
       "label": "No referrer",
-      "views": 86
+      "views": 85
     },
     {
       "source": "YT_CHANNEL",
       "label": "Channel page",
-      "views": 39
+      "views": 37
     },
     {
       "source": "PLAYLIST",
       "label": "From a playlist",
-      "views": 33
+      "views": 31
     },
     {
       "source": "RELATED_VIDEO",
       "label": "Related video",
-      "views": 30
+      "views": 25
     },
     {
       "source": "NOTIFICATION",
       "label": "Notifications",
-      "views": 8
+      "views": 6
     },
     {
       "source": "HASHTAGS",
