@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T03:35:14.196Z",
+  "generated_at": "2026-12-29T21:35:14.393Z",
   "source": "YouTube",
   "channel": {
     "channel_id": "UCgL4mzUUcYtqxx-0IdjoqIw",
@@ -8,10 +8,10 @@
     "url": "https://www.youtube.com/channel/UCgL4mzUUcYtqxx-0IdjoqIw",
     "published_at": "2025-04-14T03:40:06.969878Z",
     "thumbnail": "https://yt3.ggpht.com/IpsLcp29bRpbou_LxaA2FazbHG9QfOHy_bcBiI8vkg_EBDaje4f78m2f1t4vsaB_gk5wqLLz=s800-c-k-c0x00ffffff-no-rj",
-    "views_lifetime": 251539,
+    "views_lifetime": 251628,
     "subscribers": 12200,
     "subscribers_hidden": false,
-    "video_count": 134
+    "video_count": 135
   },
   "windows": {
     "last_48h": {
@@ -29,13 +29,13 @@
   },
   "watch_time": {
     "last_7": {
-      "views": 647,
-      "watchMinutes": 264,
-      "avgViewDurationSec": 59
+      "views": 878,
+      "watchMinutes": 289,
+      "avgViewDurationSec": 51
     },
     "last_30": {
-      "views": 4270,
-      "watchMinutes": 1626,
+      "views": 4501,
+      "watchMinutes": 1651,
       "avgViewDurationSec": 48
     }
   },
@@ -44,7 +44,13 @@
       "code": "US",
       "name": "United States",
       "flag": "🇺🇸",
-      "views": 98
+      "views": 220
+    },
+    {
+      "code": "IN",
+      "name": "India",
+      "flag": "🇮🇳",
+      "views": 0
     }
   ],
   "last_30d_countries": [
@@ -52,7 +58,7 @@
       "code": "US",
       "name": "United States",
       "flag": "🇺🇸",
-      "views": 812
+      "views": 934
     },
     {
       "code": "JP",
@@ -131,6 +137,12 @@
       "name": "The Netherlands",
       "flag": "🇳🇱",
       "views": 18
+    },
+    {
+      "code": "IN",
+      "name": "India",
+      "flag": "🇮🇳",
+      "views": 0
     }
   ],
   "top_videos": [
@@ -174,7 +186,7 @@
       "videoId": "8khugdipSJM",
       "title": "God Rest Ye Merry Gentlemen (Metal Version) | Shieldbearer - Tidings of Comfort and Joy",
       "thumbnail": "https://i.ytimg.com/vi/8khugdipSJM/mqdefault.jpg",
-      "views": 8609,
+      "views": 8612,
       "likes": 32,
       "publishedAt": "2025-10-24T00:24:36Z",
       "url": "https://www.youtube.com/watch?v=8khugdipSJM"
@@ -211,15 +223,15 @@
       "thumbnail": "https://i.ytimg.com/vi/8khugdipSJM/mqdefault.jpg",
       "publishedAt": "2025-10-24T00:24:36Z",
       "url": "https://www.youtube.com/watch?v=8khugdipSJM",
-      "views": 211
+      "views": 213
     },
     {
-      "videoId": "9wW71spAzY8",
-      "title": "O Come All Ye Faithful METAL Version | Shieldbearer (Official Video)",
-      "thumbnail": "https://i.ytimg.com/vi/9wW71spAzY8/mqdefault.jpg",
-      "publishedAt": "2026-12-08T11:28:10Z",
-      "url": "https://www.youtube.com/watch?v=9wW71spAzY8",
-      "views": 157
+      "videoId": "msT8P9GFoU8",
+      "title": "They said don't. | Shieldbearer 2027 trailer in 4 days #Shorts",
+      "thumbnail": "https://i.ytimg.com/vi/msT8P9GFoU8/mqdefault.jpg",
+      "publishedAt": "2026-12-27T14:00:20Z",
+      "url": "https://www.youtube.com/watch?v=msT8P9GFoU8",
+      "views": 188
     }
   ],
   "daily_views": [
@@ -662,33 +674,38 @@
       "date": "2026-12-26",
       "views": 163,
       "minutes": 23
+    },
+    {
+      "date": "2026-12-27",
+      "views": 231,
+      "minutes": 25
     }
   ],
   "traffic_sources_30d": [
     {
       "source": "SHORTS",
       "label": "Shorts feed",
-      "views": 2998
+      "views": 3183
     },
     {
       "source": "YT_SEARCH",
       "label": "YouTube search",
-      "views": 633
+      "views": 651
     },
     {
       "source": "SUBSCRIBER",
       "label": "From subscriptions",
-      "views": 213
+      "views": 235
     },
     {
       "source": "EXT_URL",
       "label": "External URL",
-      "views": 129
+      "views": 131
     },
     {
       "source": "YT_OTHER_PAGE",
       "label": "Other YouTube page",
-      "views": 97
+      "views": 101
     },
     {
       "source": "NO_LINK_OTHER",
