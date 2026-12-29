@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T21:35:14.575Z",
+  "generated_at": "2026-12-29T03:35:14.196Z",
   "source": "YouTube",
   "channel": {
     "channel_id": "UCgL4mzUUcYtqxx-0IdjoqIw",
@@ -15,27 +15,27 @@
   },
   "windows": {
     "last_48h": {
-      "start": "2026-12-24",
-      "end": "2026-12-26"
+      "start": "2026-12-25",
+      "end": "2026-12-27"
     },
     "last_7": {
-      "start": "2026-12-21",
-      "end": "2026-12-28"
+      "start": "2026-12-22",
+      "end": "2026-12-29"
     },
     "last_30": {
-      "start": "2026-11-28",
-      "end": "2026-12-28"
+      "start": "2026-11-29",
+      "end": "2026-12-29"
     }
   },
   "watch_time": {
     "last_7": {
-      "views": 703,
-      "watchMinutes": 283,
-      "avgViewDurationSec": 58
+      "views": 647,
+      "watchMinutes": 264,
+      "avgViewDurationSec": 59
     },
     "last_30": {
-      "views": 4293,
-      "watchMinutes": 1635,
+      "views": 4270,
+      "watchMinutes": 1626,
       "avgViewDurationSec": 48
     }
   },
@@ -211,7 +211,7 @@
       "thumbnail": "https://i.ytimg.com/vi/8khugdipSJM/mqdefault.jpg",
       "publishedAt": "2025-10-24T00:24:36Z",
       "url": "https://www.youtube.com/watch?v=8khugdipSJM",
-      "views": 214
+      "views": 211
     },
     {
       "videoId": "9wW71spAzY8",
@@ -219,15 +219,10 @@
       "thumbnail": "https://i.ytimg.com/vi/9wW71spAzY8/mqdefault.jpg",
       "publishedAt": "2026-12-08T11:28:10Z",
       "url": "https://www.youtube.com/watch?v=9wW71spAzY8",
-      "views": 158
+      "views": 157
     }
   ],
   "daily_views": [
-    {
-      "date": "2026-09-29",
-      "views": 9,
-      "minutes": 11
-    },
     {
       "date": "2026-09-30",
       "views": 4,
@@ -673,17 +668,17 @@
     {
       "source": "SHORTS",
       "label": "Shorts feed",
-      "views": 2999
+      "views": 2998
     },
     {
       "source": "YT_SEARCH",
       "label": "YouTube search",
-      "views": 650
+      "views": 633
     },
     {
       "source": "SUBSCRIBER",
       "label": "From subscriptions",
-      "views": 214
+      "views": 213
     },
     {
       "source": "EXT_URL",
@@ -693,7 +688,7 @@
     {
       "source": "YT_OTHER_PAGE",
       "label": "Other YouTube page",
-      "views": 101
+      "views": 97
     },
     {
       "source": "NO_LINK_OTHER",
