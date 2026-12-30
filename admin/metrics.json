@@ -1,52 +1,52 @@
 {
-  "generatedAt": "2026-12-29T08:00:14.860Z",
+  "generatedAt": "2026-12-30T08:00:29.303Z",
   "period": {
     "label": "December 2026 so far",
     "start": "2026-12-01",
     "end": "2026-12-31"
   },
   "headline": {
-    "sessions": 142,
-    "deltaPct": 79.7,
+    "sessions": 147,
+    "deltaPct": 86.1,
     "comparison": "vs November 2026"
   },
   "channels": [
     {
       "name": "Direct",
-      "sessions": 78,
-      "share": 54.9
+      "sessions": 81,
+      "share": 55.1
     },
     {
       "name": "Organic Search",
-      "sessions": 31,
-      "share": 21.8
+      "sessions": 33,
+      "share": 22.4
     },
     {
       "name": "Organic Social",
       "sessions": 18,
-      "share": 12.7
+      "share": 12.2
     }
   ],
   "geography": [
     {
       "name": "United States",
-      "sessions": 81,
-      "share": 55.5
+      "sessions": 83,
+      "share": 55.3
     },
     {
       "name": "China",
-      "sessions": 15,
-      "share": 10.3
+      "sessions": 17,
+      "share": 11.3
     },
     {
       "name": "Singapore",
       "sessions": 6,
-      "share": 4.1
+      "share": 4
     },
     {
       "name": "Germany",
       "sessions": 5,
-      "share": 3.4
+      "share": 3.3
     },
     {
       "name": "(not set)",
@@ -62,39 +62,39 @@
   "cities": [
     {
       "name": "(not set)",
-      "sessions": 19,
-      "share": 18.8
+      "sessions": 21,
+      "share": 20
     },
     {
       "name": "(not set), Virginia",
-      "sessions": 15,
-      "share": 14.9
+      "sessions": 18,
+      "share": 17.1
     },
     {
       "name": "Springfield, Nebraska",
       "sessions": 7,
-      "share": 6.9
+      "share": 6.7
     },
     {
       "name": "Clearwater, Florida",
       "sessions": 6,
-      "share": 5.9
+      "share": 5.7
     },
     {
       "name": "Augusta, Georgia",
       "sessions": 5,
-      "share": 5
+      "share": 4.8
     },
     {
       "name": "Singapore",
       "sessions": 5,
-      "share": 5
+      "share": 4.8
     }
   ],
   "events": [
     {
       "name": "scroll_depth",
-      "count": 222,
+      "count": 223,
       "engagedShare": null
     },
     {
