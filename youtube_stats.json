@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T21:35:14.393Z",
+  "generated_at": "2026-12-30T03:35:14.030Z",
   "source": "YouTube",
   "channel": {
     "channel_id": "UCgL4mzUUcYtqxx-0IdjoqIw",
@@ -15,28 +15,28 @@
   },
   "windows": {
     "last_48h": {
-      "start": "2026-12-25",
-      "end": "2026-12-27"
+      "start": "2026-12-26",
+      "end": "2026-12-28"
     },
     "last_7": {
-      "start": "2026-12-22",
-      "end": "2026-12-29"
+      "start": "2026-12-23",
+      "end": "2026-12-30"
     },
     "last_30": {
-      "start": "2026-11-29",
-      "end": "2026-12-29"
+      "start": "2026-11-30",
+      "end": "2026-12-30"
     }
   },
   "watch_time": {
     "last_7": {
-      "views": 878,
-      "watchMinutes": 289,
-      "avgViewDurationSec": 51
+      "views": 748,
+      "watchMinutes": 251,
+      "avgViewDurationSec": 54
     },
     "last_30": {
-      "views": 4501,
-      "watchMinutes": 1651,
-      "avgViewDurationSec": 48
+      "views": 4481,
+      "watchMinutes": 1638,
+      "avgViewDurationSec": 47
     }
   },
   "last_48h_countries": [
@@ -223,7 +223,7 @@
       "thumbnail": "https://i.ytimg.com/vi/8khugdipSJM/mqdefault.jpg",
       "publishedAt": "2025-10-24T00:24:36Z",
       "url": "https://www.youtube.com/watch?v=8khugdipSJM",
-      "views": 213
+      "views": 211
     },
     {
       "videoId": "msT8P9GFoU8",
@@ -235,11 +235,6 @@
     }
   ],
   "daily_views": [
-    {
-      "date": "2026-09-30",
-      "views": 4,
-      "minutes": 0
-    },
     {
       "date": "2026-10-01",
       "views": 19,
@@ -685,22 +680,22 @@
     {
       "source": "SHORTS",
       "label": "Shorts feed",
-      "views": 3183
+      "views": 3182
     },
     {
       "source": "YT_SEARCH",
       "label": "YouTube search",
-      "views": 651
+      "views": 638
     },
     {
       "source": "SUBSCRIBER",
       "label": "From subscriptions",
-      "views": 235
+      "views": 233
     },
     {
       "source": "EXT_URL",
       "label": "External URL",
-      "views": 131
+      "views": 130
     },
     {
       "source": "YT_OTHER_PAGE",
@@ -710,7 +705,7 @@
     {
       "source": "NO_LINK_OTHER",
       "label": "No referrer",
-      "views": 89
+      "views": 85
     },
     {
       "source": "YT_CHANNEL",
