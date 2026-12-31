@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T03:35:13.800Z",
+  "generated_at": "2026-12-31T21:35:14.142Z",
   "source": "YouTube",
   "channel": {
     "channel_id": "UCgL4mzUUcYtqxx-0IdjoqIw",
@@ -8,10 +8,10 @@
     "url": "https://www.youtube.com/channel/UCgL4mzUUcYtqxx-0IdjoqIw",
     "published_at": "2025-04-14T03:40:06.969878Z",
     "thumbnail": "https://yt3.ggpht.com/IpsLcp29bRpbou_LxaA2FazbHG9QfOHy_bcBiI8vkg_EBDaje4f78m2f1t4vsaB_gk5wqLLz=s800-c-k-c0x00ffffff-no-rj",
-    "views_lifetime": 251692,
+    "views_lifetime": 251863,
     "subscribers": 12200,
     "subscribers_hidden": false,
-    "video_count": 138
+    "video_count": 139
   },
   "windows": {
     "last_48h": {
@@ -29,13 +29,13 @@
   },
   "watch_time": {
     "last_7": {
-      "views": 736,
-      "watchMinutes": 206,
-      "avgViewDurationSec": 46
+      "views": 788,
+      "watchMinutes": 228,
+      "avgViewDurationSec": 48
     },
     "last_30": {
-      "views": 4520,
-      "watchMinutes": 1573,
+      "views": 4572,
+      "watchMinutes": 1595,
       "avgViewDurationSec": 46
     }
   },
@@ -177,7 +177,7 @@
       "videoId": "9FHgbbVBT1A",
       "title": "Ruler of the Storm – Shieldbearer (Official Lyric Video | Christian Metal Anthem)",
       "thumbnail": "https://i.ytimg.com/vi/9FHgbbVBT1A/mqdefault.jpg",
-      "views": 9862,
+      "views": 9863,
       "likes": 717,
       "publishedAt": "2025-05-16T10:00:06Z",
       "url": "https://www.youtube.com/watch?v=9FHgbbVBT1A"
@@ -186,7 +186,7 @@
       "videoId": "8khugdipSJM",
       "title": "God Rest Ye Merry Gentlemen (Metal Version) | Shieldbearer - Tidings of Comfort and Joy",
       "thumbnail": "https://i.ytimg.com/vi/8khugdipSJM/mqdefault.jpg",
-      "views": 8613,
+      "views": 8616,
       "likes": 32,
       "publishedAt": "2025-10-24T00:24:36Z",
       "url": "https://www.youtube.com/watch?v=8khugdipSJM"
@@ -218,20 +218,20 @@
       "views": 356
     },
     {
-      "videoId": "8khugdipSJM",
-      "title": "God Rest Ye Merry Gentlemen (Metal Version) | Shieldbearer - Tidings of Comfort and Joy",
-      "thumbnail": "https://i.ytimg.com/vi/8khugdipSJM/mqdefault.jpg",
-      "publishedAt": "2025-10-24T00:24:36Z",
-      "url": "https://www.youtube.com/watch?v=8khugdipSJM",
-      "views": 207
-    },
-    {
       "videoId": "msT8P9GFoU8",
       "title": "They said don't. | Shieldbearer 2027 trailer in 4 days #Shorts",
       "thumbnail": "https://i.ytimg.com/vi/msT8P9GFoU8/mqdefault.jpg",
       "publishedAt": "2026-12-27T14:00:20Z",
       "url": "https://www.youtube.com/watch?v=msT8P9GFoU8",
-      "views": 207
+      "views": 214
+    },
+    {
+      "videoId": "8khugdipSJM",
+      "title": "God Rest Ye Merry Gentlemen (Metal Version) | Shieldbearer - Tidings of Comfort and Joy",
+      "thumbnail": "https://i.ytimg.com/vi/8khugdipSJM/mqdefault.jpg",
+      "publishedAt": "2025-10-24T00:24:36Z",
+      "url": "https://www.youtube.com/watch?v=8khugdipSJM",
+      "views": 209
     }
   ],
   "daily_views": [
@@ -667,55 +667,60 @@
     },
     {
       "date": "2026-12-27",
-      "views": 231,
+      "views": 227,
       "minutes": 25
     },
     {
       "date": "2026-12-28",
       "views": 93,
       "minutes": 5
+    },
+    {
+      "date": "2026-12-29",
+      "views": 56,
+      "minutes": 21
     }
   ],
   "traffic_sources_30d": [
     {
       "source": "SHORTS",
       "label": "Shorts feed",
-      "views": 3255
+      "views": 3274
     },
     {
       "source": "YT_SEARCH",
       "label": "YouTube search",
-      "views": 630
+      "views": 650
     },
     {
       "source": "SUBSCRIBER",
       "label": "From subscriptions",
-      "views": 239
+      "views": 247
     },
     {
       "source": "EXT_URL",
       "label": "External URL",
-      "views": 117
+      "views": 119
     },
     {
       "source": "YT_OTHER_PAGE",
       "label": "Other YouTube page",
-      "views": 99
+      "views": 100
     },
     {
       "source": "NO_LINK_OTHER",
       "label": "No referrer",
-      "views": 75
+      "views": 76
+    },
+    {
+      "source": "YT_CHANNEL",
+      "label": "Channel page",
+      "views": 34
     },
     {
       "source": "PLAYLIST",
       "label": "From a playlist",
       "views": 34
-    },
-    {
-      "source": "YT_CHANNEL",
-      "label": "Channel page",
-      "views": 33
     },
     {
       "source": "RELATED_VIDEO",
