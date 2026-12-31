@@ -1,25 +1,25 @@
 {
-  "generatedAt": "2026-12-30T08:00:29.303Z",
+  "generatedAt": "2026-12-31T08:00:15.235Z",
   "period": {
     "label": "December 2026 so far",
     "start": "2026-12-01",
     "end": "2026-12-31"
   },
   "headline": {
-    "sessions": 147,
-    "deltaPct": 86.1,
+    "sessions": 148,
+    "deltaPct": 87.3,
     "comparison": "vs November 2026"
   },
   "channels": [
     {
       "name": "Direct",
       "sessions": 81,
-      "share": 55.1
+      "share": 54.7
     },
     {
       "name": "Organic Search",
-      "sessions": 33,
-      "share": 22.4
+      "sessions": 34,
+      "share": 23
     },
     {
       "name": "Organic Social",
@@ -63,17 +63,17 @@
     {
       "name": "(not set)",
       "sessions": 21,
-      "share": 20
+      "share": 19.8
     },
     {
       "name": "(not set), Virginia",
-      "sessions": 18,
-      "share": 17.1
+      "sessions": 19,
+      "share": 17.9
     },
     {
       "name": "Springfield, Nebraska",
       "sessions": 7,
-      "share": 6.7
+      "share": 6.6
     },
     {
       "name": "Clearwater, Florida",
@@ -83,12 +83,12 @@
     {
       "name": "Augusta, Georgia",
       "sessions": 5,
-      "share": 4.8
+      "share": 4.7
     },
     {
       "name": "Singapore",
       "sessions": 5,
-      "share": 4.8
+      "share": 4.7
     }
   ],
   "events": [
