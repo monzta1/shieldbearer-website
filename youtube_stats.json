@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T21:35:14.142Z",
+  "generated_at": "2027-01-01T03:35:14.156Z",
   "source": "YouTube",
   "channel": {
     "channel_id": "UCgL4mzUUcYtqxx-0IdjoqIw",
@@ -11,41 +11,35 @@
     "views_lifetime": 251863,
     "subscribers": 12200,
     "subscribers_hidden": false,
-    "video_count": 139
+    "video_count": 141
   },
   "windows": {
     "last_48h": {
-      "start": "2026-12-27",
-      "end": "2026-12-29"
+      "start": "2026-12-28",
+      "end": "2026-12-30"
     },
     "last_7": {
-      "start": "2026-12-24",
-      "end": "2026-12-31"
+      "start": "2026-12-25",
+      "end": "2027-01-01"
     },
     "last_30": {
-      "start": "2026-12-01",
-      "end": "2026-12-31"
+      "start": "2026-12-02",
+      "end": "2027-01-01"
     }
   },
   "watch_time": {
     "last_7": {
-      "views": 788,
-      "watchMinutes": 228,
-      "avgViewDurationSec": 48
+      "views": 611,
+      "watchMinutes": 127,
+      "avgViewDurationSec": 35
     },
     "last_30": {
-      "views": 4572,
-      "watchMinutes": 1595,
+      "views": 4544,
+      "watchMinutes": 1570,
       "avgViewDurationSec": 46
     }
   },
   "last_48h_countries": [
-    {
-      "code": "US",
-      "name": "United States",
-      "flag": "🇺🇸",
-      "views": 122
-    },
     {
       "code": "IN",
       "name": "India",
@@ -168,7 +162,7 @@
       "videoId": "vBGEIMXs6h0",
       "title": "Celestial Shield (Lyric Video) – Shieldbearer | Christian Metal | Israel, Prophecy & Warfare",
       "thumbnail": "https://i.ytimg.com/vi/vBGEIMXs6h0/mqdefault.jpg",
-      "views": 12091,
+      "views": 12092,
       "likes": 526,
       "publishedAt": "2025-07-15T02:04:57Z",
       "url": "https://www.youtube.com/watch?v=vBGEIMXs6h0"
@@ -223,7 +217,7 @@
       "thumbnail": "https://i.ytimg.com/vi/msT8P9GFoU8/mqdefault.jpg",
       "publishedAt": "2026-12-27T14:00:20Z",
       "url": "https://www.youtube.com/watch?v=msT8P9GFoU8",
-      "views": 214
+      "views": 211
     },
     {
       "videoId": "8khugdipSJM",
@@ -231,15 +225,10 @@
       "thumbnail": "https://i.ytimg.com/vi/8khugdipSJM/mqdefault.jpg",
       "publishedAt": "2025-10-24T00:24:36Z",
       "url": "https://www.youtube.com/watch?v=8khugdipSJM",
-      "views": 209
+      "views": 204
     }
   ],
   "daily_views": [
-    {
-      "date": "2026-10-02",
-      "views": 32,
-      "minutes": 116
-    },
     {
       "date": "2026-10-03",
       "views": 13,
@@ -690,27 +679,27 @@
     {
       "source": "YT_SEARCH",
       "label": "YouTube search",
-      "views": 650
+      "views": 630
     },
     {
       "source": "SUBSCRIBER",
       "label": "From subscriptions",
-      "views": 247
+      "views": 245
     },
     {
       "source": "EXT_URL",
       "label": "External URL",
-      "views": 119
+      "views": 116
     },
     {
       "source": "YT_OTHER_PAGE",
       "label": "Other YouTube page",
-      "views": 100
+      "views": 98
     },
     {
       "source": "NO_LINK_OTHER",
       "label": "No referrer",
-      "views": 76
+      "views": 75
     },
     {
       "source": "YT_CHANNEL",
