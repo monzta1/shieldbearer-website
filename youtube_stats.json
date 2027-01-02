@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T03:35:14.118Z",
+  "generated_at": "2027-01-02T21:35:14.244Z",
   "source": "YouTube",
   "channel": {
     "channel_id": "UCgL4mzUUcYtqxx-0IdjoqIw",
@@ -8,10 +8,10 @@
     "url": "https://www.youtube.com/channel/UCgL4mzUUcYtqxx-0IdjoqIw",
     "published_at": "2025-04-14T03:40:06.969878Z",
     "thumbnail": "https://yt3.ggpht.com/IpsLcp29bRpbou_LxaA2FazbHG9QfOHy_bcBiI8vkg_EBDaje4f78m2f1t4vsaB_gk5wqLLz=s800-c-k-c0x00ffffff-no-rj",
-    "views_lifetime": 251875,
+    "views_lifetime": 252166,
     "subscribers": 12200,
     "subscribers_hidden": false,
-    "video_count": 142
+    "video_count": 143
   },
   "windows": {
     "last_48h": {
@@ -29,17 +29,23 @@
   },
   "watch_time": {
     "last_7": {
-      "views": 703,
-      "watchMinutes": 108,
-      "avgViewDurationSec": 28
+      "views": 823,
+      "watchMinutes": 151,
+      "avgViewDurationSec": 32
     },
     "last_30": {
-      "views": 4683,
-      "watchMinutes": 1537,
+      "views": 4803,
+      "watchMinutes": 1580,
       "avgViewDurationSec": 44
     }
   },
   "last_48h_countries": [
+    {
+      "code": "US",
+      "name": "United States",
+      "flag": "🇺🇸",
+      "views": 29
+    },
     {
       "code": "IN",
       "name": "India",
@@ -52,7 +58,7 @@
       "code": "US",
       "name": "United States",
       "flag": "🇺🇸",
-      "views": 923
+      "views": 952
     },
     {
       "code": "JP",
@@ -225,7 +231,7 @@
       "thumbnail": "https://i.ytimg.com/vi/8khugdipSJM/mqdefault.jpg",
       "publishedAt": "2025-10-24T00:24:36Z",
       "url": "https://www.youtube.com/watch?v=8khugdipSJM",
-      "views": 192
+      "views": 193
     }
   ],
   "daily_views": [
@@ -661,45 +667,55 @@
     },
     {
       "date": "2026-12-29",
-      "views": 56,
+      "views": 55,
       "minutes": 21
     },
     {
       "date": "2026-12-30",
       "views": 165,
       "minutes": 32
+    },
+    {
+      "date": "2026-12-31",
+      "views": 121,
+      "minutes": 43
     }
   ],
   "traffic_sources_30d": [
     {
       "source": "SHORTS",
       "label": "Shorts feed",
-      "views": 3368
+      "views": 3433
     },
     {
       "source": "YT_SEARCH",
       "label": "YouTube search",
-      "views": 653
+      "views": 669
     },
     {
       "source": "SUBSCRIBER",
       "label": "From subscriptions",
-      "views": 269
+      "views": 292
     },
     {
       "source": "EXT_URL",
       "label": "External URL",
-      "views": 118
+      "views": 123
     },
     {
       "source": "YT_OTHER_PAGE",
       "label": "Other YouTube page",
-      "views": 98
+      "views": 99
     },
     {
       "source": "NO_LINK_OTHER",
       "label": "No referrer",
-      "views": 73
+      "views": 75
+    },
+    {
+      "source": "YT_CHANNEL",
+      "label": "Channel page",
+      "views": 36
     },
     {
       "source": "PLAYLIST",
@@ -707,19 +723,14 @@
       "views": 34
     },
     {
-      "source": "YT_CHANNEL",
-      "label": "Channel page",
-      "views": 32
-    },
-    {
       "source": "RELATED_VIDEO",
       "label": "Related video",
-      "views": 27
+      "views": 30
     },
     {
       "source": "NOTIFICATION",
       "label": "Notifications",
-      "views": 6
+      "views": 7
     },
     {
       "source": "HASHTAGS",
