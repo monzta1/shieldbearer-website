@@ -1,19 +1,88 @@
 {
-  "generatedAt": "2027-01-01T08:00:30.009Z",
+  "generatedAt": "2027-01-02T08:00:15.646Z",
   "period": {
     "label": "January 2027 so far",
     "start": "2027-01-01",
     "end": "2027-01-31"
   },
   "headline": {
-    "sessions": 0,
-    "deltaPct": -100,
+    "sessions": 7,
+    "deltaPct": -95.4,
     "comparison": "vs December 2026"
   },
-  "channels": [],
-  "geography": [],
-  "cities": [],
-  "events": [],
+  "channels": [
+    {
+      "name": "Direct",
+      "sessions": 7,
+      "share": 100
+    }
+  ],
+  "geography": [
+    {
+      "name": "China",
+      "sessions": 3,
+      "share": 37.5
+    },
+    {
+      "name": "United States",
+      "sessions": 2,
+      "share": 25
+    },
+    {
+      "name": "Argentina",
+      "sessions": 1,
+      "share": 12.5
+    },
+    {
+      "name": "Ecuador",
+      "sessions": 1,
+      "share": 12.5
+    },
+    {
+      "name": "Indonesia",
+      "sessions": 1,
+      "share": 12.5
+    }
+  ],
+  "cities": [
+    {
+      "name": "Unknown",
+      "sessions": 2,
+      "share": 20
+    },
+    {
+      "name": "Amsterdam, New York",
+      "sessions": 1,
+      "share": 10
+    },
+    {
+      "name": "Buffalo, New York",
+      "sessions": 1,
+      "share": 10
+    },
+    {
+      "name": "Denpasar, Bali",
+      "sessions": 1,
+      "share": 10
+    },
+    {
+      "name": "Guaranda, Bolivar",
+      "sessions": 1,
+      "share": 10
+    },
+    {
+      "name": "Jinhua, Zhejiang",
+      "sessions": 1,
+      "share": 10
+    }
+  ],
+  "events": [
+    {
+      "name": "scroll_depth",
+      "count": 16,
+      "engagedShare": null
+    }
+  ],
   "shipped": [
     {
       "date": "2026-05-29",
